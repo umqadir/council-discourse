@@ -1,0 +1,421 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 74.52,
+      "id": "001",
+      "slug": "council-staff-open-the-vote-meeting-and-run-through-webinar-and-device-instructions",
+      "start_sec": 18.7,
+      "summary": "Staff welcome attendees to the New York City Council vote of the Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions, instruct that no one approach the dais and that electronic devices be silenced, and restart the webinar feed before handing the floor to the chair.",
+      "title": "Council staff open the vote meeting and run through webinar and device instructions",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 18.7,
+          "text": "Good morning and welcome to today's New York City Council vote on Subcommittee on Landmarks, Public Sightings, Resiliency, and Dispositions."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 27.9,
+          "text": "At this time during today's vote, no one may approach the dais."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 31.9,
+          "text": "Please silence any electronic devices you may have."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 34.5,
+          "text": "Chair, you may begin."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 36.0,
+          "text": "I don't know if we've started the webinar, so I might need to do it again."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 39.0,
+          "text": "Can we please start the webinar?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 44.82,
+          "text": "The webinar has started."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 45.82,
+          "text": "Now you can say it again."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 47.02,
+          "text": "One more time?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 47.62,
+          "text": "Yeah."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 52.02,
+          "text": "Good morning and welcome to today's New York City Council vote on subcommittee on landmarks, public sightings, resiliency, and dispositions."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 60.62,
+          "text": "At this time, during today's vote, no one may approach the dais."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 64.22,
+          "text": "Please silence any training devices you may have."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 66.72,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 96.62,
+      "id": "002",
+      "slug": "chair-christopher-marte-convenes-the-subcommittee-and-introduces-attending-members",
+      "start_sec": 74.52,
+      "summary": "Marte opens the meeting, notes it is being held in a hybrid format, and lists the colleagues joining him \u2014 Council Members Feliz, Nurse, Avil\u00e9s and Hanks \u2014 before noting that two votes are on today's agenda.",
+      "title": "Chair Christopher Marte convenes the subcommittee and introduces attending members",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 74.52,
+          "text": "Good morning, welcome to a meeting of the subcommittee on landmarks, public sighting, resiliency and dispositions."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 80.42,
+          "text": "I'm Councilmember Christopher Marte and I'm the chair of the subcommittee."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 83.62,
+          "text": "I'm joined today by my colleagues, Councilmember Felice, Nurse, Aviles and Hanks."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 90.82,
+          "text": "Today's meeting is being held in a hybrid format."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 94.52,
+          "text": "Today we will have two votes."
+        }
+      ]
+    },
+    {
+      "end_sec": 136.12,
+      "id": "003",
+      "slug": "chair-marte-summarizes-lu-164-and-lu-165-school-siting-applications-in-long-island-city",
+      "start_sec": 96.62,
+      "summary": "Marte describes LU 164, a new approximately 972-seat intermediate school at 43-58 11th Street serving Community School District 30, and LU 165, a new approximately 676-seat high school with a District 75 program at 47-51 33rd Street serving Community School District 24, both in Council Member Juan's district in Queens.",
+      "title": "Chair Marte summarizes LU 164 and LU 165 school siting applications in Long Island City",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 96.62,
+          "text": "First, a vote to approve LU 164, a new approximately 972-seat"
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 103.02,
+          "text": "intermediate school located at 4358 11th Street in the Long Island City neighborhood of Queens, serving Community School District 30 and Council Member Juan's district."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 114.92,
+          "text": "The second is a vote to approve LU 165, a new approximately 676-seat high school with District 75 program located at"
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 125.42,
+          "text": "4751 33rd Street in Long Island City, neighborhood of Queens, serving community schools."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 130.92,
+          "text": "District 24 in Council Member Juan's district."
+        }
+      ]
+    },
+    {
+      "end_sec": 147.82,
+      "id": "004",
+      "slug": "chair-marte-invites-subcommittee-questions-or-remarks-before-the-vote",
+      "start_sec": 136.12,
+      "summary": "Marte asks whether members have statements and invites any subcommittee member with questions or remarks about the items to let him know before he proceeds to a vote.",
+      "title": "Chair Marte invites subcommittee questions or remarks before the vote",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 136.12,
+          "text": "Does she have a statement?"
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 138.02,
+          "text": "The council members in support of these applications, members of the subcommittee who have questions or remarks about today's item, please let me know."
+        }
+      ]
+    },
+    {
+      "end_sec": 155.42,
+      "id": "005",
+      "slug": "chair-marte-moves-approval-of-lu-164-and-lu-165-and-orders-the-roll-call",
+      "start_sec": 147.82,
+      "summary": "Marte calls a vote to approve both school siting applications and directs council staff to call the roll.",
+      "title": "Chair Marte moves approval of LU 164 and LU 165 and orders the roll call",
+      "type": "VOTE",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 147.82,
+          "text": "I now call a vote to approve LUs 164 and 165."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 152.72,
+          "text": "Council, please call the roll."
+        }
+      ]
+    },
+    {
+      "end_sec": 177.704,
+      "id": "006",
+      "slug": "roll-call-marte-feliz-hanks-and-nurse-vote-aye-on-lu-164-and-lu-165",
+      "start_sec": 155.42,
+      "summary": "Staff call the roll; Chair Marte, Council Members Feliz, Hanks and Nurse vote aye, Council Member Avil\u00e9s does not respond, and staff confirm Council Member Thomas-Henry is online.",
+      "title": "Roll call: Marte, Feliz, Hanks and Nurse vote aye on LU 164 and LU 165",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 155.42,
+          "text": "Chair Marte?"
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 156.62,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 158.02,
+          "text": "Councilmember Aviles?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 160.72,
+          "text": "Councilmember Feliz?"
+        },
+        {
+          "speaker": "Oswald J. Feliz",
+          "t_sec": 162.32,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 163.42,
+          "text": "Majority whip, Hanks?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 165.02,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 166.82,
+          "text": "Councilmember Nurse?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 168.12,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 169.92,
+          "text": "And Councilmember Thomas Henry, are you online?"
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 172.62,
+          "text": "Yes, I am."
+        }
+      ]
+    },
+    {
+      "end_sec": 185.304,
+      "id": "007",
+      "slug": "subcommittee-adopts-lu-164-and-lu-165-6-0-and-refers-them-to-full-land-use",
+      "start_sec": 177.704,
+      "summary": "Staff announce six affirmative votes with zero negative and zero abstentions, so both items are adopted and referred to the full Land Use Committee.",
+      "title": "Subcommittee adopts LU 164 and LU 165, 6-0, and refers them to full Land Use",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 177.704,
+          "text": "By a vote of six in the affirmative, zero negative and zero abstentions, the items are adopted and referred to the full land use committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 1380.204,
+      "id": "008",
+      "slug": "chair-marte-thanks-staff-and-holds-the-vote-open-for-late-arriving-members",
+      "start_sec": 185.304,
+      "summary": "Marte thanks council staff and says the vote will remain open for any subcommittee members who may join later, leading into a roughly twenty-minute pause in the proceedings.",
+      "title": "Chair Marte thanks staff and holds the vote open for late-arriving members",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 185.304,
+          "text": "Thank you, Council."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 186.104,
+          "text": "We will leave the vote open for any other subcommittee members who may be joining us later."
+        }
+      ]
+    },
+    {
+      "end_sec": 1393.036,
+      "id": "009",
+      "slug": "chair-marte-resumes-the-meeting-to-continue-the-roll-call",
+      "start_sec": 1380.204,
+      "summary": "After the break, Marte confirms the subcommittee is ready to proceed and directs staff to continue the roll call for the remaining member.",
+      "title": "Chair Marte resumes the meeting to continue the roll call",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 1380.204,
+          "text": "Yeah, no worries."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 1387.936,
+          "text": "We're good?"
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 1388.636,
+          "text": "All right, we're going to continue the roll call."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 1390.936,
+          "text": "Council, please call the roll."
+        }
+      ]
+    },
+    {
+      "end_sec": 1396.136,
+      "id": "010",
+      "slug": "council-member-chi-oss-votes-aye-on-lu-164-and-lu-165",
+      "start_sec": 1393.036,
+      "summary": "Staff call on Council Member Oss\u00e9, who votes aye on both school siting applications.",
+      "title": "Council Member Chi Oss\u00e9 votes aye on LU 164 and LU 165",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 1393.036,
+          "text": "Council Member Osei?"
+        },
+        {
+          "speaker": "Chi A. Oss\u00e9",
+          "t_sec": 1394.236,
+          "text": "I vote aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 1402.636,
+      "id": "011",
+      "slug": "items-adopted-7-0-and-referred-to-the-full-land-use-committee",
+      "start_sec": 1396.136,
+      "summary": "Staff report seven votes in the affirmative with zero negative and zero abstentions, formally adopting LU 164 and LU 165 and referring them to the full Land Use Committee.",
+      "title": "Items adopted 7-0 and referred to the full Land Use Committee",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 1396.136,
+          "text": "By a vote of seven in the affirmative, zero in the negative, and zero abstentions, the items are adopted and referred to the full Land Use Committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 1415.403,
+      "id": "012",
+      "slug": "chair-marte-thanks-participants-and-adjourns-the-meeting",
+      "start_sec": 1402.636,
+      "summary": "Marte thanks the public, his colleagues, subcommittee counsel, Land Use staff and the Sergeant at Arms for their participation, then adjourns the meeting.",
+      "title": "Chair Marte thanks participants and adjourns the meeting",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 1402.636,
+          "text": "That concludes today's business."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 1404.036,
+          "text": "I'd like to thank the members of the public, my colleagues, subcommittee council, Landry staff, and the Sergeant at Arms for your participation today."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 1410.636,
+          "text": "This meeting is hereby adjourned."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 1413.536,
+          "text": "Of course."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-01",
+  "duration_sec": 1415.403,
+  "slug": "2026-12-01-1100-am-subcommittee-on-landmarks-public-sitings-resiliency-and-dispositions",
+  "summary": [
+    "The Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions met on December 1, 2026 to vote on two Queens school siting applications: LU 164 (a new ~972-seat intermediate school at 43-58 11th Street) and LU 165 (a new ~676-seat high school with a District 75 program at 47-51 33rd Street).",
+    "Chair Christopher Marte described both applications, called the roll, and the subcommittee adopted both items by a combined 7-0 vote with no opposition or abstentions.",
+    "Both items were referred to the full Land Use Committee, and the chair adjourned the meeting after thanking members, staff and the public."
+  ],
+  "tags": [
+    "VOTE",
+    "LAND_USE"
+  ],
+  "time": "11:00 AM",
+  "title": "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions",
+  "topic": "Landmarks, New, Approximately 972-Seat Intermediate School, Queens (G 260008 SCQ)",
+  "video": {
+    "poster": "/og-placeholder.svg",
+    "url": "https://discourse-media.qqlab.io/NYCC-250-8-3_261201-110346/video-web.mp4"
+  }
+}
