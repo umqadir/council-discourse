@@ -1,0 +1,758 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 19.9,
+      "id": "001",
+      "slug": "committee-staff-opens-hearing-and-turns-proceedings-over-to-chair-abreu",
+      "start_sec": 6.7,
+      "summary": "Council staff call the room to order, ask attendees to silence electronics, and instruct people not to approach the dais. The clerk then invites Chair Abreu to begin.",
+      "title": "Committee staff opens hearing and turns proceedings over to Chair Abreu",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 6.7,
+          "text": "Settle down, please."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 7.3,
+          "text": "Settle down."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 8.5,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 9.3,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 9.8,
+          "text": "Welcome to the New York City Council vote on the Committee on Transportation and Infrastructure."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 13.9,
+          "text": "At this time, please silence all electronics and do not approach the dais."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 17.6,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 29.4,
+      "id": "002",
+      "slug": "chair-abreu-opens-transportation-and-infrastructure-hearing",
+      "start_sec": 19.9,
+      "summary": "Chair Shaun Abreu welcomes attendees to the Committee on Transportation and Infrastructure hearing. He identifies himself as Majority Leader and committee chair.",
+      "title": "Chair Abreu opens Transportation and Infrastructure hearing",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 19.9,
+          "text": "Good morning and welcome to today's hearing of the New York City Council's Committee on Transportation and Infrastructure."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 25.4,
+          "text": "I am Councilmember Sean Abreu, Majority Leader and Chair of this committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 111.3,
+      "id": "003",
+      "slug": "chair-abreu-lists-five-micromobility-items-up-for-committee-vote",
+      "start_sec": 29.4,
+      "summary": "Abreu announces the committee will vote on Int 124-A, Int 985-B, Int 988-A, Int 1110-A, and Res 44-A. He names the sponsors and summarizes each item's subject, including e-bike and e-scooter safety, trade-ins, advertising, Class 3 e-bikes, and leaving the scene of an accident.",
+      "title": "Chair Abreu lists five micromobility items up for committee vote",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 29.4,
+          "text": "At today's hearing, the committee will vote on the following legislation."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 32.5,
+          "text": "Proposed Intro No."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 33.5,
+          "text": "124A, sponsored by Councilmember Brooks Powers, in relation to the establishment of a task force to study options for legislation"
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 40.5,
+          "text": "and policy relating to making street design and infrastructure safer in consideration of the increased use of and number of collisions involving electric bicycles and electric scooters."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 51.9,
+          "text": "Proposed intro number 985B, sponsored by myself in relation to the establishment of a trade-in program concerning powered bicycles."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 60.1,
+          "text": "Proposed intro number 98A-A, also sponsored by myself in relation to prohibiting the advertisement of limited-use"
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 71.0,
+          "text": "motorcycles and motorized scooters as powered bicycles or powered mobility devices and related outreach."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 78.5,
+          "text": "Proposed Intro No."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 79.9,
+          "text": "1110A, sponsored by Councilmember Hudson, in relation to prohibiting the operation of Class 3 bicycles with electric assist, and Proposed Reso No."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 89.7,
+          "text": "44."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 90.4,
+          "text": "sponsored by Councilmember Brewer, calling on the New York State Legislature to pass and the governor to sign A1699AS9804"
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 100.2,
+          "text": "in relation to increasing the penalty for leaving the scene of an accident involving an e-scooter and further calling upon the New York State Legislature to include e-bikes in such legislation."
+        }
+      ]
+    },
+    {
+      "end_sec": 162.3,
+      "id": "004",
+      "slug": "abreu-explains-intro-988-on-deceptive-micromobility-advertising",
+      "start_sec": 111.3,
+      "summary": "Abreu says Intro 988 addresses vague or false advertising that has contributed to dangerous devices on city streets. The bill would prohibit selling high-powered motorized scooters and motorcycles as e-bikes and require DCWP and DLT to distribute consumer information about street legality.",
+      "title": "Abreu explains Intro 988 on deceptive micromobility advertising",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 111.3,
+          "text": "Before I pass it over to my colleagues to speak on their legislation, I'd like to say a few words about my two bills."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 117.6,
+          "text": "Proposed Intro 988 takes an important step in making sure consumers have full information when buying a micromobility device."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 124.5,
+          "text": "Vague or simply false advertising has contributed to the explosion of fast, dangerous devices on our streets."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 130.7,
+          "text": "My bill will strengthen consumer protections, prohibiting high-powered machines like motorized scooters, limited-use motorcycles, and motorcycles from being deceptively sold as e-bikes."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 141.7,
+          "text": "The bill also requires DCWP, in coordination with DLT, to develop and distribute informational materials for consumers to make informed choices about what is street legal and what is not."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 152.6,
+          "text": "We want to make sure no one is guessing about safety or legality when choosing a micromobility device."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 158.6,
+          "text": "And Intro 988 will keep all road users safe."
+        }
+      ]
+    },
+    {
+      "end_sec": 190.1,
+      "id": "005",
+      "slug": "abreu-explains-intro-985-e-bike-trade-in-and-rebate-program",
+      "start_sec": 162.3,
+      "summary": "Abreu describes Intro 985 as establishing a robust e-bike rebate program to help remove unsafe micromobility devices while protecting delivery workers' livelihoods. He says the bill offers a fair path to safer streets without making workers bear most costs.",
+      "title": "Abreu explains Intro 985 e-bike trade-in and rebate program",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 162.3,
+          "text": "We will be also voting on my proposed bill intro 985, which will establish a robust e-bike rebate program to help get micromobility devices off our streets while protecting the livelihoods of delivery workers."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 174.1,
+          "text": "I am proud to have authored this bill to assist delivery systems in making the swap to safer legal devices."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 180.4,
+          "text": "without having to bear most of the costs."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 183.3,
+          "text": "This bill provides a fair and practical path towards making our streets safer while keeping our delivery workers moving."
+        }
+      ]
+    },
+    {
+      "end_sec": 218.2,
+      "id": "006",
+      "slug": "abreu-thanks-speaker-colleagues-and-committee-staff",
+      "start_sec": 190.1,
+      "summary": "Abreu thanks Speaker Menon and his colleagues for supporting the bills. He also recognizes staff members Jaleesa Quigley, Jake Borey, Sierra Townsend, Theo Miller, Kevin Katowski, John Bazile, and Yates Wong.",
+      "title": "Abreu thanks Speaker, colleagues, and committee staff",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 190.1,
+          "text": "I'd like to thank Speaker Menon for her leadership and support of these bills, as well as my colleagues."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 196.2,
+          "text": "I would also like to thank my staff and the committee staff for their hard work getting this legislation across the finish line."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 201.8,
+          "text": "Jaleesa Quigley, my Deputy Chief of Staff."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 204.2,
+          "text": "Jake Borey, my Senior Advisor."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 206.2,
+          "text": "Sierra Townsend, Senior Counsel to the Committee."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 209.2,
+          "text": "Theo Miller, Counsel to the Committee."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 211.4,
+          "text": "Kevin Katowski and John Bazile, Senior Policy Analyst of the Committee."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 215.4,
+          "text": "And Yates Wong, Financial Analyst of the Committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 256.24,
+      "id": "007",
+      "slug": "chair-abreu-recognizes-council-member-brooks-powers-to-present-intro-124-a",
+      "start_sec": 218.2,
+      "summary": "Abreu hands the floor to Council Member Brooks-Powers. Brooks-Powers begins by thanking the chair and committee for considering Intro 124-A and notes that e-bike and e-scooter growth has outpaced street design and infrastructure.",
+      "title": "Chair Abreu recognizes Council Member Brooks-Powers to present Intro 124-A",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 218.2,
+          "text": "I will now hand it over to Council Member Brooks Powers to speak about her bill."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 228.34,
+          "text": "Thank you, Chair Abreu, and thank you to the members of this committee for considering Intro 124A today."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 235.34,
+          "text": "The rapid growth of e-bikes and e-scooters across our city has moved quicker than our street design and infrastructure."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 242.74,
+          "text": "These devices have transformed how New Yorkers commute and how many of them earn a living, but they have also introduced new safety challenges that demand a comprehensive response."
+        }
+      ]
+    },
+    {
+      "end_sec": 321.34,
+      "id": "008",
+      "slug": "brooks-powers-details-intro-124-a-task-force-borough-town-halls-and-study-scope",
+      "start_sec": 256.24,
+      "summary": "Brooks-Powers says Intro 124-A would create a dedicated task force to study street design and laws for growing micromobility use. The task force would include delivery worker, disability rights, and street safety advocates, hold a town hall in each borough, study collision causes and other cities' approaches, and recommend design, data, and public education changes.",
+      "title": "Brooks-Powers details Intro 124-A task force, borough town halls, and study scope",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 256.24,
+          "text": "Intro 124A would establish a dedicated task force to examine how we can better design our streets and laws to accommodate the growing use of micromobility devices while protecting road users and pedestrians."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 270.84,
+          "text": "As this council continues to move legislation on this issue, this task force will take a holistic approach to inform this work."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 280.24,
+          "text": "It brings delivery worker, disability rights, and street safety advocates together with city leaders."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 286.84,
+          "text": "And it requires a town hall for each borough because transportation needs are not the same across the city."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 294.64,
+          "text": "The task force will study where collisions happen and why, what other cities have tried, and how our street design and infrastructure need to change."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 303.24,
+          "text": "It will hear from the people who know these streets best and turn what it learns into recommendations on design and infrastructure improvements."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 312.84,
+          "text": "of existing laws, new data collection methods, and possible initiatives to provide public education or awareness."
+        }
+      ]
+    },
+    {
+      "end_sec": 336.14,
+      "id": "009",
+      "slug": "brooks-powers-thanks-staff-and-advocates-for-shaping-intro-124-a",
+      "start_sec": 321.34,
+      "summary": "Brooks-Powers recognizes Committee Counsel Theo Miller, her Policy and Budget Director Owen Brady, and Chief of Staff Renee Taylor. She also thanks colleagues and advocates who helped shape the bill.",
+      "title": "Brooks-Powers thanks staff and advocates for shaping Intro 124-A",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 321.34,
+          "text": "I want to recognize the hard work of Theo Miller, Committee Counsel, and my team, Owen Brady, my Policy and Budget Director, and Renee Taylor, my Chief of Staff."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 330.54,
+          "text": "Thank you as well to my colleagues and the advocates who helped shape this bill."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 335.04,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 362.74,
+      "id": "010",
+      "slug": "chair-abreu-recognizes-council-member-hudson-hudson-introduces-intro-1110",
+      "start_sec": 336.14,
+      "summary": "Abreu thanks Brooks-Powers and hands the floor to Council Member Hudson. Hudson says e-bikes are essential for many New Yorkers, especially delivery workers, but Class 3 e-bikes raise serious safety concerns that must be addressed without risking livelihoods.",
+      "title": "Chair Abreu recognizes Council Member Hudson; Hudson introduces Intro 1110",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 336.14,
+          "text": "Thank you, Councilmember."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 337.24,
+          "text": "I will now hand it over to Councilmember Hudson to speak about her bill."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 342.64,
+          "text": "Thank you, Chair, for the opportunity to speak on Intro 1110."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 347.04,
+          "text": "E-bikes have become an essential part of how New Yorkers get around, particularly for delivery workers."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 352.34,
+          "text": "But the fastest of these devices, Class 3 e-bikes, have raised serious safety concerns on our streets."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 357.94,
+          "text": "We need to address those concerns without putting delivery workers'livelihoods at risk."
+        }
+      ]
+    },
+    {
+      "end_sec": 400.14,
+      "id": "011",
+      "slug": "hudson-details-intro-1110-transition-period-and-civil-penalties",
+      "start_sec": 362.74,
+      "summary": "Hudson explains that Intro 1110 would prohibit operating Class 3 e-bikes on city streets, parks, and public spaces after a three-year transition ending December 1, 2029. Until then violations would bring warnings and information, and even after the ban penalties would be civil only: $0 first violation, $50 second, and $200 subsequent, with no criminal penalties or impoundment.",
+      "title": "Hudson details Intro 1110 transition period and civil penalties",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 362.74,
+          "text": "Intro 1110 prohibits the operation of Class 3 e-bikes on city streets, in parks, and other public spaces, but it also establishes a three-year transition, giving riders until December 1, 2029, before civil penalties take effect."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 376.74,
+          "text": "Until then, violations will result in warnings and information about the law."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 380.94,
+          "text": "Just as important, this bill does not impose criminal penalties or allow bikes to be impounded."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 385.74,
+          "text": "Even after the ban takes effect, penalties are limited to civil fines, $0 for a first violation, $50 for a second, and $200 for subsequent violations."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 395.84,
+          "text": "We should not be putting someone's job at risk because of the bike they use to make a living."
+        }
+      ]
+    },
+    {
+      "end_sec": 428.14,
+      "id": "012",
+      "slug": "hudson-thanks-advocates-and-staff-and-urges-support-for-intro-1110",
+      "start_sec": 400.14,
+      "summary": "Hudson thanks Los Deliveristas Unidos, Transportation Alternatives, and other advocates for ensuring affected voices shaped the bill. She also thanks Theo Miller and Chief of Staff Andrew Wright and urges colleagues to support Intro 1110.",
+      "title": "Hudson thanks advocates and staff and urges support for Intro 1110",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 400.14,
+          "text": "I want to thank Los Deliveristas Unidos, Transportation"
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 402.74,
+          "text": "alternatives, and the other advocates who made sure the voices of those most affected were reflected in this legislation."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 408.64,
+          "text": "I'd also like to thank Theo Miller for his work drafting this bill and incorporating advocate feedback, as well as my chief of staff, Andrew Wright, for helping move this legislation forward."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 417.54,
+          "text": "We can make our streets safer without punishing the people who rely on them to make a living, and that's been the guiding principle behind this bill, and I urge my colleagues to support Intro 1110."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 426.74,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 435.74,
+      "id": "013",
+      "slug": "chair-abreu-thanks-hudson-and-asks-committee-clerk-to-call-the-roll",
+      "start_sec": 428.14,
+      "summary": "Abreu thanks Hudson for her work on Intro 1110. He then asks the committee clerk to call the roll on the legislation.",
+      "title": "Chair Abreu thanks Hudson and asks committee clerk to call the roll",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 428.14,
+          "text": "Thank you, Council Member, and I really appreciate your very hard work on this legislation."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 432.84,
+          "text": "I will now ask the committee clerk to call the roll."
+        }
+      ]
+    },
+    {
+      "end_sec": 450.64,
+      "id": "014",
+      "slug": "committee-clerk-announces-roll-call-on-all-five-items",
+      "start_sec": 435.74,
+      "summary": "Committee Clerk Ben Jacobs identifies himself and states that the roll call vote covers Intro 124-A, 985-B, 988-A, 1110-A, and Resolution 44-A.",
+      "title": "Committee clerk announces roll call on all five items",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 435.74,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 437.04,
+          "text": "Ben Jacobs, Committee Clerk, Committee on Transportation and Infrastructure."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 440.14,
+          "text": "This is the roll call vote on Intro 124A, 985B, 988A, 1110A, and Resolution 44A."
+        }
+      ]
+    },
+    {
+      "end_sec": 467.78,
+      "id": "015",
+      "slug": "roll-call-begins-abreu-brooks-powers-and-dinowitz-vote-aye",
+      "start_sec": 450.64,
+      "summary": "The clerk calls Chair Abreu, Council Member Marte, Council Member Lewis, Council Member Brooks-Powers, and Council Member Dinowitz. Abreu, Brooks-Powers, and Dinowitz vote aye; the responses for Marte and Lewis are unclear in the transcript.",
+      "title": "Roll call begins: Abreu, Brooks-Powers, and Dinowitz vote aye",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 450.64,
+          "text": "Chair Abreu."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 451.54,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 453.24,
+          "text": "Councilmember Marte."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 456.98,
+          "text": "Councilmember Lewis."
+        },
+        {
+          "speaker": "Council Member",
+          "t_sec": 458.28,
+          "text": "I don't know."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 460.38,
+          "text": "Councilmember Brooks-Powers."
+        },
+        {
+          "speaker": "Council Member",
+          "t_sec": 462.58,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 464.68,
+          "text": "Councilmember Dinnowitz."
+        },
+        {
+          "speaker": "Eric Dinowitz",
+          "t_sec": 465.78,
+          "text": "I vote aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 480.18,
+      "id": "016",
+      "slug": "council-member-hanif-abstains-on-intro-1110-and-votes-aye-on-other-items",
+      "start_sec": 467.78,
+      "summary": "When called, Council Member Hanif votes aye on all items except Intro 1110, for which she abstains. The clerk acknowledges her vote.",
+      "title": "Council Member Hanif abstains on Intro 1110 and votes aye on other items",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 467.78,
+          "text": "Councilmember Hanif."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 469.88,
+          "text": "I vote aye on all except intro 1110, for which I abstain."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 478.38,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 507.208,
+      "id": "017",
+      "slug": "remaining-roll-call-krishnan-pierina-sanchez-justin-sanchez-and-wong-vote",
+      "start_sec": 480.18,
+      "summary": "The clerk calls the remaining members. Shekar Krishnan, Pierina Ana Sanchez, and Justin Sanchez vote aye; Phil Wong's response is unclear in the transcript.",
+      "title": "Remaining roll call: Krishnan, Pierina Sanchez, Justin Sanchez, and Wong vote",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 480.18,
+          "text": "Councilmember Christian."
+        },
+        {
+          "speaker": "Shekar Krishnan",
+          "t_sec": 481.48,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 484.28,
+          "text": "Councilmember Purina Sanchez."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 487.48,
+          "text": "Aye on all."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 487.88,
+          "text": "Congratulations."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 491.108,
+          "text": "Count to number one."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 494.508,
+          "text": "I don't."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 496.308,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 497.708,
+          "text": "Councilmember Justin Sanchez."
+        },
+        {
+          "speaker": "Justin E. Sanchez",
+          "t_sec": 499.508,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 502.208,
+          "text": "And Councilmember Wong."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 503.808,
+          "text": "I don't know."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 506.208,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 524.408,
+      "id": "018",
+      "slug": "clerk-announces-adoption-of-all-items-except-intro-1110-a-with-one-abstention",
+      "start_sec": 507.208,
+      "summary": "The clerk reports 11 affirmative votes, none negative, and no abstentions for all items except Intro 1110-A. Intro 1110-A passes with 10 affirmative votes, none negative, and one abstention; all items are adopted.",
+      "title": "Clerk announces adoption of all items except Intro 1110-A with one abstention",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 507.208,
+          "text": "So that's a vote of, with a vote of 11 in the affirmative, none in the negative, and no abstentions for all items except for"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 517.108,
+          "text": "intro 1110A, which is 10 in the affirmative, none in the negative, with one abstention, all items are adopted."
+        }
+      ]
+    },
+    {
+      "end_sec": 538.539,
+      "id": "019",
+      "slug": "chair-abreu-declares-all-items-adopted-and-adjourns-the-vote",
+      "start_sec": 524.408,
+      "summary": "Abreu confirms that all items are adopted and will pass today. He thanks the members and adjourns the committee vote.",
+      "title": "Chair Abreu declares all items adopted and adjourns the vote",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 524.408,
+          "text": "And with that, all items are adopted, and all items will be passing today."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 528.508,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 531.892,
+          "text": "And we hereby adjourn today's vote."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-03",
+  "duration_sec": 538.539,
+  "slug": "2026-12-03-1100-am-committee-on-transportation-and-infrastructure",
+  "summary": [
+    "Committee on Transportation and Infrastructure held a vote on five micromobility-related items: Int 124-A, 985-B, 988-A, 1110-A, and Res 44-A.",
+    "Chair Shaun Abreu and Council Members Brooks-Powers and Hudson presented bills on e-bike and e-scooter safety, deceptive advertising, trade-in rebates, and Class 3 e-bike restrictions.",
+    "All items were adopted; Intro 1110-A passed with one abstention from Council Member Hanif."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE"
+  ],
+  "time": "11:00 AM",
+  "title": "Committee on Transportation and Infrastructure",
+  "topic": "Establishment of a task force to study options for legislation and policy relating to making street design and infrastructure safer in consideration of the increased use of, and number of collisions involving, electric bicycles and electric scooters",
+  "video": {
+    "poster": "/og-placeholder.svg",
+    "url": "https://discourse-media.qqlab.io/NYCC-250-8-2_261203-110807/video-web.mp4"
+  }
+}

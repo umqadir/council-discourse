@@ -1,0 +1,552 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 24.4,
+      "id": "001",
+      "slug": "committee-staff-opens-hearing-and-asks-attendees-to-silence-devices",
+      "start_sec": 5.5,
+      "summary": "Council staff welcomes attendees to the Committee on Women and Gender Equity vote, reminds everyone to silence electronic devices, and states the committee is ready to begin. Staff also gives brief procedural instructions before turning the meeting over to the chair.",
+      "title": "Committee staff opens hearing and asks attendees to silence devices",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 5.5,
+          "text": "Good morning and welcome to today's New York City Council vote for the Committee on Women and Gender Equity."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 9.8,
+          "text": "At this time, I would like to remind everyone to silence all electronic devices."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 13.6,
+          "text": "Also, at this point going forward, no one is approaching days."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 16.6,
+          "text": "No one."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 17.9,
+          "text": "Cheer, we're ready to begin."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 22.1,
+          "text": "Absolutely no one."
+        }
+      ]
+    },
+    {
+      "end_sec": 39.0,
+      "id": "002",
+      "slug": "chair-farias-convenes-vote-and-acknowledges-members-present",
+      "start_sec": 24.4,
+      "summary": "Council Member Amanda Far\u00edas identifies herself as chair of the Committee on Women and Gender Equity and welcomes attendees to the vote. She acknowledges Council Members Shulman, Aldebol, and Santosuosso for being present.",
+      "title": "Chair Farias convenes vote and acknowledges members present",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 24.4,
+          "text": "Good morning, everyone."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 25.7,
+          "text": "I'm Councilmember Amanda Farias."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 27.2,
+          "text": "I'm the chair of the Committee on Women and Gender Equity."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 29.4,
+          "text": "Welcome to today's votes."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 30.9,
+          "text": "First, I would like to acknowledge my colleagues who are present."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 33.3,
+          "text": "We've been joined by Councilmembers Shulman, Aldeball, and Santos-Woso."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 37.5,
+          "text": "Thank you for being here."
+        }
+      ]
+    },
+    {
+      "end_sec": 42.0,
+      "id": "003",
+      "slug": "chair-farias-announces-two-bills-before-the-committee",
+      "start_sec": 39.0,
+      "summary": "Chair Far\u00edas states the committee will consider two pieces of legislation: Proposed Int. No. 884-A and Proposed Int. No. 1079-A. She frames the agenda before describing each bill in detail.",
+      "title": "Chair Farias announces two bills before the committee",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 39.0,
+          "text": "Today, the committee will be considering two pieces of legislation."
+        }
+      ]
+    },
+    {
+      "end_sec": 65.0,
+      "id": "004",
+      "slug": "chair-introduces-int-884-a-on-sexual-harassment-reporting",
+      "start_sec": 42.0,
+      "summary": "Chair Far\u00edas introduces Proposed Int. No. 884-A, sponsored by Deputy Speaker Dr. Nantosha Williams. The bill concerns reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies and would repeal Local Law 101 of 2018.",
+      "title": "Chair introduces Int. 884-A on sexual harassment reporting",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 42.0,
+          "text": "First up is proposed intro number 884A, sponsored by Deputy Speaker Dr."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 46.9,
+          "text": "Nantosha Williams, in relation to reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies and to repeal local law number 101 for the year 2018"
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 58.1,
+          "text": "relating to the climate surveys and action plans to combat sexual harassment and equal employment opportunity violations at city agencies."
+        }
+      ]
+    },
+    {
+      "end_sec": 100.4,
+      "id": "005",
+      "slug": "chair-details-int-884-a-training-and-complaint-outcome-reporting",
+      "start_sec": 65.0,
+      "summary": "Chair Far\u00edas explains that Int. 884-A would require DCAS anti-sexual harassment training reports to include the number of employees trained and training information. It would also require workplace sexual harassment reports to include outcomes of substantiated complaints and anonymized positions of complainants.",
+      "title": "Chair details Int. 884-A training and complaint-outcome reporting",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 65.0,
+          "text": "This bill amends several existing reporting laws about efforts against workplace sexual harassment."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 71.0,
+          "text": "First, it would require the report on anti-sexual harassment trainings at city agencies from Department of Citywide Administrative Services, also known as DCAS, to provide the number of employees trained and information about the training."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 85.8,
+          "text": "Second, it would require the report on workplace sexual harassment within city agencies to include"
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 90.1,
+          "text": "information about the outcomes of substantiated sexual harassment complaints and the positions of the individuals bringing complaints anonymized to protect all parties' privacy."
+        }
+      ]
+    },
+    {
+      "end_sec": 115.4,
+      "id": "006",
+      "slug": "chair-explains-int-884-a-climate-surveys-and-repeal-of-local-law-101",
+      "start_sec": 100.4,
+      "summary": "Chair Far\u00edas says the bill would codify requirements for climate surveys and action plans addressing sexual harassment and equal employment opportunity violations. It would repeal Local Law 101 of 2018, which had similar requirements as unconsolidated law.",
+      "title": "Chair explains Int. 884-A climate surveys and repeal of Local Law 101",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 100.4,
+          "text": "Additionally, the bill would codify requirements for climate surveys and action plans to combat sexual harassment and equal employment opportunity violations at city agencies and repeal local law number"
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 110.6,
+          "text": "101 of 2018, which had similar requirements as unconsolidated law."
+        }
+      ]
+    },
+    {
+      "end_sec": 154.6,
+      "id": "007",
+      "slug": "chair-farias-frames-sexual-harassment-reporting-as-workplace-safety-issue",
+      "start_sec": 115.4,
+      "summary": "Chair Far\u00edas argues sexual harassment is rooted in gender and power disparities and disproportionately affects women and gender expansive people. She says the new reporting requirements aim to provide data and transparency so city government can understand how its own workplaces handle harassment.",
+      "title": "Chair Farias frames sexual harassment reporting as workplace safety issue",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 115.4,
+          "text": "This bill aims to improve city reporting on workplace sexual harassment."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 119.9,
+          "text": "Sexual harassment is a complex issue rooted in societal norms that reinforce gender and power disparities and disproportionately impacts women and gender expansive people."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 129.8,
+          "text": "With the new reporting requirements outlined in proposed intro number 884A, the council hopes to provide further data and transparency on efforts to combat workplace sexual harassment and issues that arise within agencies."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 141.5,
+          "text": "Combating workplace sexual harassment is essential to fostering a respectful and productive work environment, and city government should start by understanding how its own workplaces are handling the issue."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 152.0,
+          "text": "Everyone deserves to feel safe in their workplace."
+        }
+      ]
+    },
+    {
+      "end_sec": 177.2,
+      "id": "008",
+      "slug": "chair-introduces-int-1079-a-on-gender-based-violence-hotline-reporting",
+      "start_sec": 154.6,
+      "summary": "Chair Far\u00edas introduces Proposed Int. No. 1079-A, which she sponsors, relating to reporting on a hotline for survivors of gender-based violence. The bill would require the Mayor's Office to End Domestic and Gender-Based Violence to report anonymous, high-level information about calls received by its hotline.",
+      "title": "Chair introduces Int. 1079-A on gender-based violence hotline reporting",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 154.6,
+          "text": "The committee will also be considering proposed intro number 1079A, sponsored by myself, in relation to reporting on a hotline for survivors of gender-based violence."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 163.5,
+          "text": "This bill would require the mayor's office to end gender-based violence."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 166.4,
+          "text": "To end domestic and gender-based violence, or NGBV, to report anonymous, high-level information about calls received by NGBV's Hotline for Survivors of Domestic and Gender-Based Violence."
+        }
+      ]
+    },
+    {
+      "end_sec": 195.7,
+      "id": "009",
+      "slug": "chair-lists-data-int-1079-a-would-require-from-ngbv-hotline-reports",
+      "start_sec": 177.2,
+      "summary": "Chair Far\u00edas says NGBV would annually report the number of calls received and answered, wait times, language interpretation requests, domestic violence shelter placement requests, and caller borough origin if available. The aim is to publish more detailed information about the city's 24-hour HOPE hotline.",
+      "title": "Chair lists data Int. 1079-A would require from NGBV hotline reports",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 177.2,
+          "text": "NGBV would report annually the number of"
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 180.0,
+          "text": "of calls received, the number of calls answered, wait times for calls to be answered, the number of calls that require the use of language interpretation services, the number of requests for placement in a domestic violence shelter, and the borough origin of the caller,"
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 194.4,
+          "text": "if available."
+        }
+      ]
+    },
+    {
+      "end_sec": 247.6,
+      "id": "010",
+      "slug": "chair-cites-hope-hotline-demand-and-need-for-detailed-ngbv-reporting",
+      "start_sec": 195.7,
+      "summary": "Chair Far\u00edas says gender-based violence, especially domestic and intimate partner violence, remains a significant issue in New York City. She notes the 24-hour HOPE hotline received 96,000 calls in 2025 and that NGBV currently reports only total calls, arguing detailed data will help direct resources to survivors.",
+      "title": "Chair cites HOPE hotline demand and need for detailed NGBV reporting",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 195.7,
+          "text": "Gender-based violence, particularly domestic and intimate partner violence, remains a significant issue in New York City."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 201.9,
+          "text": "New York City's 24-hour HOPE hotline provides free confidential support for people experiencing domestic or intimate partner violence, human trafficking, abuse, sexual violence, or other crimes."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 212.8,
+          "text": "Currently, NGBV only reports the total number of calls received by New York City's 24-hour HOPE hotline, within the hotline receiving 96,000 calls in 2025 alone."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 225.0,
+          "text": "Proposed intro number 1079A would require NGBV to publish more detailed information about the calls the hotline receives."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 232.6,
+          "text": "Preventing and responding to all forms of gender-based violence should be a priority for the city."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 237.3,
+          "text": "By having this detailed information publicly available, those working with survivors of gender-based violence will be better able to direct resources where they are most needed."
+        }
+      ]
+    },
+    {
+      "end_sec": 266.4,
+      "id": "011",
+      "slug": "chair-farias-thanks-committee-staff-and-calls-for-the-vote",
+      "start_sec": 247.6,
+      "summary": "Chair Far\u00edas thanks her staff, Dan Curtin and Josephine Karras, and committee staff including Julia Goldsmith-Pinkham, Katie Salina, and Allie Stauffer for preparing the meeting. She then tells the clerk the committee is ready to begin the vote.",
+      "title": "Chair Farias thanks committee staff and calls for the vote",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 247.6,
+          "text": "Finally, I would like to thank my own staff, Dan Curtin and Josephine Karras, and the members of the Women and Gender Equity Committee staff, Senior Committee Counsel Julia Goldsmith-Pinkham and Legislative Policy Analyst Katie Salina, and Financial Analyst Allie Stauffer, who worked to prepare this meeting."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 262.8,
+          "text": "Clerk, we are ready to begin the vote."
+        }
+      ]
+    },
+    {
+      "end_sec": 273.4,
+      "id": "012",
+      "slug": "clerk-william-martin-opens-roll-call-on-coupled-items",
+      "start_sec": 266.4,
+      "summary": "Committee Clerk William Martin calls the roll for the Committee on Women and Gender Equity. He states that both items are coupled for a single roll-call vote.",
+      "title": "Clerk William Martin opens roll call on coupled items",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 266.4,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 266.7,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 267.5,
+          "text": "William Martin, Committee Clerk, Roll Call Vote Committee on"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 270.1,
+          "text": "Women in Gender Equity."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 271.6,
+          "text": "Both items are coupled."
+        }
+      ]
+    },
+    {
+      "end_sec": 294.9,
+      "id": "013",
+      "slug": "roll-call-farias-shulman-aldebol-and-santosuosso-vote-aye",
+      "start_sec": 273.4,
+      "summary": "Chair Far\u00edas votes aye, followed by Council Members Shulman, Aldebol, and Santosuosso, each voting aye. Council Member Guti\u00e9rrez is called but does not vote at this point.",
+      "title": "Roll call: Farias, Shulman, Aldebol, and Santosuosso vote aye",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 273.4,
+          "text": "Chair Farias."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 275.0,
+          "text": "I proudly vote aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 277.1,
+          "text": "Gutierrez."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 279.6,
+          "text": "Shulman."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 282.2,
+          "text": "Aye, and congratulations."
+        },
+        {
+          "speaker": "Shirley Aldebol",
+          "t_sec": 284.6,
+          "text": "Alvebol."
+        },
+        {
+          "speaker": "Shirley Aldebol",
+          "t_sec": 286.8,
+          "text": "Aye, and congratulations."
+        },
+        {
+          "speaker": "Kayla Santosuosso",
+          "t_sec": 289.0,
+          "text": "Santos Suoso."
+        },
+        {
+          "speaker": "Kayla Santosuosso",
+          "t_sec": 290.1,
+          "text": "Aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 299.7,
+      "id": "014",
+      "slug": "chair-farias-holds-vote-open-for-remaining-members",
+      "start_sec": 294.9,
+      "summary": "After the initial ayes, Chair Far\u00edas asks the clerk to leave the vote open so other members can join and vote. The clerk confirms the roll will be held open at the chair's request.",
+      "title": "Chair Farias holds vote open for remaining members",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 294.9,
+          "text": "Clerk, we will leave the vote open for our other members to join in and vote."
+        }
+      ]
+    },
+    {
+      "end_sec": 914.364,
+      "id": "015",
+      "slug": "committee-approves-both-items-4-0-with-roll-held-open",
+      "start_sec": 299.7,
+      "summary": "The clerk reports four affirmative votes, zero negative, and no abstentions. Both items are approved by the committee, though the roll remains open for additional members.",
+      "title": "Committee approves both items 4-0 with roll held open",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 299.7,
+          "text": "Results by a vote of four in the affirmative, zero on the negative, and no abstentions."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 303.2,
+          "text": "Both items have been approved by the committee."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 305.3,
+          "text": "And again, the roll will be held open at request of the chair."
+        }
+      ]
+    },
+    {
+      "end_sec": 919.464,
+      "id": "016",
+      "slug": "roll-call-resumes-council-member-guti-rrez-votes-aye",
+      "start_sec": 914.364,
+      "summary": "The committee continues its roll call after a recess. Council Member Jennifer Guti\u00e9rrez votes aye, adding the fifth affirmative vote.",
+      "title": "Roll call resumes; Council Member Guti\u00e9rrez votes aye",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 914.364,
+          "text": "Continuation roll call, Committee on Women and Gender Equity, Councilmember Gutierrez."
+        },
+        {
+          "speaker": "Jennifer Guti\u00e9rrez",
+          "t_sec": 918.464,
+          "text": "Aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 925.464,
+      "id": "017",
+      "slug": "final-vote-is-5-0-both-items-pass-full-committee",
+      "start_sec": 919.464,
+      "summary": "The clerk announces a final vote of five in the affirmative, zero in the negative, and no abstentions. The chair is told that this represents a full committee vote.",
+      "title": "Final vote is 5-0; both items pass full committee",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 919.464,
+          "text": "Final vote is five in the affirmative, zero in the negative, no abstentions."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 923.264,
+          "text": "Madam Chair, that is a full committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 931.947,
+      "id": "018",
+      "slug": "chair-farias-adjourns-the-hearing-and-vote",
+      "start_sec": 925.464,
+      "summary": "Chair Far\u00edas thanks the clerk and declares the hearing vote adjourned. The meeting ends after the committee's approval of both bills.",
+      "title": "Chair Farias adjourns the hearing and vote",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 925.464,
+          "text": "Thank you so much."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 926.364,
+          "text": "This hearing vote is now adjourned."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-03",
+  "duration_sec": 931.947,
+  "slug": "2026-12-03-1100-am-committee-on-women-and-gender-equity",
+  "summary": [
+    "Committee on Women and Gender Equity held a vote on two bills: Int. 884-A on sexual harassment and EEO reporting, and Int. 1079-A on gender-based violence hotline reporting.",
+    "Chair Far\u00edas described both bills, including new reporting requirements for DCAS, city agencies, and the Mayor's Office to End Domestic and Gender-Based Violence.",
+    "The committee approved both coupled items, first 4-0 with the roll held open, then 5-0 after Council Member Guti\u00e9rrez joined."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE"
+  ],
+  "time": "11:00 AM",
+  "title": "Committee on Women and Gender Equity",
+  "topic": "Reporting on efforts to combat sexual harassment and equal employment opportunity violations at city agencies, and to repeal local law number 101 for the year 2018",
+  "video": {
+    "poster": "/og-placeholder.svg",
+    "url": "https://discourse-media.qqlab.io/NYCC-250-8-3_261203-110551/video-web.mp4"
+  }
+}

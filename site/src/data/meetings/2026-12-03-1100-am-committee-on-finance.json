@@ -1,0 +1,572 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 35.1,
+      "id": "001",
+      "slug": "keith-polite-tests-recording-and-confirms-committee-ready-to-begin",
+      "start_sec": 18.8,
+      "summary": "Keith Polite conducts a microphone test, states the date as December 3rd, 2026, and notes the Committee on Finance votes are being recorded in HR-1. He then tells the chair the committee is ready to begin.",
+      "title": "Keith Polite tests recording and confirms committee ready to begin",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Keith Polite",
+          "t_sec": 18.8,
+          "text": "Testing 1-2-1-2."
+        },
+        {
+          "speaker": "Keith Polite",
+          "t_sec": 20.6,
+          "text": "Today's date, December 3rd, 2026."
+        },
+        {
+          "speaker": "Keith Polite",
+          "t_sec": 24.3,
+          "text": "Today's votes, Committee on Finance."
+        },
+        {
+          "speaker": "Keith Polite",
+          "t_sec": 26.8,
+          "text": "Being recorded in the HR-1 by Keith Polite."
+        },
+        {
+          "speaker": "Keith Polite",
+          "t_sec": 31.9,
+          "text": "Chair, we are ready to begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 40.7,
+      "id": "002",
+      "slug": "chair-linda-lee-opens-the-finance-committee-hearing",
+      "start_sec": 35.1,
+      "summary": "Council Member Linda Lee calls the meeting to order, greets everyone, and identifies herself as Chair of the Committee on Finance. She begins the hearing by setting the stage for the committee's business.",
+      "title": "Chair Linda Lee opens the Finance Committee hearing",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 35.1,
+          "text": "Okay."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 37.0,
+          "text": "Good morning, everyone."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 38.1,
+          "text": "I'm Councilmember Linda Lee, Chair of the Committee on Finance."
+        }
+      ]
+    },
+    {
+      "end_sec": 65.9,
+      "id": "003",
+      "slug": "chair-lee-recognizes-committee-members-present-and-online",
+      "start_sec": 40.7,
+      "summary": "Chair Lee reads the names of committee members present, including Narcisse, Feliz, Restler, Avil\u00e9s, Maloney, Williams, Wong, Morano, Aldebol, Brooks-Powers, Sanchez, and Hudson. She also notes that Council Members Gennaro and Mealy are attending online.",
+      "title": "Chair Lee recognizes committee members present and online",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 40.7,
+          "text": "I'd like to recognize my fellow committee members, Councilmembers Narcisse, Feliz, Ressler, Aviles, Maloney, Williams, oh, sorry, Wong, Marano,"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 54.4,
+          "text": "Aldeball, Brooks Powers, Jay Sanchez, and Hudson."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 57.8,
+          "text": "And we have Jim Gennaro online."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 60.4,
+          "text": "And also Councilmember Mealy online."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 63.4,
+          "text": "Okay, great."
+        }
+      ]
+    },
+    {
+      "end_sec": 80.6,
+      "id": "004",
+      "slug": "chair-lee-introduces-int-1112-a-on-business-improvement-district-expenditures",
+      "start_sec": 65.9,
+      "summary": "Chair Lee announces that the committee will consider and vote on Proposed Intro No. 1112-A, sponsored by herself. The bill would authorize an increase in the amount to be expended annually in eight business improvement districts.",
+      "title": "Chair Lee introduces Int. 1112-A on business improvement district expenditures",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 65.9,
+          "text": "At today's hearing, the committee will consider and vote on the following legislation."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 69.8,
+          "text": "Proposed intro number 1112A, sponsored by myself in relation to authorizing an increase in the amount to be expended annually in eight business improvement districts."
+        }
+      ]
+    },
+    {
+      "end_sec": 90.0,
+      "id": "005",
+      "slug": "chair-lee-introduces-three-preconsidered-tax-exemption-resolutions",
+      "start_sec": 80.6,
+      "summary": "Chair Lee explains that the committee will also consider three preconsidered resolutions approving real property tax exemptions under Article 5 and 11 of the Private Housing Finance Law. She begins listing the projects, starting with the first one.",
+      "title": "Chair Lee introduces three preconsidered tax exemption resolutions",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 80.6,
+          "text": "Three pre-considered resolutions approving real property tax exemptions under Article 5 and 11 of the Private Housing Finance Law for the following projects."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 89.7,
+          "text": "First one."
+        }
+      ]
+    },
+    {
+      "end_sec": 98.4,
+      "id": "006",
+      "slug": "chair-lee-notes-west-180th-street-associates-tax-exemption",
+      "start_sec": 90.0,
+      "summary": "Chair Lee identifies the first resolution as West 180th Street Associates, L.P., located in Council Member De La Rosa's district. She notes that De La Rosa has just arrived and is supportive of the item.",
+      "title": "Chair Lee notes West 180th Street Associates tax exemption",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 90.0,
+          "text": "One is West 180th Street Associates, LP in Councilmember De La Rosa's district, which she just came in and said she's good with."
+        }
+      ]
+    },
+    {
+      "end_sec": 103.3,
+      "id": "007",
+      "slug": "chair-lee-names-forest-preservation-tax-exemption",
+      "start_sec": 98.4,
+      "summary": "Chair Lee describes the second preconsidered resolution as Forest Preservation, affecting properties in the districts of Council Members Gennaro and Krishnan. The item is part of the HPO.FY27 tax exemption package.",
+      "title": "Chair Lee names Forest Preservation tax exemption",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 98.4,
+          "text": "Number two, forest preservation in the districts of Councilmembers Gennaro and Krishnan."
+        }
+      ]
+    },
+    {
+      "end_sec": 111.0,
+      "id": "008",
+      "slug": "chair-lee-names-greenacre-hpo-cluster-tax-exemption",
+      "start_sec": 103.3,
+      "summary": "Chair Lee identifies the third resolution as Greenacre HPO Cluster HDFC.HPO.FY27, covering properties in Manhattan and Brooklyn. The affected districts include those represented by Council Members Abreu, Osei, and Hanif.",
+      "title": "Chair Lee names Greenacre HPO Cluster tax exemption",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 103.3,
+          "text": "And three, Greenacre in the districts of Councilmembers Abreu, Osei, and Hanif."
+        }
+      ]
+    },
+    {
+      "end_sec": 118.3,
+      "id": "009",
+      "slug": "chair-lee-asks-for-colleague-remarks-none-offered",
+      "start_sec": 111.0,
+      "summary": "Chair Lee asks whether any committee colleagues wish to make remarks on the legislation or resolutions. After a brief pause, no member offers comments, and she moves the committee toward a vote.",
+      "title": "Chair Lee asks for colleague remarks; none offered",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 111.0,
+          "text": "Do any of my colleagues have remarks they want to make on any of these items today?"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 115.8,
+          "text": "No?"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 116.5,
+          "text": "Good?"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 116.9,
+          "text": "Okay, awesome."
+        }
+      ]
+    },
+    {
+      "end_sec": 135.864,
+      "id": "010",
+      "slug": "chair-lee-moves-to-vote-and-asks-clerk-to-call-roll",
+      "start_sec": 118.3,
+      "summary": "Chair Lee announces that the committee will proceed to a vote. She confirms that a clerk is present and asks the clerk to call the roll on all items.",
+      "title": "Chair Lee moves to vote and asks clerk to call roll",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 118.3,
+          "text": "So we will now move to proceed to the vote."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 120.9,
+          "text": "And I, oh wait, do we have a clerk?"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 123.9,
+          "text": "Oh, hi, sorry, I was like, okay."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 126.5,
+          "text": "And now we will ask the clerk to call the roll."
+        }
+      ]
+    },
+    {
+      "end_sec": 145.664,
+      "id": "011",
+      "slug": "clerk-ben-jacobs-opens-roll-call-on-all-items",
+      "start_sec": 135.864,
+      "summary": "Ben Jacobs identifies himself as the committee clerk for the Committee on Finance. He states that he will conduct a roll call vote on all items as described by the chair.",
+      "title": "Clerk Ben Jacobs opens roll call on all items",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 135.864,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 136.564,
+          "text": "Sorry."
+        },
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 137.664,
+          "text": "Ben Jacobs, committee clerk, committee on finance."
+        },
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 139.964,
+          "text": "Roll call vote on all items as described by the chair."
+        }
+      ]
+    },
+    {
+      "end_sec": 204.076,
+      "id": "012",
+      "slug": "roll-call-begins-lee-gennaro-brooks-powers-and-feliz-vote-aye",
+      "start_sec": 145.664,
+      "summary": "Clerk Jacobs calls Chair Lee, who votes aye. Council Members Gennaro, Brooks-Powers, and Feliz then vote aye on all items, with Feliz explicitly stating 'Aye on all.'",
+      "title": "Roll call begins: Lee, Gennaro, Brooks-Powers, and Feliz vote aye",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 145.664,
+          "text": "Chair Lee."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 147.164,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 148.864,
+          "text": "Councilmember Gennaro."
+        },
+        {
+          "speaker": "James F. Gennaro",
+          "t_sec": 150.664,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 152.564,
+          "text": "Councilmember Brooks-Powers."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 153.864,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 155.864,
+          "text": "Councilmember Felice."
+        },
+        {
+          "speaker": "Oswald J. Feliz",
+          "t_sec": 157.864,
+          "text": "Aye on all."
+        },
+        {
+          "speaker": "Keith Polite",
+          "t_sec": 189.176,
+          "text": "I don't know."
+        }
+      ]
+    },
+    {
+      "end_sec": 235.104,
+      "id": "013",
+      "slug": "council-member-abreu-votes-aye-as-roll-call-continues",
+      "start_sec": 204.076,
+      "summary": "Chair Lee calls on Council Member Abreu, who votes aye. The roll call continues with some brief unidentified comments before the chair pauses the vote.",
+      "title": "Council Member Abreu votes aye as roll call continues",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 204.076,
+          "text": "Aburay."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 208.976,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 213.204,
+          "text": "I."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 222.804,
+          "text": "I don't know."
+        }
+      ]
+    },
+    {
+      "end_sec": 276.692,
+      "id": "014",
+      "slug": "chair-lee-holds-vote-open-for-one-more-member-to-reach-quorum",
+      "start_sec": 235.104,
+      "summary": "Chair Lee says the committee is holding the vote open for one more member to arrive. She explains that quorum is needed to allow that person to vote and asks members to stay a little longer.",
+      "title": "Chair Lee holds vote open for one more member to reach quorum",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 235.104,
+          "text": "Okay, and I think we're just holding it open for one more member to come."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 239.604,
+          "text": "And I believe we need quorum in order to allow that person to vote."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 244.504,
+          "text": "So if you guys can stay, that would be great for a little bit."
+        }
+      ]
+    },
+    {
+      "end_sec": 1011.364,
+      "id": "015",
+      "slug": "meeting-pauses-as-staff-coordinate-absent-member-s-return-for-quorum-vote",
+      "start_sec": 276.692,
+      "summary": "The meeting enters a prolonged pause with unidentified speakers discussing a missed sign-up window and staff asking whether a member must return to vote. Keith Polite and council staff coordinate the logistics, and the roll call remains open until the absent member can be brought back.",
+      "title": "Meeting pauses as staff coordinate absent member's return for quorum vote",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 276.692,
+          "text": "Okay, never mind you."
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 286.192,
+          "text": "Did I miss the 26th window?"
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 287.692,
+          "text": "Yes."
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 288.092,
+          "text": "I missed it."
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 289.292,
+          "text": "Aw."
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 289.992,
+          "text": "But I'm going to sign up."
+        },
+        {
+          "speaker": "Keith Polite",
+          "t_sec": 314.36,
+          "text": "One."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 316.36,
+          "text": "Thanks, sorry."
+        },
+        {
+          "speaker": "Keith Polite",
+          "t_sec": 373.26,
+          "text": "Mic check."
+        },
+        {
+          "speaker": "Keith Polite",
+          "t_sec": 384.792,
+          "text": "You guys are free to go."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 447.784,
+          "text": "Do you need me to stay?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 455.684,
+          "text": "What's the question?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 458.984,
+          "text": "And you need him to come back?"
+        },
+        {
+          "speaker": "Keith Polite",
+          "t_sec": 463.664,
+          "text": "Yeah, yeah."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 470.864,
+          "text": "I can, I can, yeah."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 472.364,
+          "text": "And then can I ask him to vote or you need to go and come back?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 476.464,
+          "text": "Okay."
+        }
+      ]
+    },
+    {
+      "end_sec": 1018.264,
+      "id": "016",
+      "slug": "clerk-resumes-roll-call-council-member-marte-votes-aye",
+      "start_sec": 1011.364,
+      "summary": "After the pause, Clerk Ben Jacobs announces the continuation of the roll call vote for the Committee on Finance. He calls Council Member Marte, who votes aye, and the clerk thanks him.",
+      "title": "Clerk resumes roll call; Council Member Marte votes aye",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 1011.364,
+          "text": "Continuation of the roll call vote."
+        },
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 1013.164,
+          "text": "Committee on Finance."
+        },
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 1014.364,
+          "text": "Council Member Marte."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 1015.664,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 1016.564,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 1038.763,
+      "id": "017",
+      "slug": "committee-adopts-all-items-by-17-0-vote",
+      "start_sec": 1018.264,
+      "summary": "Clerk Jacobs reports that the vote is 17 in the affirmative, none in the negative, and no abstentions. He declares all items adopted and closes the vote.",
+      "title": "Committee adopts all items by 17-0 vote",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 1018.264,
+          "text": "By a vote of 17 in the affirmative, none of the negative, and no abstentions, all items are adopted."
+        },
+        {
+          "speaker": "Ben Jacobs",
+          "t_sec": 1024.964,
+          "text": "The vote is now closed."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-03",
+  "duration_sec": 1038.763,
+  "slug": "2026-12-03-1100-am-committee-on-finance",
+  "summary": [
+    "Committee on Finance held a hearing and vote on Int. 1112-A to increase annual expenditure in eight business improvement districts and three preconsidered real property tax exemption resolutions.",
+    "Chair Linda Lee recognized members and outlined the agenda; no colleagues offered remarks before the vote.",
+    "After a prolonged pause to secure quorum, the committee resumed roll call, Council Member Marte voted aye, and all items were adopted 17-0."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE",
+    "LAND_USE"
+  ],
+  "time": "11:00 AM",
+  "title": "Committee on Finance",
+  "topic": "Authorizing an increase in the amount to be expended annually in eight business improvement districts",
+  "video": {
+    "poster": "/og-placeholder.svg",
+    "url": "https://discourse-media.qqlab.io/NYCC-250-8-1_261203-111756/video-web.mp4"
+  }
+}
