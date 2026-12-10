@@ -1,0 +1,745 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 33.788,
+      "id": "001",
+      "slug": "clerk-opens-consumer-and-worker-protection-committee-vote-meeting",
+      "start_sec": 15.0,
+      "summary": "Council staff call the meeting to order, ask attendees to silence phones, and instruct that no one approach the chairs. The clerk then turns the meeting over to the chair with 'You may begin.'",
+      "title": "Clerk opens Consumer and Worker Protection committee vote meeting",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 15.0,
+          "text": "Hello, good morning."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 17.9,
+          "text": "Welcome to today's New York City vote for the Committee on Consumer and Worker Protection."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 23.6,
+          "text": "At this time, please silence all phones."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 26.6,
+          "text": "Moving forward, no one is to approach the chairs."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 29.9,
+          "text": "You may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 45.088,
+      "id": "002",
+      "slug": "chair-epstein-convenes-meeting-to-vote-on-int-244-a-and-int-389-a",
+      "start_sec": 33.788,
+      "summary": "Harvey D. Epstein introduces himself as Chair of Consumer and Worker Protection and states the purpose of the session: voting on proposals 244-A and 389-A.",
+      "title": "Chair Epstein convenes meeting to vote on Int 244-A and Int 389-A",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 33.788,
+          "text": "Good afternoon."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 34.388,
+          "text": "I'm Harvey Epstein, Chair of Consumer and Worker Protection."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 38.388,
+          "text": "Today we're voting on proposal 241A and proposal 389A."
+        }
+      ]
+    },
+    {
+      "end_sec": 60.688,
+      "id": "003",
+      "slug": "epstein-recognizes-committee-members-present",
+      "start_sec": 45.088,
+      "summary": "Epstein runs through the members in attendance, naming Krishnan, De La Rosa, Aldebol, Wilson, Schulman, Oss\u00e9, Hanks and Banks. The ASR garbles several names during the recognition.",
+      "title": "Epstein recognizes committee members present",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 45.088,
+          "text": "I'd like to recognize my colleagues who are here."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 48.688,
+          "text": "Grishnan, De La Rosa, Adabal."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 52.288,
+          "text": "Wilson, Shulman, Osei, Hanks."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 57.788,
+          "text": "Banks?"
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 58.688,
+          "text": "Banks and Banks."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 59.988,
+          "text": "Banks."
+        }
+      ]
+    },
+    {
+      "end_sec": 74.588,
+      "id": "004",
+      "slug": "epstein-jokes-about-the-law-firm-of-hanks-and-banks",
+      "start_sec": 60.688,
+      "summary": "Epstein plays with the order of the names Banks and Hanks, quipping that it sounds like the law firm of Hanks and Banks. The light exchange draws laughter before he moves on.",
+      "title": "Epstein jokes about the 'law firm of Hanks and Banks'",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 60.688,
+          "text": "Is it Banks and Hanks or Hanks and Banks?"
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 62.388,
+          "text": "Hanks and Banks."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 63.588,
+          "text": "Okay."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 63.988,
+          "text": "It's the law firm of Hanks and Banks."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 67.988,
+          "text": "And anchors."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 70.788,
+          "text": "There you go."
+        }
+      ]
+    },
+    {
+      "end_sec": 76.888,
+      "id": "005",
+      "slug": "epstein-notes-council-member-ariola-attending-by-zoom",
+      "start_sec": 74.588,
+      "summary": "Epstein adds Council Member Ariola to the list of members present, noting she is participating remotely over Zoom.",
+      "title": "Epstein notes Council Member Ariola attending by Zoom",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 74.588,
+          "text": "Oh, and Councilmember Areola on Zoom."
+        }
+      ]
+    },
+    {
+      "end_sec": 87.488,
+      "id": "006",
+      "slug": "epstein-recalls-september-joint-micro-mobility-hearing",
+      "start_sec": 76.888,
+      "summary": "Epstein reminds members that in September this committee and the Committee on Transportation and Infrastructure held a 10-hour hearing on micro-mobility in New York City, where many perspectives were heard.",
+      "title": "Epstein recalls September joint micro-mobility hearing",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 76.888,
+          "text": "In September, this committee, the Committee on Transportation and Infrastructure, had a 10-hour hearing on micro-mobility in New York City."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 84.188,
+          "text": "We heard about many different perspectives at this hearing."
+        }
+      ]
+    },
+    {
+      "end_sec": 102.188,
+      "id": "007",
+      "slug": "epstein-cites-two-principles-on-speeding-e-bikes-and-app-accountability",
+      "start_sec": 87.488,
+      "summary": "Epstein says there was broad agreement on two principles: e-bikes that exceed 20 miles per hour have no place on city streets, and third-party dispatch apps must take more responsibility for delivery workers' use of those apps.",
+      "title": "Epstein cites two principles on speeding e-bikes and app accountability",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 87.488,
+          "text": "There are a large agreement about two principles, e-bikes that go over 20 miles an hour have no place in the city streets, and third-party apps which dispatch the delivery workers around the city need to take more responsibility for the delivery workers'use of these apps."
+        }
+      ]
+    },
+    {
+      "end_sec": 126.488,
+      "id": "008",
+      "slug": "epstein-previews-int-244-a-on-class-3-e-bikes-and-int-389-a-on-moped-verification",
+      "start_sec": 102.188,
+      "summary": "Epstein says the two bills advance those principles. He describes 244-A, sponsored by Council Member Hudson, as covering sale, leasing, rental and advertising of Class 3 e-bikes, and 389-A, sponsored by Council Member Restler, as requiring delivery services to verify that contracted workers' mopeds comply with applicable law.",
+      "title": "Epstein previews Int 244-A on Class 3 e-bikes and Int 389-A on moped verification",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 102.188,
+          "text": "The two bills we're voting on today advance those principles."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 104.888,
+          "text": "244A by Councilmember Hudson, we're here with the sale, leasing, rental, and advertising of Class 3 e-bikes."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 112.488,
+          "text": "And proposal 389A by Councilmember Ressler, who's just joined us, would require all delivery services to verify that the moped used"
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 121.088,
+          "text": "used by their contracted delivery workers are in compliance with applicable law, rules, and regulations."
+        }
+      ]
+    },
+    {
+      "end_sec": 130.588,
+      "id": "009",
+      "slug": "epstein-hands-the-floor-to-council-member-restler",
+      "start_sec": 126.488,
+      "summary": "Epstein turns the meeting over to Council Member Restler for his opening statement on the moped verification bill.",
+      "title": "Epstein hands the floor to Council Member Restler",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 126.488,
+          "text": "Now I want to pass it on over to Councilman Ressler for his opening statement."
+        }
+      ]
+    },
+    {
+      "end_sec": 140.088,
+      "id": "010",
+      "slug": "restler-thanks-chair-epstein-and-committee-members",
+      "start_sec": 130.588,
+      "summary": "Lincoln Restler thanks Chair Epstein and the committee members for the chance to share a few words on his legislation.",
+      "title": "Restler thanks Chair Epstein and committee members",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 130.588,
+          "text": "Thank you so much, Chair Epstein."
+        },
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 132.188,
+          "text": "I really appreciate it."
+        },
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 133.288,
+          "text": "And I want to thank all the members of the committee for giving me a chance to just share a few words."
+        }
+      ]
+    },
+    {
+      "end_sec": 148.488,
+      "id": "011",
+      "slug": "restler-illegal-mopeds-are-a-street-safety-problem",
+      "start_sec": 140.088,
+      "summary": "Restler says the proliferation of illegal mopeds on city streets is a safety issue that must be addressed.",
+      "title": "Restler: illegal mopeds are a street safety problem",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 140.088,
+          "text": "I think that we would all agree that the proliferation of illegal mopeds on our streets is a safety issue and one that we need to address."
+        }
+      ]
+    },
+    {
+      "end_sec": 160.588,
+      "id": "012",
+      "slug": "restler-bill-targets-safety-not-punishment-of-workers",
+      "start_sec": 148.488,
+      "summary": "Restler stresses the approach should not be punitive toward workers but should make streets safer for workers, pedestrians, cyclists and everyone else.",
+      "title": "Restler: bill targets safety, not punishment of workers",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 148.488,
+          "text": "We don't want to address it in a way that is punitive toward workers, but we do want to make sure that our streets are safety for the workers themselves, for pedestrians, for cyclists, for all of us."
+        }
+      ]
+    },
+    {
+      "end_sec": 170.788,
+      "id": "013",
+      "slug": "restler-legislation-is-tailored-and-fair-to-the-workforce",
+      "start_sec": 160.588,
+      "summary": "Restler describes the bill as a tailored piece of legislation that is fair to the workforce while demonstrably improving street safety.",
+      "title": "Restler: legislation is tailored and fair to the workforce",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 160.588,
+          "text": "And we've crafted, I think, a tailored piece of legislation that is fair to the workforce and will demonstrably make our streets safer."
+        }
+      ]
+    },
+    {
+      "end_sec": 183.788,
+      "id": "014",
+      "slug": "restler-explains-dmv-registration-requirement-at-point-of-sale",
+      "start_sec": 170.788,
+      "summary": "Restler notes all mopeds must be registered with the DMV at the point of sale under a law passed just last year, yet many illegal mopeds remain on the streets.",
+      "title": "Restler explains DMV registration requirement at point of sale",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 170.788,
+          "text": "You know, right now, all mopeds have to be registered with the DMV at point of sale."
+        },
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 176.988,
+          "text": "But we still, and that was a law that was passed just last year, but we still see many illegal mopeds on our streets."
+        }
+      ]
+    },
+    {
+      "end_sec": 192.088,
+      "id": "015",
+      "slug": "restler-bill-takes-effect-about-a-year-after-passage",
+      "start_sec": 183.788,
+      "summary": "Restler says the legislation takes effect roughly a year after enactment, providing ample time for outreach and education so workers understand they need a legal moped or an alternative vehicle.",
+      "title": "Restler: bill takes effect about a year after passage",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 183.788,
+          "text": "And so what this legislation does is that it takes effect in about a year from the time of it coming into law."
+        }
+      ]
+    },
+    {
+      "end_sec": 202.688,
+      "id": "016",
+      "slug": "restler-outreach-and-education-period-for-workers",
+      "start_sec": 192.088,
+      "summary": "Restler emphasizes the built-in lead time is meant to give workers a chance to learn about the requirement and switch to a compliant vehicle.",
+      "title": "Restler: outreach and education period for workers",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 192.088,
+          "text": "And so there's ample time for outreach and education for workers to better understand that they need to use a legal moped or an alternative vehicle."
+        }
+      ]
+    },
+    {
+      "end_sec": 216.688,
+      "id": "017",
+      "slug": "restler-60-day-grace-period-to-switch-to-a-legal-vehicle",
+      "start_sec": 202.688,
+      "summary": "Restler explains that once the bill takes effect, a worker still using an illegal moped has 60 days to switch to a legal moped or alternative vehicle with no consequence.",
+      "title": "Restler: 60-day grace period to switch to a legal vehicle",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 202.688,
+          "text": "And then once the bill takes effect, if somebody continues to use an illegal moped for making deliveries, they have 60 days to switch."
+        },
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 211.088,
+          "text": "to a legal moped or an alternative vehicle without any consequence."
+        }
+      ]
+    },
+    {
+      "end_sec": 223.188,
+      "id": "018",
+      "slug": "restler-14-months-total-for-workers-to-comply",
+      "start_sec": 216.688,
+      "summary": "Restler sums up the timeline as roughly 14 months of runway for workers to get an illegal moped off the street.",
+      "title": "Restler: 14 months total for workers to comply",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 216.688,
+          "text": "So there's ample time baked in, 14 months, for workers to get their illegal moped off the street."
+        }
+      ]
+    },
+    {
+      "end_sec": 230.488,
+      "id": "019",
+      "slug": "restler-continued-illegal-moped-use-means-no-new-trip-assignments",
+      "start_sec": 223.188,
+      "summary": "Restler says that if a worker continues using an illegal moped after the grace period, they will no longer be assigned delivery trips.",
+      "title": "Restler: continued illegal moped use means no new trip assignments",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 223.188,
+          "text": "If at that time they continue to use an illegal moped, then..."
+        },
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 227.288,
+          "text": "Then they'll no longer be assigned trips to make deliveries."
+        }
+      ]
+    },
+    {
+      "end_sec": 240.288,
+      "id": "020",
+      "slug": "restler-work-reassigned-within-five-days-and-no-deactivations",
+      "start_sec": 230.488,
+      "summary": "Restler says once a worker switches back to a legal vehicle, work must be reassigned within five days, and workers will not be deactivated because of this legislation.",
+      "title": "Restler: work reassigned within five days and no deactivations",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 230.488,
+          "text": "But as soon as they switch back to a legal vehicle, work has to be reassigned within five days."
+        },
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 236.388,
+          "text": "Workers will not be deactivated because of this legislation."
+        }
+      ]
+    },
+    {
+      "end_sec": 254.888,
+      "id": "021",
+      "slug": "restler-message-to-workers-and-app-companies-on-legal-vehicles",
+      "start_sec": 240.288,
+      "summary": "Restler says the bill makes clear to both workers and app companies that deliveries must be made using a legal moped or an alternative vehicle for the safety of the community.",
+      "title": "Restler: message to workers and app companies on legal vehicles",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 240.288,
+          "text": "Instead, we are making clear to workers and to the app companies that..."
+        },
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 245.988,
+          "text": "They have to use a legal moped or an alternative vehicle to make deliveries for the safety of all in our communities."
+        }
+      ]
+    },
+    {
+      "end_sec": 264.688,
+      "id": "022",
+      "slug": "restler-thanks-workers-justice-project-for-edits",
+      "start_sec": 254.888,
+      "summary": "Restler thanks everyone who offered feedback and specifically recognizes the Workers' Justice Project for many helpful rounds of edits.",
+      "title": "Restler thanks Workers' Justice Project for edits",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 254.888,
+          "text": "I really want to thank everyone who's offered thoughtful feedback and input and want to recognize the Workers'Justice Project for many, many helpful rounds of edits through this process."
+        }
+      ]
+    },
+    {
+      "end_sec": 278.388,
+      "id": "023",
+      "slug": "restler-thanks-staff-sarah-swain-and-chief-of-staff-molly-haley",
+      "start_sec": 264.688,
+      "summary": "Restler credits staff member Sarah Swain for her work on the bill, his chief of staff Molly Haley, and others for their input, and thanks the committee for its consideration.",
+      "title": "Restler thanks staff Sarah Swain and chief of staff Molly Haley",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lincoln Restler",
+          "t_sec": 264.688,
+          "text": "I'd like to thank the staff, especially Sarah Swain, for her smart work on this, my chief of staff, Molly Haley, and many others for their input, and thank the members of the committee for their consideration today."
+        }
+      ]
+    },
+    {
+      "end_sec": 284.888,
+      "id": "024",
+      "slug": "epstein-closes-opening-statements-and-moves-to-a-vote",
+      "start_sec": 278.388,
+      "summary": "Epstein confirms there are no other opening statements, thanks Council Member Restler for his remarks, and calls for the vote.",
+      "title": "Epstein closes opening statements and moves to a vote",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 278.388,
+          "text": "No other opening statements."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 279.688,
+          "text": "I want to thank Councilmember Russler for his remarks, and let's go to a vote."
+        }
+      ]
+    },
+    {
+      "end_sec": 297.588,
+      "id": "025",
+      "slug": "clerk-ben-jacobs-opens-roll-call-on-int-244-a-and-int-389-a",
+      "start_sec": 284.888,
+      "summary": "Committee Clerk Ben Jacobs takes over and announces a roll call vote on both Intro 244-A and Intro 389-A.",
+      "title": "Clerk Ben Jacobs opens roll call on Int 244-A and Int 389-A",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 284.888,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 286.888,
+          "text": "Count the Committee on Consumer and Worker Protection, Ben Jacobs, Committee Clerk."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 292.388,
+          "text": "This is the roll call vote on Intro 244A and Intro 389A."
+        }
+      ]
+    },
+    {
+      "end_sec": 355.12,
+      "id": "026",
+      "slug": "roll-call-vote-on-int-244-a-and-int-389-a",
+      "start_sec": 297.588,
+      "summary": "The clerk calls members in turn: Chair Epstein yes, Schulman aye, Brewer yes, De La Rosa yes, Hanks aye, Krishnan aye, Wilson aye, and Ariola aye. Council Member Oss\u00e9 votes aye on all items except Intro 389, on which he abstains.",
+      "title": "Roll call vote on Int 244-A and Int 389-A",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 297.588,
+          "text": "Council Member Epsom, Chair Epsom."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 299.888,
+          "text": "Yes."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 302.456,
+          "text": "Councilmember Shulman."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 304.556,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 306.356,
+          "text": "Councilmember Brewer."
+        },
+        {
+          "speaker": "Gale A. Brewer",
+          "t_sec": 307.456,
+          "text": "Yes."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 308.956,
+          "text": "Councilmember De La Rosa."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 310.856,
+          "text": "Yes."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 313.056,
+          "text": "Councilmember Hanks."
+        },
+        {
+          "speaker": "Kamillah Hanks",
+          "t_sec": 314.656,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 316.656,
+          "text": "Councilmember Christian."
+        },
+        {
+          "speaker": "Shekar Krishnan",
+          "t_sec": 318.456,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 320.356,
+          "text": "Councilmember Osei."
+        },
+        {
+          "speaker": "Chi A. Oss\u00e9",
+          "t_sec": 321.656,
+          "text": "I have an eye on all with the exception of Intro 389, in which I abstain."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 338.82,
+          "text": "Sounds unrelatable."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 340.82,
+          "text": "I don't know."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 343.22,
+          "text": "Councilmember Wilson."
+        },
+        {
+          "speaker": "Carl Wilson",
+          "t_sec": 344.82,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 348.42,
+          "text": "And Councilmember Areola."
+        },
+        {
+          "speaker": "Joann Ariola",
+          "t_sec": 351.52,
+          "text": "I vote aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 364.02,
+      "id": "027",
+      "slug": "int-244-a-adopted-11-0",
+      "start_sec": 355.12,
+      "summary": "The clerk reports the result for Intro 244: 11 in the affirmative, none in the negative, and no abstentions. The Class 3 e-bike disclosure and sales ban bill is adopted.",
+      "title": "Int 244-A adopted 11-0",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 355.12,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 355.52,
+          "text": "That is for intro 244."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 360.02,
+          "text": "It is 11 in the affirmative, none of the negative, no abstentions."
+        }
+      ]
+    },
+    {
+      "end_sec": 372.628,
+      "id": "028",
+      "slug": "int-389-a-adopted-10-0-with-one-abstention",
+      "start_sec": 364.02,
+      "summary": "The clerk reports the result for Intro 389-A: 10 in the affirmative, none in the negative, with one abstention. The moped verification bill is adopted.",
+      "title": "Int 389-A adopted 10-0 with one abstention",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 364.02,
+          "text": "And for intro 389A, it is 10 in the affirmative, none of the negative with one abstention."
+        }
+      ]
+    },
+    {
+      "end_sec": 72000.0,
+      "id": "029",
+      "slug": "epstein-thanks-members-and-adjourns-the-meeting",
+      "start_sec": 372.628,
+      "summary": "Chair Epstein thanks everyone for being present and declares the committee meeting adjourned.",
+      "title": "Epstein thanks members and adjourns the meeting",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 372.628,
+          "text": "Thank you all for being here."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 373.828,
+          "text": "This committee meeting is now adjourned."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-02",
+  "duration_sec": 72000.0,
+  "slug": "2026-12-02-1200-pm-committee-on-consumer-and-worker-protection",
+  "summary": [
+    "Chair Harvey D. Epstein convened the Committee on Consumer and Worker Protection for a roll-call vote on Int 244-A (disclosure requirements and a ban on sales, leases, and rentals of Class 3 e-bikes) and Int 389-A (requiring delivery services to verify that contracted workers use compliant mopeds).",
+    "Epstein framed the bills as following up on a September joint hearing with the Committee on Transportation and Infrastructure, citing agreement that e-bikes exceeding 20 mph do not belong on city streets and that third-party delivery apps must take more responsibility for worker vehicle compliance.",
+    "Sponsor Council Member Lincoln Restler described a roughly 14-month runway with outreach and a 60-day grace period, no worker deactivations, and trip reassignment within five days; the committee adopted Int 244-A 11-0 and Int 389-A 10-0 with one abstention (Council Member Chi A. Oss\u00e9) before adjourning."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE"
+  ],
+  "time": "12:00 PM",
+  "title": "Committee on Consumer and Worker Protection",
+  "topic": "Requiring certain disclosures for sales, leases, or rentals of powered bicycles and powered mobility devices, and prohibiting the sale, lease and rental of class three bicycles with electric assist",
+  "viebit_hash": "KNNEcyLVuGXDvkGV"
+}

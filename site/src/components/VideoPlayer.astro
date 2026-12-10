@@ -1,0 +1,50 @@
+---
+import { embedUrl, watchUrl } from "@lib/viebit";
+
+interface Props {
+  hash: string;
+  startSec: number;
+  title: string;
+}
+
+const { hash, startSec, title } = Astro.props;
+---
+
+<div class="chapter-video aspect-video border border-line bg-black">
+  <iframe
+    class="h-full w-full"
+    src={embedUrl(hash, startSec)}
+    title={title}
+    allow="autoplay; fullscreen; picture-in-picture"
+    referrerpolicy="strict-origin-when-cross-origin"
+    data-chapter-video
+  ></iframe>
+</div>
+<p class="mt-2 text-xs text-muted">
+  Video from the New York City Council's player.
+  <a
+    class="underline decoration-line hover:decoration-civic"
+    href={watchUrl(hash, startSec)}
+    target="_blank"
+    rel="noopener"
+  >
+    Open on the Council's site
+  </a>
+</p>
+
+<script is:inline>
+  // The Council's player has no script API, so a transcript timestamp reloads
+  // it at that second with autoplay on. replace() keeps the reload out of the
+  // page's back-button history.
+  window.seekChapterVideo = (seconds) => {
+    const frame = document.querySelector("[data-chapter-video]");
+    if (!frame) {
+      return;
+    }
+    const url = new URL(frame.src);
+    url.searchParams.set("s", "true");
+    url.searchParams.set("t", String(Math.max(0, Math.floor(Number(seconds) || 0))));
+    frame.contentWindow.location.replace(url.href);
+    frame.scrollIntoView({ block: "nearest", behavior: "smooth" });
+  };
+</script>

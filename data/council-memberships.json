@@ -1,0 +1,3648 @@
+{
+  "fetched_at": "2026-12-06T08:23:28.761723",
+  "source": "https://webapi.legistar.com/v1/nyc/OfficeRecords",
+  "filter": "OfficeRecordBodyName eq 'City Council'",
+  "rows": [
+    {
+      "name": "Tracy L. Boyland",
+      "district": "41",
+      "party": "",
+      "term_start": "1998-01-01",
+      "term_end": "2001-12-31",
+      "source_id": "1126"
+    },
+    {
+      "name": "Una Clarke",
+      "district": "40",
+      "party": "",
+      "term_start": "1992-01-01",
+      "term_end": "1997-12-31",
+      "source_id": "1128"
+    },
+    {
+      "name": "Margarita Lopez",
+      "district": "2",
+      "party": "",
+      "term_start": "1998-01-01",
+      "term_end": "2001-12-31",
+      "source_id": "1147"
+    },
+    {
+      "name": "Gifford Miller",
+      "district": "5",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1152"
+    },
+    {
+      "name": "Bill Perkins",
+      "district": "9",
+      "party": "",
+      "term_start": "1998-01-01",
+      "term_end": "2001-12-31",
+      "source_id": "1154"
+    },
+    {
+      "name": "Madeline T. Provenzano",
+      "district": "13",
+      "party": "",
+      "term_start": "1998-01-01",
+      "term_end": "2001-12-31",
+      "source_id": "1157"
+    },
+    {
+      "name": "Philip Reed",
+      "district": "8",
+      "party": "",
+      "term_start": "1998-01-01",
+      "term_end": "2001-12-31",
+      "source_id": "1158"
+    },
+    {
+      "name": "Thomas White",
+      "district": "28",
+      "party": "",
+      "term_start": "1998-01-01",
+      "term_end": "2001-12-31",
+      "source_id": "1168"
+    },
+    {
+      "name": "Peter F. Vallone",
+      "district": "22",
+      "party": "",
+      "term_start": "1998-01-01",
+      "term_end": "2001-12-31",
+      "source_id": "1171"
+    },
+    {
+      "name": "James S. Oddo",
+      "district": "50",
+      "party": "",
+      "term_start": "1999-02-22",
+      "term_end": "2001-12-31",
+      "source_id": "1175"
+    },
+    {
+      "name": "Christine C. Quinn",
+      "district": "3",
+      "party": "",
+      "term_start": "1999-02-22",
+      "term_end": "2001-12-31",
+      "source_id": "1187"
+    },
+    {
+      "name": "Michael C. Nelson",
+      "district": "48",
+      "party": "",
+      "term_start": "1999-02-22",
+      "term_end": "2001-12-31",
+      "source_id": "1208"
+    },
+    {
+      "name": "Eva S. Moskowitz",
+      "district": "4",
+      "party": "",
+      "term_start": "1999-11-04",
+      "term_end": "2001-12-31",
+      "source_id": "1274"
+    },
+    {
+      "name": "Joel Rivera",
+      "district": "15",
+      "party": "",
+      "term_start": "2001-02-22",
+      "term_end": "2001-12-31",
+      "source_id": "1336"
+    },
+    {
+      "name": "Andrew J. Lanza",
+      "district": "51",
+      "party": "",
+      "term_start": "2001-11-13",
+      "term_end": "2001-12-31",
+      "source_id": "1342"
+    },
+    {
+      "name": "Diana Reyna",
+      "district": "34",
+      "party": "",
+      "term_start": "2001-11-07",
+      "term_end": "2001-12-31",
+      "source_id": "1343"
+    },
+    {
+      "name": "Alan J. Gerson",
+      "district": "1",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1344"
+    },
+    {
+      "name": "Gale A. Brewer",
+      "district": "6",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1346"
+    },
+    {
+      "name": "Robert Jackson",
+      "district": "7",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1347"
+    },
+    {
+      "name": "Miguel Martinez",
+      "district": "10",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1348"
+    },
+    {
+      "name": "G. Oliver Koppell",
+      "district": "11",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1349"
+    },
+    {
+      "name": "Larry B. Seabrook",
+      "district": "12",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1350"
+    },
+    {
+      "name": "Maria Baez",
+      "district": "14",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1351"
+    },
+    {
+      "name": "Helen D. Foster",
+      "district": "16",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1352"
+    },
+    {
+      "name": "Jose M. Serrano",
+      "district": "17",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1353"
+    },
+    {
+      "name": "Tony Avella",
+      "district": "19",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1355"
+    },
+    {
+      "name": "John C. Liu",
+      "district": "20",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1356"
+    },
+    {
+      "name": "Hiram Monserrate",
+      "district": "21",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1357"
+    },
+    {
+      "name": "Peter F. Vallone, Jr.",
+      "district": "22",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1358"
+    },
+    {
+      "name": "David I. Weprin",
+      "district": "23",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1359"
+    },
+    {
+      "name": "James F. Gennaro",
+      "district": "24",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1360"
+    },
+    {
+      "name": "Helen Sears",
+      "district": "25",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1361"
+    },
+    {
+      "name": "Eric N. Gioia",
+      "district": "26",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1362"
+    },
+    {
+      "name": "Leroy G. Comrie, Jr.",
+      "district": "27",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1363"
+    },
+    {
+      "name": "Allan W. Jennings, Jr.",
+      "district": "28",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1364"
+    },
+    {
+      "name": "Melinda R. Katz",
+      "district": "29",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1365"
+    },
+    {
+      "name": "Dennis P. Gallagher",
+      "district": "30",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1366"
+    },
+    {
+      "name": "James Sanders, Jr.",
+      "district": "31",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1367"
+    },
+    {
+      "name": "Joseph P. Addabbo, Jr.",
+      "district": "32",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1368"
+    },
+    {
+      "name": "David Yassky",
+      "district": "33",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1369"
+    },
+    {
+      "name": "Albert Vann",
+      "district": "36",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1371"
+    },
+    {
+      "name": "Erik Martin Dilan",
+      "district": "37",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1372"
+    },
+    {
+      "name": "Bill De Blasio",
+      "district": "39",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1373"
+    },
+    {
+      "name": "Yvette D. Clarke",
+      "district": "40",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1374"
+    },
+    {
+      "name": "Charles Barron",
+      "district": "42",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1375"
+    },
+    {
+      "name": "Simcha Felder",
+      "district": "44",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1376"
+    },
+    {
+      "name": "Kendall Stewart",
+      "district": "45",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1377"
+    },
+    {
+      "name": "Lewis A. Fidler",
+      "district": "46",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1378"
+    },
+    {
+      "name": "Domenic M. Recchia, Jr.",
+      "district": "47",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1379"
+    },
+    {
+      "name": "Michael E. McMahon",
+      "district": "49",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "1380"
+    },
+    {
+      "name": "Gifford Miller",
+      "district": "5",
+      "party": "",
+      "term_start": "1998-01-01",
+      "term_end": "2001-12-31",
+      "source_id": "1641"
+    },
+    {
+      "name": "Sara M. Gonzalez",
+      "district": "38",
+      "party": "",
+      "term_start": "2002-11-07",
+      "term_end": "2003-12-31",
+      "source_id": "1676"
+    },
+    {
+      "name": "Vincent J. Gentile",
+      "district": "43",
+      "party": "",
+      "term_start": "2003-03-18",
+      "term_end": "2003-12-31",
+      "source_id": "1701"
+    },
+    {
+      "name": "Gifford Miller",
+      "district": "5",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1720"
+    },
+    {
+      "name": "Joseph P. Addabbo, Jr.",
+      "district": "32",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1721"
+    },
+    {
+      "name": "Tony Avella",
+      "district": "19",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1722"
+    },
+    {
+      "name": "Maria Baez",
+      "district": "14",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1723"
+    },
+    {
+      "name": "Charles Barron",
+      "district": "42",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1724"
+    },
+    {
+      "name": "Tracy L. Boyland",
+      "district": "41",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1725"
+    },
+    {
+      "name": "Gale A. Brewer",
+      "district": "6",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1726"
+    },
+    {
+      "name": "Yvette D. Clarke",
+      "district": "40",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1727"
+    },
+    {
+      "name": "Leroy G. Comrie, Jr.",
+      "district": "27",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1728"
+    },
+    {
+      "name": "Bill De Blasio",
+      "district": "39",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1729"
+    },
+    {
+      "name": "Erik Martin Dilan",
+      "district": "37",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1730"
+    },
+    {
+      "name": "Simcha Felder",
+      "district": "44",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1731"
+    },
+    {
+      "name": "Lewis A. Fidler",
+      "district": "46",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1732"
+    },
+    {
+      "name": "Helen D. Foster",
+      "district": "16",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1733"
+    },
+    {
+      "name": "Dennis P. Gallagher",
+      "district": "30",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1734"
+    },
+    {
+      "name": "James F. Gennaro",
+      "district": "24",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1735"
+    },
+    {
+      "name": "Vincent J. Gentile",
+      "district": "43",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1736"
+    },
+    {
+      "name": "Alan J. Gerson",
+      "district": "1",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1737"
+    },
+    {
+      "name": "Eric N. Gioia",
+      "district": "26",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1738"
+    },
+    {
+      "name": "Sara M. Gonzalez",
+      "district": "38",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1739"
+    },
+    {
+      "name": "Robert Jackson",
+      "district": "7",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1740"
+    },
+    {
+      "name": "Letitia James",
+      "district": "35",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1741"
+    },
+    {
+      "name": "Allan W. Jennings, Jr.",
+      "district": "28",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1742"
+    },
+    {
+      "name": "Melinda R. Katz",
+      "district": "29",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1743"
+    },
+    {
+      "name": "G. Oliver Koppell",
+      "district": "11",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1744"
+    },
+    {
+      "name": "Andrew J. Lanza",
+      "district": "51",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1745"
+    },
+    {
+      "name": "John C. Liu",
+      "district": "20",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1746"
+    },
+    {
+      "name": "Miguel Martinez",
+      "district": "10",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1747"
+    },
+    {
+      "name": "Margarita Lopez",
+      "district": "2",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1748"
+    },
+    {
+      "name": "Michael E. McMahon",
+      "district": "49",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1749"
+    },
+    {
+      "name": "Hiram Monserrate",
+      "district": "21",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1750"
+    },
+    {
+      "name": "Eva S. Moskowitz",
+      "district": "4",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1751"
+    },
+    {
+      "name": "Michael C. Nelson",
+      "district": "48",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1752"
+    },
+    {
+      "name": "James S. Oddo",
+      "district": "50",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1753"
+    },
+    {
+      "name": "Annabel Palma",
+      "district": "18",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1754"
+    },
+    {
+      "name": "Bill Perkins",
+      "district": "9",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1755"
+    },
+    {
+      "name": "Madeline T. Provenzano",
+      "district": "13",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1756"
+    },
+    {
+      "name": "Christine C. Quinn",
+      "district": "3",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1757"
+    },
+    {
+      "name": "Domenic M. Recchia, Jr.",
+      "district": "47",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1758"
+    },
+    {
+      "name": "Philip Reed",
+      "district": "8",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1759"
+    },
+    {
+      "name": "Diana Reyna",
+      "district": "34",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1760"
+    },
+    {
+      "name": "Joel Rivera",
+      "district": "15",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1761"
+    },
+    {
+      "name": "James Sanders, Jr.",
+      "district": "31",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1762"
+    },
+    {
+      "name": "Larry B. Seabrook",
+      "district": "12",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1763"
+    },
+    {
+      "name": "Helen Sears",
+      "district": "25",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1764"
+    },
+    {
+      "name": "Jose M. Serrano",
+      "district": "17",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2004-12-31",
+      "source_id": "1765"
+    },
+    {
+      "name": "Kendall Stewart",
+      "district": "45",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1766"
+    },
+    {
+      "name": "Peter F. Vallone, Jr.",
+      "district": "22",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1767"
+    },
+    {
+      "name": "Albert Vann",
+      "district": "36",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1768"
+    },
+    {
+      "name": "David I. Weprin",
+      "district": "23",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1769"
+    },
+    {
+      "name": "David Yassky",
+      "district": "33",
+      "party": "",
+      "term_start": "2004-01-01",
+      "term_end": "2005-12-31",
+      "source_id": "1770"
+    },
+    {
+      "name": "Letitia James",
+      "district": "35",
+      "party": "",
+      "term_start": "2003-11-10",
+      "term_end": "2003-12-31",
+      "source_id": "1771"
+    },
+    {
+      "name": "Maria Del Carmen Arroyo",
+      "district": "17",
+      "party": "",
+      "term_start": "2005-02-16",
+      "term_end": "2005-12-31",
+      "source_id": "2104"
+    },
+    {
+      "name": "Rosie Mendez",
+      "district": "2",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2144"
+    },
+    {
+      "name": "Daniel R. Garodnick",
+      "district": "4",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2145"
+    },
+    {
+      "name": "Jessica S. Lappin",
+      "district": "5",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2146"
+    },
+    {
+      "name": "Melissa Mark-Viverito",
+      "district": "8",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2147"
+    },
+    {
+      "name": "Inez E. Dickens",
+      "district": "9",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2148"
+    },
+    {
+      "name": "James Vacca",
+      "district": "13",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2149"
+    },
+    {
+      "name": "Darlene Mealy",
+      "district": "41",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2150"
+    },
+    {
+      "name": "Thomas White, Jr.",
+      "district": "28",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2151"
+    },
+    {
+      "name": "Christine C. Quinn",
+      "district": "3",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2164"
+    },
+    {
+      "name": "Vincent Ignizio",
+      "district": "51",
+      "party": "",
+      "term_start": "2007-03-08",
+      "term_end": "2009-12-31",
+      "source_id": "2422"
+    },
+    {
+      "name": "Mathieu Eugene",
+      "district": "40",
+      "party": "",
+      "term_start": "2007-05-09",
+      "term_end": "2009-12-31",
+      "source_id": "2432"
+    },
+    {
+      "name": "Elizabeth S. Crowley",
+      "district": "30",
+      "party": "",
+      "term_start": "2009-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2495"
+    },
+    {
+      "name": "Julissa Ferreras-Copeland",
+      "district": "21",
+      "party": "",
+      "term_start": "2009-03-17",
+      "term_end": "2009-12-31",
+      "source_id": "2501"
+    },
+    {
+      "name": "Eric A. Ulrich",
+      "district": "32",
+      "party": "",
+      "term_start": "2009-03-17",
+      "term_end": "2009-12-31",
+      "source_id": "2502"
+    },
+    {
+      "name": "Kenneth C. Mitchell",
+      "district": "49",
+      "party": "",
+      "term_start": "2009-03-17",
+      "term_end": "2009-12-31",
+      "source_id": "2514"
+    },
+    {
+      "name": "Alan J. Gerson",
+      "district": "1",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2690"
+    },
+    {
+      "name": "Albert Vann",
+      "district": "36",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2691"
+    },
+    {
+      "name": "Andrew J. Lanza",
+      "district": "51",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2006-12-31",
+      "source_id": "2692"
+    },
+    {
+      "name": "Annabel Palma",
+      "district": "18",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2693"
+    },
+    {
+      "name": "Bill De Blasio",
+      "district": "39",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2695"
+    },
+    {
+      "name": "Bill Perkins",
+      "district": "9",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2696"
+    },
+    {
+      "name": "Charles Barron",
+      "district": "42",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2697"
+    },
+    {
+      "name": "David I. Weprin",
+      "district": "23",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2698"
+    },
+    {
+      "name": "David Yassky",
+      "district": "33",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2700"
+    },
+    {
+      "name": "Dennis P. Gallagher",
+      "district": "30",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2008-04-18",
+      "source_id": "2701"
+    },
+    {
+      "name": "Diana Reyna",
+      "district": "34",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2702"
+    },
+    {
+      "name": "Domenic M. Recchia, Jr.",
+      "district": "47",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2703"
+    },
+    {
+      "name": "Eric N. Gioia",
+      "district": "26",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2704"
+    },
+    {
+      "name": "Erik Martin Dilan",
+      "district": "37",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2705"
+    },
+    {
+      "name": "G. Oliver Koppell",
+      "district": "11",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2707"
+    },
+    {
+      "name": "Gale A. Brewer",
+      "district": "6",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2708"
+    },
+    {
+      "name": "Helen D. Foster",
+      "district": "16",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2709"
+    },
+    {
+      "name": "Helen Sears",
+      "district": "25",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2710"
+    },
+    {
+      "name": "Hiram Monserrate",
+      "district": "21",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2008-12-31",
+      "source_id": "2712"
+    },
+    {
+      "name": "James F. Gennaro",
+      "district": "24",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2713"
+    },
+    {
+      "name": "James S. Oddo",
+      "district": "50",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2714"
+    },
+    {
+      "name": "James S. Oddo",
+      "district": "50",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2715"
+    },
+    {
+      "name": "James Sanders, Jr.",
+      "district": "31",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2716"
+    },
+    {
+      "name": "Joel Rivera",
+      "district": "15",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2717"
+    },
+    {
+      "name": "Joel Rivera",
+      "district": "15",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2718"
+    },
+    {
+      "name": "John C. Liu",
+      "district": "20",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2719"
+    },
+    {
+      "name": "Joseph P. Addabbo, Jr.",
+      "district": "32",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2008-12-31",
+      "source_id": "2720"
+    },
+    {
+      "name": "Kendall Stewart",
+      "district": "45",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2721"
+    },
+    {
+      "name": "Larry B. Seabrook",
+      "district": "12",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2722"
+    },
+    {
+      "name": "Leroy G. Comrie, Jr.",
+      "district": "27",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2723"
+    },
+    {
+      "name": "Letitia James",
+      "district": "35",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2724"
+    },
+    {
+      "name": "Lewis A. Fidler",
+      "district": "46",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2725"
+    },
+    {
+      "name": "Madeline T. Provenzano",
+      "district": "13",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2727"
+    },
+    {
+      "name": "Margarita Lopez",
+      "district": "2",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2728"
+    },
+    {
+      "name": "Maria Baez",
+      "district": "14",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2729"
+    },
+    {
+      "name": "Maria Del Carmen Arroyo",
+      "district": "17",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2730"
+    },
+    {
+      "name": "Melinda R. Katz",
+      "district": "29",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2732"
+    },
+    {
+      "name": "Michael C. Nelson",
+      "district": "48",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2733"
+    },
+    {
+      "name": "Michael C. Nelson",
+      "district": "48",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2734"
+    },
+    {
+      "name": "Michael E. McMahon",
+      "district": "49",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-01-02",
+      "source_id": "2735"
+    },
+    {
+      "name": "Miguel Martinez",
+      "district": "10",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-07-14",
+      "source_id": "2736"
+    },
+    {
+      "name": "Peter F. Vallone, Jr.",
+      "district": "22",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2738"
+    },
+    {
+      "name": "Philip Reed",
+      "district": "8",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2739"
+    },
+    {
+      "name": "Robert Jackson",
+      "district": "7",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2740"
+    },
+    {
+      "name": "Sara M. Gonzalez",
+      "district": "38",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2741"
+    },
+    {
+      "name": "Simcha Felder",
+      "district": "44",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2742"
+    },
+    {
+      "name": "Tony Avella",
+      "district": "19",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2743"
+    },
+    {
+      "name": "Tracy L. Boyland",
+      "district": "41",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2744"
+    },
+    {
+      "name": "Una Clarke",
+      "district": "40",
+      "party": "",
+      "term_start": "1998-01-01",
+      "term_end": "2001-12-31",
+      "source_id": "2745"
+    },
+    {
+      "name": "Vincent J. Gentile",
+      "district": "43",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2009-12-31",
+      "source_id": "2746"
+    },
+    {
+      "name": "Yvette D. Clarke",
+      "district": "40",
+      "party": "",
+      "term_start": "2006-01-01",
+      "term_end": "2007-01-02",
+      "source_id": "2747"
+    },
+    {
+      "name": "Andrew J. Lanza",
+      "district": "51",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2748"
+    },
+    {
+      "name": "Diana Reyna",
+      "district": "34",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2749"
+    },
+    {
+      "name": "Christine C. Quinn",
+      "district": "3",
+      "party": "",
+      "term_start": "2002-01-01",
+      "term_end": "2003-12-31",
+      "source_id": "2751"
+    },
+    {
+      "name": "Ydanis A. Rodriguez",
+      "district": "10",
+      "party": "",
+      "term_start": "2009-11-24",
+      "term_end": "2009-12-31",
+      "source_id": "2768"
+    },
+    {
+      "name": "Charles Barron",
+      "district": "42",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2774"
+    },
+    {
+      "name": "Gale A. Brewer",
+      "district": "6",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2775"
+    },
+    {
+      "name": "Maria Del Carmen Arroyo",
+      "district": "17",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2776"
+    },
+    {
+      "name": "Fernando Cabrera",
+      "district": "14",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2777"
+    },
+    {
+      "name": "Margaret S. Chin",
+      "district": "1",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2778"
+    },
+    {
+      "name": "Leroy G. Comrie, Jr.",
+      "district": "27",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2779"
+    },
+    {
+      "name": "Elizabeth S. Crowley",
+      "district": "30",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2780"
+    },
+    {
+      "name": "Inez E. Dickens",
+      "district": "9",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2781"
+    },
+    {
+      "name": "Erik Martin Dilan",
+      "district": "37",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2782"
+    },
+    {
+      "name": "Daniel Dromm",
+      "district": "25",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2783"
+    },
+    {
+      "name": "Mathieu Eugene",
+      "district": "40",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2784"
+    },
+    {
+      "name": "Simcha Felder",
+      "district": "44",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2010-01-31",
+      "source_id": "2785"
+    },
+    {
+      "name": "Julissa Ferreras-Copeland",
+      "district": "21",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2786"
+    },
+    {
+      "name": "Lewis A. Fidler",
+      "district": "46",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2787"
+    },
+    {
+      "name": "Helen D. Foster",
+      "district": "16",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-09-25",
+      "source_id": "2788"
+    },
+    {
+      "name": "Daniel R. Garodnick",
+      "district": "4",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2789"
+    },
+    {
+      "name": "James F. Gennaro",
+      "district": "24",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2790"
+    },
+    {
+      "name": "Vincent J. Gentile",
+      "district": "43",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2791"
+    },
+    {
+      "name": "Sara M. Gonzalez",
+      "district": "38",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2792"
+    },
+    {
+      "name": "Daniel J. Halloran III",
+      "district": "19",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2793"
+    },
+    {
+      "name": "Vincent Ignizio",
+      "district": "51",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2794"
+    },
+    {
+      "name": "Robert Jackson",
+      "district": "7",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2795"
+    },
+    {
+      "name": "Letitia James",
+      "district": "35",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2796"
+    },
+    {
+      "name": "Peter A. Koo",
+      "district": "20",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2798"
+    },
+    {
+      "name": "G. Oliver Koppell",
+      "district": "11",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2799"
+    },
+    {
+      "name": "Karen Koslowitz",
+      "district": "29",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2800"
+    },
+    {
+      "name": "Brad S. Lander",
+      "district": "39",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2801"
+    },
+    {
+      "name": "Jessica S. Lappin",
+      "district": "5",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2802"
+    },
+    {
+      "name": "Stephen T. Levin",
+      "district": "33",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2803"
+    },
+    {
+      "name": "Melissa Mark-Viverito",
+      "district": "8",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2804"
+    },
+    {
+      "name": "Darlene Mealy",
+      "district": "41",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2805"
+    },
+    {
+      "name": "Rosie Mendez",
+      "district": "2",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2806"
+    },
+    {
+      "name": "Michael C. Nelson",
+      "district": "48",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2807"
+    },
+    {
+      "name": "James S. Oddo",
+      "district": "50",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2808"
+    },
+    {
+      "name": "Annabel Palma",
+      "district": "18",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2809"
+    },
+    {
+      "name": "Domenic M. Recchia, Jr.",
+      "district": "47",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2810"
+    },
+    {
+      "name": "Diana Reyna",
+      "district": "34",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2811"
+    },
+    {
+      "name": "Joel Rivera",
+      "district": "15",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2812"
+    },
+    {
+      "name": "Ydanis A. Rodriguez",
+      "district": "10",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2814"
+    },
+    {
+      "name": "Deborah L. Rose",
+      "district": "49",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2815"
+    },
+    {
+      "name": "James Sanders, Jr.",
+      "district": "31",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-01-01",
+      "source_id": "2816"
+    },
+    {
+      "name": "Larry B. Seabrook",
+      "district": "12",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2012-07-26",
+      "source_id": "2817"
+    },
+    {
+      "name": "Eric A. Ulrich",
+      "district": "32",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2818"
+    },
+    {
+      "name": "James Vacca",
+      "district": "13",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2819"
+    },
+    {
+      "name": "Peter F. Vallone, Jr.",
+      "district": "22",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2820"
+    },
+    {
+      "name": "James G. Van Bramer",
+      "district": "26",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2821"
+    },
+    {
+      "name": "Albert Vann",
+      "district": "36",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2822"
+    },
+    {
+      "name": "Mark S. Weprin",
+      "district": "23",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2823"
+    },
+    {
+      "name": "Thomas White, Jr.",
+      "district": "28",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2010-08-27",
+      "source_id": "2824"
+    },
+    {
+      "name": "Jumaane D. Williams",
+      "district": "45",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2825"
+    },
+    {
+      "name": "Christine C. Quinn",
+      "district": "3",
+      "party": "",
+      "term_start": "2010-01-01",
+      "term_end": "2013-12-31",
+      "source_id": "2829"
+    },
+    {
+      "name": "David G. Greenfield",
+      "district": "44",
+      "party": "",
+      "term_start": "2010-04-07",
+      "term_end": "2013-12-31",
+      "source_id": "3162"
+    },
+    {
+      "name": "Ruben Wills",
+      "district": "28",
+      "party": "",
+      "term_start": "2010-11-30",
+      "term_end": "2013-12-31",
+      "source_id": "3179"
+    },
+    {
+      "name": "Andy L. King",
+      "district": "12",
+      "party": "",
+      "term_start": "2012-12-18",
+      "term_end": "2013-12-31",
+      "source_id": "3197"
+    },
+    {
+      "name": "Donovan J. Richards",
+      "district": "31",
+      "party": "",
+      "term_start": "2013-03-05",
+      "term_end": "2013-12-31",
+      "source_id": "3213"
+    },
+    {
+      "name": "Vanessa L. Gibson",
+      "district": "16",
+      "party": "",
+      "term_start": "2013-12-06",
+      "term_end": "2013-12-31",
+      "source_id": "3329"
+    },
+    {
+      "name": "Maria Del Carmen Arroyo",
+      "district": "17",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2015-12-31",
+      "source_id": "3330"
+    },
+    {
+      "name": "Inez D. Barron",
+      "district": "42",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3331"
+    },
+    {
+      "name": "Fernando Cabrera",
+      "district": "14",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3332"
+    },
+    {
+      "name": "Margaret S. Chin",
+      "district": "1",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3333"
+    },
+    {
+      "name": "Andrew Cohen",
+      "district": "11",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3334"
+    },
+    {
+      "name": "Costa G. Constantinides",
+      "district": "22",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3335"
+    },
+    {
+      "name": "Robert E. Cornegy, Jr.",
+      "district": "36",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3336"
+    },
+    {
+      "name": "Elizabeth S. Crowley",
+      "district": "30",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3337"
+    },
+    {
+      "name": "Laurie A. Cumbo",
+      "district": "35",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3338"
+    },
+    {
+      "name": "Chaim M. Deutsch",
+      "district": "48",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3339"
+    },
+    {
+      "name": "Inez E. Dickens",
+      "district": "9",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2016-12-31",
+      "source_id": "3340"
+    },
+    {
+      "name": "Daniel Dromm",
+      "district": "25",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3341"
+    },
+    {
+      "name": "Rafael L. Espinal, Jr.",
+      "district": "37",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3342"
+    },
+    {
+      "name": "Mathieu Eugene",
+      "district": "40",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3343"
+    },
+    {
+      "name": "Julissa Ferreras-Copeland",
+      "district": "21",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3344"
+    },
+    {
+      "name": "Daniel R. Garodnick",
+      "district": "4",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3345"
+    },
+    {
+      "name": "Vincent J. Gentile",
+      "district": "43",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3346"
+    },
+    {
+      "name": "Vanessa L. Gibson",
+      "district": "16",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3347"
+    },
+    {
+      "name": "David G. Greenfield",
+      "district": "44",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3348"
+    },
+    {
+      "name": "Vincent Ignizio",
+      "district": "51",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2015-07-10",
+      "source_id": "3349"
+    },
+    {
+      "name": "Corey D. Johnson",
+      "district": "3",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3350"
+    },
+    {
+      "name": "Ben Kallos",
+      "district": "5",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3351"
+    },
+    {
+      "name": "Andy L. King",
+      "district": "12",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3352"
+    },
+    {
+      "name": "Peter A. Koo",
+      "district": "20",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3353"
+    },
+    {
+      "name": "Karen Koslowitz",
+      "district": "29",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3354"
+    },
+    {
+      "name": "Rory I. Lancman",
+      "district": "24",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3355"
+    },
+    {
+      "name": "Brad S. Lander",
+      "district": "39",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3356"
+    },
+    {
+      "name": "Stephen T. Levin",
+      "district": "33",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3357"
+    },
+    {
+      "name": "Mark Levine",
+      "district": "7",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3358"
+    },
+    {
+      "name": "Alan N. Maisel",
+      "district": "46",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3359"
+    },
+    {
+      "name": "Melissa Mark-Viverito",
+      "district": "8",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3360"
+    },
+    {
+      "name": "Steven Matteo",
+      "district": "50",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3361"
+    },
+    {
+      "name": "Darlene Mealy",
+      "district": "41",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3362"
+    },
+    {
+      "name": "Carlos Menchaca",
+      "district": "38",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3363"
+    },
+    {
+      "name": "Rosie Mendez",
+      "district": "2",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3364"
+    },
+    {
+      "name": "I. Daneek Miller",
+      "district": "27",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3365"
+    },
+    {
+      "name": "Annabel Palma",
+      "district": "18",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3366"
+    },
+    {
+      "name": "Antonio Reynoso",
+      "district": "34",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3367"
+    },
+    {
+      "name": "Donovan J. Richards",
+      "district": "31",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3368"
+    },
+    {
+      "name": "Ydanis A. Rodriguez",
+      "district": "10",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3369"
+    },
+    {
+      "name": "Deborah L. Rose",
+      "district": "49",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3370"
+    },
+    {
+      "name": "Helen K. Rosenthal",
+      "district": "6",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3371"
+    },
+    {
+      "name": "Ritchie J. Torres",
+      "district": "15",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3372"
+    },
+    {
+      "name": "Mark Treyger",
+      "district": "47",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3373"
+    },
+    {
+      "name": "Eric A. Ulrich",
+      "district": "32",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3374"
+    },
+    {
+      "name": "James Vacca",
+      "district": "13",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3375"
+    },
+    {
+      "name": "Paul A. Vallone",
+      "district": "19",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3376"
+    },
+    {
+      "name": "James G. Van Bramer",
+      "district": "26",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3377"
+    },
+    {
+      "name": "Mark S. Weprin",
+      "district": "23",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2015-06-14",
+      "source_id": "3378"
+    },
+    {
+      "name": "Jumaane D. Williams",
+      "district": "45",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3379"
+    },
+    {
+      "name": "Ruben Wills",
+      "district": "28",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-07-20",
+      "source_id": "3380"
+    },
+    {
+      "name": "Joseph C. Borelli",
+      "district": "51",
+      "party": "",
+      "term_start": "2015-11-24",
+      "term_end": "2017-12-31",
+      "source_id": "3732"
+    },
+    {
+      "name": "Barry S. Grodenchik",
+      "district": "23",
+      "party": "",
+      "term_start": "2014-01-01",
+      "term_end": "2017-12-31",
+      "source_id": "3733"
+    },
+    {
+      "name": "Rafael Salamanca, Jr.",
+      "district": "17",
+      "party": "",
+      "term_start": "2016-03-09",
+      "term_end": "2017-12-31",
+      "source_id": "3750"
+    },
+    {
+      "name": "Bill Perkins",
+      "district": "9",
+      "party": "",
+      "term_start": "2017-03-01",
+      "term_end": "2017-12-31",
+      "source_id": "3765"
+    },
+    {
+      "name": "Adrienne E. Adams",
+      "district": "28",
+      "party": "",
+      "term_start": "2017-11-28",
+      "term_end": "2017-12-31",
+      "source_id": "3777"
+    },
+    {
+      "name": "Adrienne E. Adams",
+      "district": "28",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3784"
+    },
+    {
+      "name": "Alicka Ampry-Samuel",
+      "district": "41",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3785"
+    },
+    {
+      "name": "Diana I. Ayala",
+      "district": "8",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3786"
+    },
+    {
+      "name": "Inez D. Barron",
+      "district": "42",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3787"
+    },
+    {
+      "name": "Joseph C. Borelli",
+      "district": "51",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3788"
+    },
+    {
+      "name": "Justin L. Brannan",
+      "district": "43",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3789"
+    },
+    {
+      "name": "Fernando Cabrera",
+      "district": "14",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3790"
+    },
+    {
+      "name": "Margaret S. Chin",
+      "district": "1",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3791"
+    },
+    {
+      "name": "Andrew Cohen",
+      "district": "11",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2020-12-31",
+      "source_id": "3792"
+    },
+    {
+      "name": "Costa G. Constantinides",
+      "district": "22",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-04-09",
+      "source_id": "3793"
+    },
+    {
+      "name": "Robert E. Cornegy, Jr.",
+      "district": "36",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3794"
+    },
+    {
+      "name": "Laurie A. Cumbo",
+      "district": "35",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3795"
+    },
+    {
+      "name": "Chaim M. Deutsch",
+      "district": "48",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-04-27",
+      "source_id": "3796"
+    },
+    {
+      "name": "Ruben Diaz, Sr.",
+      "district": "18",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3797"
+    },
+    {
+      "name": "Daniel Dromm",
+      "district": "25",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3798"
+    },
+    {
+      "name": "Rafael L. Espinal, Jr.",
+      "district": "37",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2020-01-27",
+      "source_id": "3799"
+    },
+    {
+      "name": "Mathieu Eugene",
+      "district": "40",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3800"
+    },
+    {
+      "name": "Vanessa L. Gibson",
+      "district": "16",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3801"
+    },
+    {
+      "name": "Mark Gjonaj",
+      "district": "13",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3802"
+    },
+    {
+      "name": "Barry S. Grodenchik",
+      "district": "23",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3803"
+    },
+    {
+      "name": "Robert F. Holden",
+      "district": "30",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3804"
+    },
+    {
+      "name": "Corey D. Johnson",
+      "district": "3",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3805"
+    },
+    {
+      "name": "Ben Kallos",
+      "district": "5",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3806"
+    },
+    {
+      "name": "Andy L. King",
+      "district": "12",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2020-10-06",
+      "source_id": "3807"
+    },
+    {
+      "name": "Peter A. Koo",
+      "district": "20",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3808"
+    },
+    {
+      "name": "Karen Koslowitz",
+      "district": "29",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3809"
+    },
+    {
+      "name": "Rory I. Lancman",
+      "district": "24",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2020-11-04",
+      "source_id": "3810"
+    },
+    {
+      "name": "Brad S. Lander",
+      "district": "39",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3811"
+    },
+    {
+      "name": "Stephen T. Levin",
+      "district": "33",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3812"
+    },
+    {
+      "name": "Mark Levine",
+      "district": "7",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3813"
+    },
+    {
+      "name": "Alan N. Maisel",
+      "district": "46",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3814"
+    },
+    {
+      "name": "Steven Matteo",
+      "district": "50",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-11-27",
+      "source_id": "3815"
+    },
+    {
+      "name": "Carlos Menchaca",
+      "district": "38",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3816"
+    },
+    {
+      "name": "I. Daneek Miller",
+      "district": "27",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3817"
+    },
+    {
+      "name": "Francisco P. Moya",
+      "district": "21",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3818"
+    },
+    {
+      "name": "Bill Perkins",
+      "district": "9",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3819"
+    },
+    {
+      "name": "Keith Powers",
+      "district": "4",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3820"
+    },
+    {
+      "name": "Antonio Reynoso",
+      "district": "34",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3821"
+    },
+    {
+      "name": "Donovan J. Richards",
+      "district": "31",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2020-12-02",
+      "source_id": "3822"
+    },
+    {
+      "name": "Carlina Rivera",
+      "district": "2",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3823"
+    },
+    {
+      "name": "Ydanis A. Rodriguez",
+      "district": "10",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3824"
+    },
+    {
+      "name": "Deborah L. Rose",
+      "district": "49",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3825"
+    },
+    {
+      "name": "Helen K. Rosenthal",
+      "district": "6",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3826"
+    },
+    {
+      "name": "Rafael Salamanca, Jr.",
+      "district": "17",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3827"
+    },
+    {
+      "name": "Ritchie J. Torres",
+      "district": "15",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2020-12-31",
+      "source_id": "3828"
+    },
+    {
+      "name": "Mark Treyger",
+      "district": "47",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3829"
+    },
+    {
+      "name": "Eric A. Ulrich",
+      "district": "32",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3830"
+    },
+    {
+      "name": "Paul A. Vallone",
+      "district": "19",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3831"
+    },
+    {
+      "name": "James G. Van Bramer",
+      "district": "26",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3832"
+    },
+    {
+      "name": "Jumaane D. Williams",
+      "district": "45",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2019-03-19",
+      "source_id": "3833"
+    },
+    {
+      "name": "Kalman Yeger",
+      "district": "44",
+      "party": "",
+      "term_start": "2018-01-01",
+      "term_end": "2021-12-31",
+      "source_id": "3834"
+    },
+    {
+      "name": "Farah N. Louis",
+      "district": "45",
+      "party": "",
+      "term_start": "2019-06-04",
+      "term_end": "2021-12-31",
+      "source_id": "4260"
+    },
+    {
+      "name": "Darma V. Diaz",
+      "district": "37",
+      "party": "",
+      "term_start": "2020-12-01",
+      "term_end": "2021-12-31",
+      "source_id": "4371"
+    },
+    {
+      "name": "Kevin C. Riley",
+      "district": "12",
+      "party": "",
+      "term_start": "2021-01-06",
+      "term_end": "2021-12-31",
+      "source_id": "4387"
+    },
+    {
+      "name": "James F. Gennaro",
+      "district": "24",
+      "party": "",
+      "term_start": "2021-02-18",
+      "term_end": "2021-12-31",
+      "source_id": "4415"
+    },
+    {
+      "name": "Selvena N. Brooks-Powers",
+      "district": "31",
+      "party": "",
+      "term_start": "2021-03-19",
+      "term_end": "2021-12-31",
+      "source_id": "4426"
+    },
+    {
+      "name": "Eric Dinowitz",
+      "district": "11",
+      "party": "",
+      "term_start": "2021-04-15",
+      "term_end": "2021-12-31",
+      "source_id": "4436"
+    },
+    {
+      "name": "Oswald J. Feliz",
+      "district": "15",
+      "party": "",
+      "term_start": "2021-04-15",
+      "term_end": "2021-12-31",
+      "source_id": "4437"
+    },
+    {
+      "name": "Adrienne E. Adams",
+      "district": "28",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5210"
+    },
+    {
+      "name": "Diana I. Ayala",
+      "district": "8",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5211"
+    },
+    {
+      "name": "Shaun Abreu",
+      "district": "7",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5212"
+    },
+    {
+      "name": "Joann Ariola",
+      "district": "32",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-02-12",
+      "source_id": "5213"
+    },
+    {
+      "name": "Alexa Avil\u00e9s",
+      "district": "38",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5214"
+    },
+    {
+      "name": "Chris Banks",
+      "district": "42",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5215"
+    },
+    {
+      "name": "Joseph C. Borelli",
+      "district": "51",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-01-31",
+      "source_id": "5216"
+    },
+    {
+      "name": "Erik D. Bottcher",
+      "district": "3",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5217"
+    },
+    {
+      "name": "Justin L. Brannan",
+      "district": "47",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5218"
+    },
+    {
+      "name": "Gale A. Brewer",
+      "district": "6",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5219"
+    },
+    {
+      "name": "Selvena N. Brooks-Powers",
+      "district": "31",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5220"
+    },
+    {
+      "name": "Tiffany L. Cab\u00e1n",
+      "district": "22",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5221"
+    },
+    {
+      "name": "David M. Carr",
+      "district": "50",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5222"
+    },
+    {
+      "name": "Carmen N. De La Rosa",
+      "district": "10",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5223"
+    },
+    {
+      "name": "Eric Dinowitz",
+      "district": "11",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5224"
+    },
+    {
+      "name": "Amanda C. Far\u00edas",
+      "district": "18",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5225"
+    },
+    {
+      "name": "Oswald J. Feliz",
+      "district": "15",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5226"
+    },
+    {
+      "name": "James F. Gennaro",
+      "district": "24",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5227"
+    },
+    {
+      "name": "Jennifer Guti\u00e9rrez",
+      "district": "34",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5228"
+    },
+    {
+      "name": "Shahana K. Hanif",
+      "district": "39",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5229"
+    },
+    {
+      "name": "Kamillah Hanks",
+      "district": "49",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5230"
+    },
+    {
+      "name": "Robert F. Holden",
+      "district": "30",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5231"
+    },
+    {
+      "name": "Crystal Hudson",
+      "district": "35",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5232"
+    },
+    {
+      "name": "Rita C. Joseph",
+      "district": "40",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5233"
+    },
+    {
+      "name": "Shekar Krishnan",
+      "district": "25",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5234"
+    },
+    {
+      "name": "Linda Lee",
+      "district": "23",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5235"
+    },
+    {
+      "name": "Farah N. Louis",
+      "district": "45",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5236"
+    },
+    {
+      "name": "Kristy Marmorato",
+      "district": "13",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5237"
+    },
+    {
+      "name": "Christopher Marte",
+      "district": "1",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5238"
+    },
+    {
+      "name": "Darlene Mealy",
+      "district": "41",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5239"
+    },
+    {
+      "name": "Julie Menin",
+      "district": "5",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5240"
+    },
+    {
+      "name": "Francisco P. Moya",
+      "district": "21",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5241"
+    },
+    {
+      "name": "Mercedes Narcisse",
+      "district": "46",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5242"
+    },
+    {
+      "name": "Sandy Nurse",
+      "district": "37",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5243"
+    },
+    {
+      "name": "Chi A. Oss\u00e9",
+      "district": "36",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5244"
+    },
+    {
+      "name": "Vickie Paladino",
+      "district": "19",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-02-12",
+      "source_id": "5245"
+    },
+    {
+      "name": "Keith Powers",
+      "district": "4",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5246"
+    },
+    {
+      "name": "Lincoln Restler",
+      "district": "33",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5247"
+    },
+    {
+      "name": "Kevin C. Riley",
+      "district": "12",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5248"
+    },
+    {
+      "name": "Carlina Rivera",
+      "district": "2",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-08-20",
+      "source_id": "5249"
+    },
+    {
+      "name": "Yusef Salaam",
+      "district": "9",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5250"
+    },
+    {
+      "name": "Rafael Salamanca, Jr.",
+      "district": "17",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5251"
+    },
+    {
+      "name": "Pierina Ana Sanchez",
+      "district": "14",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5252"
+    },
+    {
+      "name": "Lynn C. Schulman",
+      "district": "29",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5253"
+    },
+    {
+      "name": "Althea V.  Stevens",
+      "district": "16",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5254"
+    },
+    {
+      "name": "Sandra Ung",
+      "district": "20",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5255"
+    },
+    {
+      "name": "Inna Vernikov",
+      "district": "48",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-02-12",
+      "source_id": "5256"
+    },
+    {
+      "name": "Nantasha M. Williams",
+      "district": "27",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5257"
+    },
+    {
+      "name": "Julie Won",
+      "district": "26",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5258"
+    },
+    {
+      "name": "Kalman Yeger",
+      "district": "44",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2024-12-31",
+      "source_id": "5259"
+    },
+    {
+      "name": "Susan Zhuang",
+      "district": "43",
+      "party": "",
+      "term_start": "2024-01-01",
+      "term_end": "2025-12-31",
+      "source_id": "5260"
+    },
+    {
+      "name": "Joann Ariola",
+      "district": "32",
+      "party": "",
+      "term_start": "2025-02-13",
+      "term_end": "2025-12-31",
+      "source_id": "5751"
+    },
+    {
+      "name": "Inna Vernikov",
+      "district": "48",
+      "party": "",
+      "term_start": "2025-02-13",
+      "term_end": "2025-12-31",
+      "source_id": "5752"
+    },
+    {
+      "name": "Vickie Paladino",
+      "district": "19",
+      "party": "",
+      "term_start": "2025-02-13",
+      "term_end": "2025-12-31",
+      "source_id": "5753"
+    },
+    {
+      "name": "Simcha Felder",
+      "district": "44",
+      "party": "",
+      "term_start": "2025-04-16",
+      "term_end": "2025-12-31",
+      "source_id": "5755"
+    },
+    {
+      "name": "Frank Morano",
+      "district": "51",
+      "party": "",
+      "term_start": "2025-05-14",
+      "term_end": "2025-12-31",
+      "source_id": "5756"
+    },
+    {
+      "name": "Shaun Abreu",
+      "district": "7",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5799"
+    },
+    {
+      "name": "Shirley Aldebol",
+      "district": "13",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5800"
+    },
+    {
+      "name": "Joann Ariola",
+      "district": "32",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5801"
+    },
+    {
+      "name": "Alexa Avil\u00e9s",
+      "district": "38",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5802"
+    },
+    {
+      "name": "Chris Banks",
+      "district": "42",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5803"
+    },
+    {
+      "name": "Erik D. Bottcher",
+      "district": "3",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2026-02-03",
+      "source_id": "5804"
+    },
+    {
+      "name": "Gale A. Brewer",
+      "district": "6",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5805"
+    },
+    {
+      "name": "Selvena N. Brooks-Powers",
+      "district": "31",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5806"
+    },
+    {
+      "name": "Tiffany L. Cab\u00e1n",
+      "district": "22",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5807"
+    },
+    {
+      "name": "David M. Carr",
+      "district": "50",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5808"
+    },
+    {
+      "name": "Carmen N. De La Rosa",
+      "district": "10",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5809"
+    },
+    {
+      "name": "Eric Dinowitz",
+      "district": "11",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5810"
+    },
+    {
+      "name": "Elsie Encarnaci\u00f3n",
+      "district": "8",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5811"
+    },
+    {
+      "name": "Harvey D. Epstein",
+      "district": "2",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5812"
+    },
+    {
+      "name": "Amanda C. Far\u00edas",
+      "district": "18",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5813"
+    },
+    {
+      "name": "Simcha Felder",
+      "district": "44",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5814"
+    },
+    {
+      "name": "Oswald J. Feliz",
+      "district": "15",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5815"
+    },
+    {
+      "name": "James F. Gennaro",
+      "district": "24",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5816"
+    },
+    {
+      "name": "Jennifer Guti\u00e9rrez",
+      "district": "34",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5817"
+    },
+    {
+      "name": "Shahana K. Hanif",
+      "district": "39",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5818"
+    },
+    {
+      "name": "Ty Hankerson",
+      "district": "28",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5819"
+    },
+    {
+      "name": "Kamillah Hanks",
+      "district": "49",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5820"
+    },
+    {
+      "name": "Crystal Hudson",
+      "district": "35",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5821"
+    },
+    {
+      "name": "Rita C. Joseph",
+      "district": "40",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5822"
+    },
+    {
+      "name": "Shekar Krishnan",
+      "district": "25",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5823"
+    },
+    {
+      "name": "Linda Lee",
+      "district": "23",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5824"
+    },
+    {
+      "name": "Farah N. Louis",
+      "district": "45",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5825"
+    },
+    {
+      "name": "Virginia Maloney",
+      "district": "4",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5826"
+    },
+    {
+      "name": "Christopher Marte",
+      "district": "1",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5827"
+    },
+    {
+      "name": "Darlene Mealy",
+      "district": "41",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5828"
+    },
+    {
+      "name": "Julie Menin",
+      "district": "5",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5829"
+    },
+    {
+      "name": "Frank Morano",
+      "district": "51",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5830"
+    },
+    {
+      "name": "Mercedes Narcisse",
+      "district": "46",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5831"
+    },
+    {
+      "name": "Sandy Nurse",
+      "district": "37",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5832"
+    },
+    {
+      "name": "Chi A. Oss\u00e9",
+      "district": "36",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5833"
+    },
+    {
+      "name": "Vickie Paladino",
+      "district": "19",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5834"
+    },
+    {
+      "name": "Lincoln Restler",
+      "district": "33",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5835"
+    },
+    {
+      "name": "Kevin C. Riley",
+      "district": "12",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5836"
+    },
+    {
+      "name": "Yusef Salaam",
+      "district": "9",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5837"
+    },
+    {
+      "name": "Pierina Ana Sanchez",
+      "district": "14",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5838"
+    },
+    {
+      "name": "Justin E. Sanchez",
+      "district": "17",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5839"
+    },
+    {
+      "name": "Kayla Santosuosso",
+      "district": "47",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5840"
+    },
+    {
+      "name": "Lynn C. Schulman",
+      "district": "29",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5841"
+    },
+    {
+      "name": "Althea V.  Stevens",
+      "district": "16",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5842"
+    },
+    {
+      "name": "Shanel Thomas-Henry",
+      "district": "21",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5843"
+    },
+    {
+      "name": "Sandra Ung",
+      "district": "20",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5844"
+    },
+    {
+      "name": "Inna Vernikov",
+      "district": "48",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5845"
+    },
+    {
+      "name": "Nantasha M. Williams",
+      "district": "27",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5846"
+    },
+    {
+      "name": "Julie Won",
+      "district": "26",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5847"
+    },
+    {
+      "name": "Phil Wong",
+      "district": "30",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5848"
+    },
+    {
+      "name": "Susan Zhuang",
+      "district": "43",
+      "party": "",
+      "term_start": "2026-01-01",
+      "term_end": "2029-12-31",
+      "source_id": "5849"
+    },
+    {
+      "name": "Harvey D. Epstein",
+      "district": "2",
+      "party": "",
+      "term_start": "2025-12-04",
+      "term_end": "2025-12-31",
+      "source_id": "5850"
+    },
+    {
+      "name": "Carl Wilson",
+      "district": "3",
+      "party": "",
+      "term_start": "2026-05-13",
+      "term_end": "2029-12-31",
+      "source_id": "6218"
+    }
+  ],
+  "verified_at": "2026-12-10T16:35:26.659315+00:00"
+}

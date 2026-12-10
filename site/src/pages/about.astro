@@ -1,0 +1,18 @@
+---
+import BaseLayout from "@layouts/BaseLayout.astro";
+
+export const prerender = true;
+---
+
+<BaseLayout title="About" description="About Council Discourse.">
+  <section class="mx-auto max-w-reading px-4 py-12 md:px-6">
+    <h1 class="font-serif text-4xl font-semibold leading-tight">About</h1>
+    <p class="mt-6 leading-7">
+      Council Discourse is based on automated transcriptions of recordings released by the New York City Council on
+      its
+      <a class="underline decoration-line hover:decoration-civic" href="https://councilnyc.viebit.com/">video site</a>.
+      Transcriptions may contain errors and are not audited by humans.
+    </p>
+    <p class="mt-4 leading-7">Council Discourse was inspired by City Meetings by Vikram Oberoi.</p>
+  </section>
+</BaseLayout>

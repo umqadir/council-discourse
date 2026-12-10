@@ -1,0 +1,385 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 56.5,
+      "id": "001",
+      "slug": "council-staff-opens-the-land-use-committee-vote-and-sets-room-rules",
+      "start_sec": 40.4,
+      "summary": "Council staff welcomes attendees to the New York City Council Committee on Land Use and announces that no one may approach the desk during today's vote. Staff asks that all electronic devices be silenced and then turns the floor over to the chair.",
+      "title": "Council staff opens the Land Use Committee vote and sets room rules",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 40.4,
+          "text": "Good morning everyone and welcome to New York City Council Board on the Committee on Land Use."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 46.9,
+          "text": "At this time during today's vote, no one may approach the desk."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 50.8,
+          "text": "Please silence any electronic devices you may have."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 53.6,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 71.7,
+      "id": "002",
+      "slug": "chair-kevin-riley-opens-the-meeting-and-thanks-subcommittee-chairs",
+      "start_sec": 56.5,
+      "summary": "Council Member Kevin C. Riley introduces himself as Chair of the Committee on Land Use and welcomes those present. He thanks subcommittee Chairs Lewis and Marte for their ongoing leadership.",
+      "title": "Chair Kevin Riley opens the meeting and thanks subcommittee chairs",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 56.5,
+          "text": "Good morning and welcome to a meeting of the Committee on Land Use."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 59.4,
+          "text": "I'm Councilmember Kevin Riley, Chair of this committee."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 62.4,
+          "text": "As always, I want to thank our subcommittee chairs, Chair Lewis and Chair Marte, for their ongoing leadership."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 68.2,
+          "text": "I want to welcome my esteemed colleagues joining me here today."
+        }
+      ]
+    },
+    {
+      "end_sec": 86.7,
+      "id": "003",
+      "slug": "chair-riley-recognizes-attending-and-remote-committee-members",
+      "start_sec": 71.7,
+      "summary": "Chair Riley welcomes his colleagues, naming Chair Lewis, Council Members Brooks-Powers, Cab\u00e1n, Oss\u00e9, Salaam, Encarnaci\u00f3n, Justin Sanchez, and Minority Leader Carr. He notes that Council Member Thomas-Henry is joining remotely.",
+      "title": "Chair Riley recognizes attending and remote committee members",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 71.7,
+          "text": "We are joined by Chair Lewis, Councilmember Brooks Powers, Kaban, Osei, Salam,"
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 77.8,
+          "text": "Encarnacion, Justin Sanchez, Minority Leader Carr, and we're joined remotely by Councilmember Thomas Henry."
+        }
+      ]
+    },
+    {
+      "end_sec": 99.0,
+      "id": "004",
+      "slug": "riley-frames-the-two-school-construction-authority-items-referred-by-landmarks",
+      "start_sec": 86.7,
+      "summary": "Chair Riley explains that the committee is voting on two items referred by the Landmarks Committee. Both are school site selections submitted by the School Construction Authority for locations in Council Member Juan's district in Queens.",
+      "title": "Riley frames the two School Construction Authority items referred by Landmarks",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 86.7,
+          "text": "Today we are voting on two items referred by our Landmarks Committee."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 91.0,
+          "text": "Both of these are the school site and submitted by the school construction authority to be located in Councilmember Juan's district in Queens."
+        }
+      ]
+    },
+    {
+      "end_sec": 133.9,
+      "id": "005",
+      "slug": "riley-describes-lu-0164-and-lu-0165-school-siting-applications",
+      "start_sec": 99.0,
+      "summary": "Chair Riley details the two applications: LU 0164 for a new approximately 972-seat intermediate school at 43-58 11th Street in Long Island City, and LU 0165 for a new approximately 676-seat high school with a District 75 program at 47-51 33rd Street, also in Long Island City. He then invites colleagues to offer comments or questions.",
+      "title": "Riley describes LU 0164 and LU 0165 school siting applications",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 99.0,
+          "text": "We will vote to approve LU's 164 for a new approximately 972 seat intermediate school located at 43-58 11th Street in Long Island City."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 111.6,
+          "text": "We will also vote to approve LU 165 for a new approximately 676 seat high school with District 75 program located at 47-51"
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 125.2,
+          "text": "33rd Street, also in Long Island City."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 128.4,
+          "text": "I would now like to recognize any of my colleagues who have any comments or questions."
+        }
+      ]
+    },
+    {
+      "end_sec": 157.8,
+      "id": "006",
+      "slug": "riley-moves-to-approve-lu-0164-and-lu-0165-with-local-member-support",
+      "start_sec": 133.9,
+      "summary": "With no members seeking to comment, Chair Riley calls for a vote, with the support of the local member, to approve LU 0164 for the 972-seat intermediate school at 43-58 11th Street and LU 0165 for the 676-seat high school with a District 75 program at 47-51 33rd Street. He asks the clerk to call the roll.",
+      "title": "Riley moves to approve LU 0164 and LU 0165 with local member support",
+      "type": "VOTE",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 133.9,
+          "text": "I now call for a vote with the support of the local member to approve LU 164 for a 972 seat intermediate school at 43-58 11th Street Avenue"
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 145.8,
+          "text": "and LU 165 for a 676 high school seat with District 75 program at 4751-33rd Street."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 155.5,
+          "text": "Will the clerk please call the roll?"
+        }
+      ]
+    },
+    {
+      "end_sec": 222.288,
+      "id": "007",
+      "slug": "committee-clerk-william-martin-calls-the-roll-on-the-coupled-items",
+      "start_sec": 157.8,
+      "summary": "Committee clerk William Martin conducts the roll-call vote on the two coupled items. Chair Riley, Lewis, Brooks-Powers, Cab\u00e1n, Abreu, Oss\u00e9, Salaam, Banks, Zhuang, Encarnaci\u00f3n, Sanchez, Thomas-Henry, and Carr are recorded as voting aye.",
+      "title": "Committee clerk William Martin calls the roll on the coupled items",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 157.8,
+          "text": "Good afternoon."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 158.4,
+          "text": "William Martin, committee clerk, roll call vote committee on land use."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 161.4,
+          "text": "Items are coupled."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 163.0,
+          "text": "Chair Riley."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 164.3,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 165.5,
+          "text": "Lewis."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 166.3,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 167.5,
+          "text": "Brooks Powers."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 171.5,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 174.0,
+          "text": "Kaban."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 174.9,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 176.2,
+          "text": "Abraiu."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 178.7,
+          "text": "Osei."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 180.0,
+          "text": "What I."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 181.4,
+          "text": "Salam."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 183.1,
+          "text": "Photo."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 188.9,
+          "text": "Banks."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 190.1,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 191.8,
+          "text": "Zhuang."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 194.8,
+          "text": "Encarnaci\u00f3n."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 196.3,
+          "text": "All right."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 198.2,
+          "text": "Sanchez."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 199.9,
+          "text": "I."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 201.4,
+          "text": "Thomas Henry."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 204.9,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 208.7,
+          "text": "Car."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 210.3,
+          "text": "I don't know."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 215.988,
+          "text": "Councilmember Zhuang."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 217.388,
+          "text": "Aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 231.088,
+      "id": "008",
+      "slug": "both-school-siting-applications-approved-12-0",
+      "start_sec": 222.288,
+      "summary": "The clerk announces a vote of 12 in the affirmative, 0 in the negative, and no abstentions. Both items are approved by the committee as described by the chair.",
+      "title": "Both school siting applications approved 12-0",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 222.288,
+          "text": "With a vote of 12 in the affirmative, 0 in the negative, and no abstentions, both items have been approved by the committee as described by the chair."
+        }
+      ]
+    },
+    {
+      "end_sec": 249.237,
+      "id": "009",
+      "slug": "chair-riley-thanks-participants-and-adjourns-the-meeting",
+      "start_sec": 231.088,
+      "summary": "Chair Riley states that this concludes today's business and thanks the public, his colleagues, council staff, and the sergeant at arms for participating. He declares the meeting adjourned.",
+      "title": "Chair Riley thanks participants and adjourns the meeting",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 231.088,
+          "text": "Okay, that concludes today's business."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 232.488,
+          "text": "I would like to thank the members of the public, my colleagues, council staff, and the sergeant at arms for participating in today's meeting."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 237.688,
+          "text": "This meeting is hereby adjourned."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 238.888,
+          "text": "Thank you."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-01",
+  "duration_sec": 249.237,
+  "slug": "2026-12-01-1130-am-committee-on-land-use",
+  "summary": [
+    "The Committee on Land Use, chaired by Council Member Kevin C. Riley, convened to vote on two School Construction Authority site-selection applications in Long Island City, Queens.",
+    "Both items were approved: LU 0164-2026 for an approximately 972-seat intermediate school at 43-58 11th Street, and LU 0165-2026 for an approximately 676-seat high school with a District 75 program at 47-51 33rd Street.",
+    "The coupled items passed by a roll-call vote of 12 in the affirmative, 0 in the negative, and no abstentions, after which Chair Riley adjourned the meeting."
+  ],
+  "tags": [
+    "VOTE",
+    "LAND_USE"
+  ],
+  "time": "11:30 AM",
+  "title": "Committee on Land Use",
+  "topic": "Landmarks, New, Approximately 972-Seat Intermediate School, Queens (G 260008 SCQ)",
+  "viebit_hash": "akPGg5VcqswoCYrq"
+}
