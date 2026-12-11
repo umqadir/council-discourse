@@ -15,6 +15,7 @@ from .artifacts import (
     read_json,
     read_jsonl,
     sec_to_clock,
+    utterance_end,
     utterance_start,
     write_json,
     write_jsonl,
@@ -475,9 +476,9 @@ def _resolve_chapters(
     if not chapters:
         raise EmptyChaptersError("model returned no usable chapters")
 
-    inferred_duration = duration_seconds or (starts[-1] + 5 if starts else chapters[-1]["start_sec"] + 5)
+    last_end = _last_chapter_end(chapters, utterances, duration_seconds)
     for index, chapter in enumerate(chapters):
-        next_start = chapters[index + 1]["start_sec"] if index + 1 < len(chapters) else inferred_duration
+        next_start = chapters[index + 1]["start_sec"] if index + 1 < len(chapters) else last_end
         chapter["end_sec"] = round(max(chapter["start_sec"] + 1, next_start), 3)
     return chapters
 
@@ -668,12 +669,25 @@ def _with_chapter_ends(
 ) -> list[dict[str, Any]]:
     if not chapters:
         return chapters
-    starts = [utterance_start(row) for row in utterances]
-    inferred_duration = duration_seconds or (starts[-1] + 5 if starts else chapters[-1]["start_sec"] + 5)
+    last_end = _last_chapter_end(chapters, utterances, duration_seconds)
     for index, chapter in enumerate(chapters):
-        next_start = chapters[index + 1]["start_sec"] if index + 1 < len(chapters) else inferred_duration
+        next_start = chapters[index + 1]["start_sec"] if index + 1 < len(chapters) else last_end
         chapter["end_sec"] = round(max(chapter["start_sec"] + 1, next_start), 3)
     return chapters
+
+
+def _last_chapter_end(
+    chapters: list[dict[str, Any]],
+    utterances: list[dict[str, Any]],
+    duration_seconds: float | None,
+) -> float:
+    """The last chapter ends where speech ends, not where the file does: a
+    recording can run for hours after adjournment (Dec 2 2026, 20 hours)."""
+    if not utterances:
+        return duration_seconds or chapters[-1]["start_sec"] + 5
+    last = utterances[-1]
+    speech_end = utterance_end(last, fallback=utterance_start(last) + 5)
+    return min(speech_end, duration_seconds) if duration_seconds else speech_end
 
 
 def _chapter_start_sec(raw: dict[str, Any], starts: list[float]) -> float:

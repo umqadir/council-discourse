@@ -1,6 +1,6 @@
 # Council Discourse
 
-NYC Council meetings, transcribed with named speakers and divided into titled chapters. Live at **[discourse.qqlab.io](https://discourse.qqlab.io)**. Coverage starts late May 2026.
+NYC Council meetings, transcribed with named speakers and divided into titled chapters. Live at **[discourse.qqlab.io](https://discourse.qqlab.io)**. Full coverage starts June 20, 2026, with some earlier meetings back to late May.
 
 Independent project, not affiliated with the New York City Council. Transcripts, speaker names, and chapters are machine-generated and may contain errors.
 

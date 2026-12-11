@@ -40,11 +40,6 @@ jobs:
       - name: Set up uv
         uses: astral-sh/setup-uv@v10.2.0
 
-      - name: Install system tools
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y ffmpeg poppler-utils
-
       # Pause switch. An open "Pipeline needs attention" issue means an outage
       # has been handed to a human: scheduled runs become silent no-ops (green,
       # nothing runs, no failure email), except one real attempt a day. Any

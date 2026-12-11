@@ -238,12 +238,36 @@ function chapterManifestPlugin(manifest) {
       }
       return [
         `export const chapterRoutes = ${JSON.stringify(manifest.routes)};`,
-        // Changes every build so edge-cached chapter HTML is re-rendered after
-        // a deploy that changes templates but not meeting data.
-        `export const buildId = ${JSON.stringify(Date.now().toString(36))};`,
+        // Changes when site code changes, so edge-cached chapter HTML is
+        // re-rendered after a deploy that changes templates but not meeting
+        // data, and survives a redeploy of unchanged code.
+        `export const buildId = ${JSON.stringify(sourceBuildId())};`,
       ].join("\n");
     },
   };
+}
+
+function sourceBuildId() {
+  const hash = crypto.createHash("sha256");
+  const meetingData = path.join(projectDir, "src", "data", "meetings");
+  const add = (file) => hash.update(path.relative(projectDir, file)).update(fs.readFileSync(file));
+  const walk = (dir) => {
+    const entries = fs.readdirSync(dir, { withFileTypes: true });
+    for (const entry of entries.sort((a, b) => (a.name < b.name ? -1 : 1))) {
+      const full = path.join(dir, entry.name);
+      if (entry.isDirectory()) {
+        if (full !== meetingData) walk(full);
+      } else {
+        add(full);
+      }
+    }
+  };
+  walk(path.join(projectDir, "src"));
+  walk(path.join(projectDir, "public"));
+  for (const name of ["astro.config.mjs", "package.json", "pnpm-lock.yaml", "tailwind.config.mjs", "postcss.config.cjs"]) {
+    add(path.join(projectDir, name));
+  }
+  return hash.digest("hex").slice(0, 12);
 }
 
 function binaryBytesPlugin() {

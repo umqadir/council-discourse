@@ -8,6 +8,7 @@ from pipeline.chapterize import (
     _chapter_count_floor,
     _coarse_retry_note,
     _split_serial_voice_votes,
+    _with_chapter_ends,
     chapterize_meeting,
 )
 from pipeline.models import Meeting
@@ -256,3 +257,16 @@ def test_degenerate_cached_chapters_are_not_reused(tmp_path, monkeypatch) -> Non
                         lambda *_a, **_k: (_chapters_response(17), {"elapsed_sec": 0.0, "usage": {}}))
     chapters_path, _ = chapterize_meeting(meeting, write_runlog=False)
     assert len(json.loads(open(chapters_path).read())["chapters"]) == 17
+
+
+def test_last_chapter_ends_at_last_utterance_not_recording_length() -> None:
+    chapters = [
+        {"start_sec": 0.0, "end_sec": 0.0},
+        {"start_sec": 372.628, "end_sec": 0.0},
+    ]
+    utterances = [
+        {"t0": 0.0, "t1": 4.0, "text": "Good afternoon."},
+        {"t0": 373.828, "t1": 375.128, "text": "This committee meeting is now adjourned."},
+    ]
+    result = _with_chapter_ends(chapters, utterances, 72000.0)
+    assert [chapter["end_sec"] for chapter in result] == [372.628, 375.128]
