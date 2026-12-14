@@ -16,7 +16,7 @@ import httpx
 from . import db
 from .artifacts import read_json, write_json
 from .chapterize import FIRST_PASS_CHECKPOINT
-from .config import MEETINGS_DIR, REGISTRY_DB, chaptering_llm_config, naming_llm_config, voxtral_usd_per_audio_hour
+from .config import HTTP_USER_AGENT, MEETINGS_DIR, REGISTRY_DB, chaptering_llm_config, naming_llm_config, voxtral_usd_per_audio_hour
 from .legistar import parse_event_datetime
 from .fetch import _download, fetch_meeting
 from .preflight import budget_exhausted, record_spend
@@ -498,7 +498,8 @@ def _download_agenda(url: str, dest: Path) -> None:
         _download(url, dest)
     except subprocess.CalledProcessError:
         try:
-            with httpx.stream("GET", url, follow_redirects=True, timeout=30) as response:
+            with httpx.stream("GET", url, follow_redirects=True, timeout=30,
+                              headers={"User-Agent": HTTP_USER_AGENT}) as response:
                 answer = f"HTTP {response.status_code}"
         except httpx.HTTPError as exc:
             answer = type(exc).__name__

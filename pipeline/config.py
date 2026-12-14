@@ -15,10 +15,10 @@ VIEBIT_CDN_URL = "https://vbfast-vod.viebit.com/counciln/{hash}/{filename}.{ext}
 LEGISTAR_BASE_URL = "https://webapi.legistar.com/v1/nyc"
 LEGISTAR_INSITE_BASE_URL = "https://legistar.council.nyc.gov"
 
-# council.nyc.gov refuses the default httpx client name with a 403, so every
-# client that talks to the Council's hosts names itself. (This is not what
-# the Dec 2026 Legistar 403s were: those refused every client, see roster.py.)
-HTTP_USER_AGENT = "council-discourse (+https://discourse.qqlab.io)"
+# council.nyc.gov and, since Dec 2026, the Legistar hosts (web API and agenda
+# PDFs) answer 403 to default client names (httpx, curl) and to a name that
+# carries a "+https://" link, so every client names itself plainly.
+HTTP_USER_AGENT = "council-discourse (discourse.qqlab.io)"
 
 HTTP_TIMEOUT_SECONDS = 60
 # September 21: batch again supports diarization. Paired 8-minute hearing and

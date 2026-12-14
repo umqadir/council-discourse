@@ -9,7 +9,7 @@ from collections.abc import Callable
 from pathlib import Path
 
 from . import db
-from .config import MEETINGS_DIR
+from .config import HTTP_USER_AGENT, MEETINGS_DIR
 from .utils import atomic_write_text, utc_now_iso
 from .viebit import cdn_url, normalize_filename, resolve_viebit_hash
 
@@ -38,6 +38,8 @@ def _download(url: str, dest: Path, min_size: int = 1) -> bool:
         "5",
         "--retry-delay",
         "2",
+        "--user-agent",
+        HTTP_USER_AGENT,
         "--output",
         str(tmp),
     ]
