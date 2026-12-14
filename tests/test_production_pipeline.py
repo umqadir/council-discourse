@@ -9,7 +9,13 @@ from pipeline import db
 from pipeline.artifacts import read_jsonl
 from pipeline.cli import main as cli_main
 from pipeline.models import Meeting
-from pipeline.production import merge_results, pending_matrix_json, process_one, select_process_candidates
+from pipeline.production import (
+    _reconcile_artifacts,
+    merge_results,
+    pending_matrix_json,
+    process_one,
+    select_process_candidates,
+)
 from pipeline.stages import transcribe
 from pipeline.voxtral_prod import _transcribe_voxtral_parts_resumable
 
@@ -456,6 +462,32 @@ def test_process_one_uses_configured_production_llm(tmp_path: Path, monkeypatch)
             "llm_api_key_env": "OPENROUTER_API_KEY",
         },
     ]
+
+
+def test_reconcile_refetches_missing_audio_only_when_transcript_is_missing(tmp_path: Path) -> None:
+    conn = db.connect(tmp_path / "registry.db")
+    done = {
+        "fetch_status": "fetched",
+        "transcribe_status": "transcribed",
+        "name_speakers_status": "named",
+        "chapterize_status": "chapterized",
+    }
+    for key in ("kept", "lost"):
+        db.upsert_meeting(conn, {"meeting_key": key, "viebit_filename": key})
+        db.update_meeting(conn, key, done)
+    kept = tmp_path / "meetings" / "kept"
+    kept.mkdir(parents=True)
+    for name in ("utterances.jsonl", "utterances-labeled.jsonl", "utterances-named.jsonl"):
+        (kept / name).write_text("{}\n")
+
+    _reconcile_artifacts(conn, "kept", tmp_path / "meetings")
+    _reconcile_artifacts(conn, "lost", tmp_path / "meetings")
+
+    row = db.get_meeting(conn, "kept")
+    assert (row["fetch_status"], row["transcribe_status"]) == ("fetched", "transcribed")
+    assert row["chapterize_status"] == "pending"
+    row = db.get_meeting(conn, "lost")
+    assert (row["fetch_status"], row["transcribe_status"]) == ("pending", "pending")
 
 
 def test_process_attempts_increment_reset_and_exclude_at_cap(tmp_path: Path, monkeypatch, capsys) -> None:

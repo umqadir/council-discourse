@@ -365,7 +365,6 @@ jobs:
           export RCLONE_CONFIG_R2_ENDPOINT="$R2_ENDPOINT"
           rclone copy "$src" "r2:${R2_BUCKET}/artifacts/${{ matrix.meeting_key }}" \
             --s3-no-check-bucket --transfers 4 --retries 3 \
-            --include "audio.m4a" \
             --include "meeting.json" \
             --include "agenda.txt" \
             --include "captions-clean.jsonl" \

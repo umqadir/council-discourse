@@ -443,11 +443,15 @@ def _reconcile_artifacts(conn: sqlite3.Connection, meeting_key: str, meetings_di
     """
     d = meetings_dir / meeting_key
     row = db.get_meeting(conn, meeting_key)
+    transcript = ["utterances-labeled.jsonl", "utterances.jsonl"]
+    # The audio is not kept between runs and only transcription reads it, so
+    # its absence means a refetch only when the transcript is missing too.
+    audio_needed = [] if all((d / a).exists() for a in transcript) else ["audio.m4a"]
     checks = [
-        ("fetch_status", "fetched", ["audio.m4a"]),
+        ("fetch_status", "fetched", audio_needed),
         # Captions are optional (re-posted recordings have none), so prepare
         # has no artifact that must exist; Voxtral is the transcript source.
-        ("transcribe_status", "transcribed", ["utterances-labeled.jsonl", "utterances.jsonl"]),
+        ("transcribe_status", "transcribed", transcript),
         ("name_speakers_status", "named", ["utterances-named.jsonl"]),
         ("chapterize_status", "chapterized", ["chapters.json"]),
     ]
