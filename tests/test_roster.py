@@ -144,11 +144,23 @@ def test_edge_block_page_counts_as_a_legistar_outage(tmp_path, monkeypatch):
     assert roster.fetch_memberships(force_refresh=True) == rows
 
 
-def test_api_refusing_the_token_is_not_an_outage(tmp_path, monkeypatch):
-    cache = _legistar_down(tmp_path, monkeypatch, '')
+def test_bare_edge_403_counts_as_a_legistar_outage(tmp_path, monkeypatch):
+    # Dec 2026: the Granicus edge returns a bare 403 (no HTML body) to every
+    # client, token or not, during an outage. It is the edge refusing everyone,
+    # not the token being refused, so it rides out on the saved roster like a 5xx.
+    cache = _legistar_down(tmp_path, monkeypatch, _directory({d: f'Member {d}' for d in range(1, 52)}))
     monkeypatch.setattr(roster.httpx.Client, 'get', lambda *a, **kw: _Resp(403, ''))
+    rows = _saved_roster(cache)
+    assert roster.fetch_memberships(force_refresh=True) == rows
+
+
+def test_api_refusing_the_token_is_not_an_outage(tmp_path, monkeypatch):
+    # A 401 is Legistar refusing the token itself - a credential problem a human
+    # must fix - not an outage to ride out silently on the saved roster.
+    cache = _legistar_down(tmp_path, monkeypatch, '')
+    monkeypatch.setattr(roster.httpx.Client, 'get', lambda *a, **kw: _Resp(401, ''))
     _saved_roster(cache)
-    with pytest.raises(RuntimeError, match='HTTP 403') as raised:
+    with pytest.raises(RuntimeError, match='HTTP 401') as raised:
         roster.fetch_memberships(force_refresh=True)
     assert not isinstance(raised.value, roster.RosterSourceUnavailable)
 
