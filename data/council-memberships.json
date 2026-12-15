@@ -1,5 +1,6 @@
 {
-  "fetched_at": "2026-12-06T08:23:28.761723",
+  "fetched_at": "2026-12-14T23:30:31.420941+00:00",
+  "verified_at": "2026-12-14T23:30:31.420941+00:00",
   "source": "https://webapi.legistar.com/v1/nyc/OfficeRecords",
   "filter": "OfficeRecordBodyName eq 'City Council'",
   "rows": [
@@ -3222,7 +3223,7 @@
     {
       "name": "Shaun Abreu",
       "district": "7",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5799"
@@ -3230,7 +3231,7 @@
     {
       "name": "Shirley Aldebol",
       "district": "13",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5800"
@@ -3238,7 +3239,7 @@
     {
       "name": "Joann Ariola",
       "district": "32",
-      "party": "",
+      "party": "Republican",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5801"
@@ -3246,7 +3247,7 @@
     {
       "name": "Alexa Avil\u00e9s",
       "district": "38",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5802"
@@ -3254,7 +3255,7 @@
     {
       "name": "Chris Banks",
       "district": "42",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5803"
@@ -3270,7 +3271,7 @@
     {
       "name": "Gale A. Brewer",
       "district": "6",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5805"
@@ -3278,7 +3279,7 @@
     {
       "name": "Selvena N. Brooks-Powers",
       "district": "31",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5806"
@@ -3286,7 +3287,7 @@
     {
       "name": "Tiffany L. Cab\u00e1n",
       "district": "22",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5807"
@@ -3294,7 +3295,7 @@
     {
       "name": "David M. Carr",
       "district": "50",
-      "party": "",
+      "party": "Republican",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5808"
@@ -3302,7 +3303,7 @@
     {
       "name": "Carmen N. De La Rosa",
       "district": "10",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5809"
@@ -3310,7 +3311,7 @@
     {
       "name": "Eric Dinowitz",
       "district": "11",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5810"
@@ -3318,7 +3319,7 @@
     {
       "name": "Elsie Encarnaci\u00f3n",
       "district": "8",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5811"
@@ -3326,7 +3327,7 @@
     {
       "name": "Harvey D. Epstein",
       "district": "2",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5812"
@@ -3334,7 +3335,7 @@
     {
       "name": "Amanda C. Far\u00edas",
       "district": "18",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5813"
@@ -3342,7 +3343,7 @@
     {
       "name": "Simcha Felder",
       "district": "44",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5814"
@@ -3350,7 +3351,7 @@
     {
       "name": "Oswald J. Feliz",
       "district": "15",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5815"
@@ -3358,7 +3359,7 @@
     {
       "name": "James F. Gennaro",
       "district": "24",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5816"
@@ -3366,7 +3367,7 @@
     {
       "name": "Jennifer Guti\u00e9rrez",
       "district": "34",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5817"
@@ -3374,7 +3375,7 @@
     {
       "name": "Shahana K. Hanif",
       "district": "39",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5818"
@@ -3382,7 +3383,7 @@
     {
       "name": "Ty Hankerson",
       "district": "28",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5819"
@@ -3390,7 +3391,7 @@
     {
       "name": "Kamillah Hanks",
       "district": "49",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5820"
@@ -3398,7 +3399,7 @@
     {
       "name": "Crystal Hudson",
       "district": "35",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5821"
@@ -3406,7 +3407,7 @@
     {
       "name": "Rita C. Joseph",
       "district": "40",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5822"
@@ -3414,7 +3415,7 @@
     {
       "name": "Shekar Krishnan",
       "district": "25",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5823"
@@ -3422,7 +3423,7 @@
     {
       "name": "Linda Lee",
       "district": "23",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5824"
@@ -3430,7 +3431,7 @@
     {
       "name": "Farah N. Louis",
       "district": "45",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5825"
@@ -3438,7 +3439,7 @@
     {
       "name": "Virginia Maloney",
       "district": "4",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5826"
@@ -3446,7 +3447,7 @@
     {
       "name": "Christopher Marte",
       "district": "1",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5827"
@@ -3454,7 +3455,7 @@
     {
       "name": "Darlene Mealy",
       "district": "41",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5828"
@@ -3462,7 +3463,7 @@
     {
       "name": "Julie Menin",
       "district": "5",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5829"
@@ -3470,7 +3471,7 @@
     {
       "name": "Frank Morano",
       "district": "51",
-      "party": "",
+      "party": "Republican",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5830"
@@ -3478,7 +3479,7 @@
     {
       "name": "Mercedes Narcisse",
       "district": "46",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5831"
@@ -3486,7 +3487,7 @@
     {
       "name": "Sandy Nurse",
       "district": "37",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5832"
@@ -3494,7 +3495,7 @@
     {
       "name": "Chi A. Oss\u00e9",
       "district": "36",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5833"
@@ -3502,7 +3503,7 @@
     {
       "name": "Vickie Paladino",
       "district": "19",
-      "party": "",
+      "party": "Republican",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5834"
@@ -3510,7 +3511,7 @@
     {
       "name": "Lincoln Restler",
       "district": "33",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5835"
@@ -3518,7 +3519,7 @@
     {
       "name": "Kevin C. Riley",
       "district": "12",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5836"
@@ -3526,7 +3527,7 @@
     {
       "name": "Yusef Salaam",
       "district": "9",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5837"
@@ -3534,7 +3535,7 @@
     {
       "name": "Pierina Ana Sanchez",
       "district": "14",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5838"
@@ -3542,7 +3543,7 @@
     {
       "name": "Justin E. Sanchez",
       "district": "17",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5839"
@@ -3550,7 +3551,7 @@
     {
       "name": "Kayla Santosuosso",
       "district": "47",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5840"
@@ -3558,7 +3559,7 @@
     {
       "name": "Lynn C. Schulman",
       "district": "29",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5841"
@@ -3566,7 +3567,7 @@
     {
       "name": "Althea V.  Stevens",
       "district": "16",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5842"
@@ -3574,7 +3575,7 @@
     {
       "name": "Shanel Thomas-Henry",
       "district": "21",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5843"
@@ -3582,7 +3583,7 @@
     {
       "name": "Sandra Ung",
       "district": "20",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5844"
@@ -3590,7 +3591,7 @@
     {
       "name": "Inna Vernikov",
       "district": "48",
-      "party": "",
+      "party": "Republican",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5845"
@@ -3598,7 +3599,7 @@
     {
       "name": "Nantasha M. Williams",
       "district": "27",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5846"
@@ -3606,7 +3607,7 @@
     {
       "name": "Julie Won",
       "district": "26",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5847"
@@ -3614,7 +3615,7 @@
     {
       "name": "Phil Wong",
       "district": "30",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5848"
@@ -3622,7 +3623,7 @@
     {
       "name": "Susan Zhuang",
       "district": "43",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-01-01",
       "term_end": "2029-12-31",
       "source_id": "5849"
@@ -3638,11 +3639,10 @@
     {
       "name": "Carl Wilson",
       "district": "3",
-      "party": "",
+      "party": "Democrat",
       "term_start": "2026-05-13",
       "term_end": "2029-12-31",
       "source_id": "6218"
     }
-  ],
-  "verified_at": "2026-12-14T21:42:39.091649+00:00"
+  ]
 }
