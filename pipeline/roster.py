@@ -165,15 +165,10 @@ def _fetch_office_records(token):
                     LEGISTAR_BASE_URL + "/OfficeRecords", params={
                         "token": token, "$filter": "OfficeRecordBodyName eq 'City Council'",
                         "$orderby": "OfficeRecordId", "$top": 1000, "$skip": len(records)}))
-                # The API answers in JSON with 200. Anything else is its edge, not
-                # the API: a 5xx/429 blip, or a 403 "Access Denied" the Granicus
-                # edge returns to every client during an outage (Dec 2026) - bare
-                # or as an HTML page, independent of the token. All of these are
-                # the source being down, ridden out on the saved roster. A 401 is
-                # the token itself being refused - a credential problem a human
-                # must fix - so it, and any other unexpected status, fails hard.
-                if (response.status_code in _TRANSIENT_STATUS or response.status_code == 403
-                        or "html" in response.headers.get("content-type", "")):
+                # The API answers in JSON. A web page is its edge or a maintenance
+                # screen answering for it (Dec 2026: "Access Denied", HTTP 403, for
+                # every client during a Granicus outage), so the API is down.
+                if response.status_code in _TRANSIENT_STATUS or "html" in response.headers.get("content-type", ""):
                     raise RosterSourceUnavailable(f"Legistar membership fetch failed: HTTP {response.status_code}")
                 if response.status_code != 200:
                     raise RuntimeError(f"Legistar membership fetch failed: HTTP {response.status_code}")
