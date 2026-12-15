@@ -1,0 +1,425 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 37.9,
+      "id": "001",
+      "slug": "committee-staff-opens-land-use-vote-and-sets-decorum-rules",
+      "start_sec": 23.5,
+      "summary": "Council staff welcomes attendees to the New York City Council vote for the Committee on Land Use. Staff instructs that no one approach the dais, asks that all devices be silenced, and invites the chair to begin.",
+      "title": "Committee staff opens Land Use vote and sets decorum rules",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 23.5,
+          "text": "Good morning and welcome to the New York City Council vote for the Committee on Land Use."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 29.3,
+          "text": "At this time, no one is to approach the dais."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 32.1,
+          "text": "Please put all devices on silent."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 34.8,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 43.7,
+      "id": "002",
+      "slug": "chair-riley-convenes-committee-on-land-use-meeting",
+      "start_sec": 37.9,
+      "summary": "Council Member Kevin C. Riley opens the meeting as chair of the Committee on Land Use. He identifies himself and formally begins the proceedings.",
+      "title": "Chair Riley convenes Committee on Land Use meeting",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 37.9,
+          "text": "Good morning and welcome to a meeting of the Committee on Land Use."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 40.7,
+          "text": "I'm Councilmember Kevin Riley, Chair of this committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 68.2,
+      "id": "003",
+      "slug": "chair-riley-thanks-subcommittee-chairs-and-welcomes-members",
+      "start_sec": 43.7,
+      "summary": "Chair Riley thanks subcommittee Chairs Lewis and Marte for their leadership. He welcomes colleagues including Chair Lewis, Majority Leader Abreu, Minority Leader Carr, Brooks-Powers, Oss\u00e9, Salaam, Banks, Zhuang, Encarnaci\u00f3n, Sanchez, Thomas-Henry, and remotely Council Member Cab\u00e1n.",
+      "title": "Chair Riley thanks subcommittee chairs and welcomes members",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 43.7,
+          "text": "As always, I want to thank our subcommittee chairs, Chair Lewis and Chair Marte for their ongoing leadership."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 49.8,
+          "text": "I want to welcome my esteemed colleagues joining me today, including Chair Lewis, Majority Leader Abreu, Minority Leader Carr, Councilmember Brooks Powers, Osei, Salam, Banks, Zhuang, Encarnacion,"
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 63.7,
+          "text": "Sanchez, Thomas Henry, and remotely by Councilmember Cabon."
+        }
+      ]
+    },
+    {
+      "end_sec": 112.9,
+      "id": "004",
+      "slug": "chair-riley-outlines-hpd-s-east-138th-street-exterior-street-project",
+      "start_sec": 68.2,
+      "summary": "Chair Riley says two projects are before the committee. He details LUs 161, 162, and 163 for the East 138th Street and Exterior Street proposal by HPD in Council Member Encarnaci\u00f3n's Bronx district, including a zoning special permit, waterfront authorization, UDAP approvals, disposition of city-owned property, and two mixed-use buildings with 100% affordable housing, about 537 units, community facility, commercial, and open space.",
+      "title": "Chair Riley outlines HPD's East 138th Street/Exterior Street project",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 68.2,
+          "text": "Today, we are voting on two projects referred to us by our subcommittees."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 72.6,
+          "text": "We will vote to approve LUs 161, 162, and 163 related to the East 138th and Exterior Street proposal by HPD and Councilmember Encarnacion's district in the Bronx."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 86.1,
+          "text": "The related actions include a zoning special permit, waterfront,"
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 90.1,
+          "text": "authorization and a UDAP approvals, including the disposition of city-owned property, which together will facilitate the development of two mixed-use buildings"
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 102.0,
+          "text": "with 100% affordable housing and approximately 537 new units, as well as community facility,"
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 110.4,
+          "text": "commercial, and open space."
+        }
+      ]
+    },
+    {
+      "end_sec": 131.8,
+      "id": "005",
+      "slug": "chair-riley-describes-cozy-corner-sidewalk-caf-application",
+      "start_sec": 112.9,
+      "summary": "Chair Riley announces the committee will also vote on LU 158, a request for revocable consent to operate a sidewalk caf\u00e9 for Cozy Corner. The application covers approximately 28 tables and 56 seats at an existing restaurant in Ridgewood, Queens, in Council Member Zhuang's district.",
+      "title": "Chair Riley describes Cozy Corner sidewalk caf\u00e9 application",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 112.9,
+          "text": "And we'll also vote to approve LU 158, a request to grant irrevocable consent to operate a sidewalk cafe"
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 120.8,
+          "text": "for Cozy Corner with approximately 28 tables and 56 seats at the existing restaurant in Ridgewood, Queens in Councilmember Wong's district."
+        }
+      ]
+    },
+    {
+      "end_sec": 150.5,
+      "id": "006",
+      "slug": "chair-riley-moves-to-approve-both-land-use-items-and-calls-roll",
+      "start_sec": 131.8,
+      "summary": "Chair Riley calls for a vote with support of local members to approve LUs 161, 162, and 163 for the HPD East 138th Street/Exterior Street project and LU 158 for the Cozy Corner sidewalk caf\u00e9. He asks the clerk to call the roll.",
+      "title": "Chair Riley moves to approve both Land Use items and calls roll",
+      "type": "VOTE",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 131.8,
+          "text": "I will now call for a vote with the support of local members to approve LUs 161 and 162 and 163 for the East 138th and Exterior Street proposal by HPD"
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 143.9,
+          "text": "and LUs 158 for the Cozy Corner Sidewalk Cafe proposal."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 148.0,
+          "text": "Will the clerk please call the roll?"
+        }
+      ]
+    },
+    {
+      "end_sec": 213.004,
+      "id": "007",
+      "slug": "clerk-calls-roll-on-coupled-land-use-items-initial-tally-12-0",
+      "start_sec": 150.5,
+      "summary": "Committee Clerk Matthew DiStefano calls the roll on all coupled items. Multiple members vote aye, and the clerk announces an initial vote of 12 affirmative, zero negative, and no abstentions.",
+      "title": "Clerk calls roll on coupled Land Use items; initial tally 12-0",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 150.5,
+          "text": "Matthew DiStefano, Committee Clerk, Committee on Land Use."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 153.7,
+          "text": "Roll call vote."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 154.8,
+          "text": "All items are coupled."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 156.3,
+          "text": "Chair Riley."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 157.4,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 158.9,
+          "text": "Lewis."
+        },
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 159.9,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 161.4,
+          "text": "Brooks Powers."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 164.5,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 166.6,
+          "text": "Caban."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 172.536,
+          "text": "Abreu."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 173.436,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 175.036,
+          "text": "Osei."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 177.936,
+          "text": "Salam."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 180.336,
+          "text": "For that."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 182.036,
+          "text": "Banks."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 183.136,
+          "text": "All right."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 184.536,
+          "text": "Zhuang."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 185.936,
+          "text": "I."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 187.336,
+          "text": "Encarnaci\u00f3n."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 189.536,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 190.936,
+          "text": "Justin Sanchez."
+        },
+        {
+          "speaker": "Justin E. Sanchez",
+          "t_sec": 192.736,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 193.836,
+          "text": "Thomas Henry."
+        },
+        {
+          "speaker": "Shanel Thomas-Henry",
+          "t_sec": 195.436,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 196.836,
+          "text": "Carr."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 198.136,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 200.236,
+          "text": "Come on."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 203.604,
+          "text": "By a vote of 12, any affirmative, zero in the negative, and no abstentions, the items have been adopted as indicated by the chair."
+        }
+      ]
+    },
+    {
+      "end_sec": 257.652,
+      "id": "008",
+      "slug": "roll-call-held-open-cab-n-votes-remotely-final-tally-13-0",
+      "start_sec": 213.004,
+      "summary": "Staff keeps the roll call open briefly. Council Member Tiffany L. Cab\u00e1n joins remotely and votes aye. The clerk then announces the final vote as 13 affirmative, zero negative, and no abstentions.",
+      "title": "Roll call held open; Cab\u00e1n votes remotely, final tally 13-0",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 213.004,
+          "text": "Just going to keep it open for one second."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 244.004,
+          "text": "Hi, Chair."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 244.504,
+          "text": "I'm online."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 247.752,
+          "text": "Continuation of roll call vote."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 249.652,
+          "text": "Council member, come on."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 251.452,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 251.852,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 253.452,
+          "text": "The vote is now 13 in the affirmative, zero in the negative, and no abstentions."
+        }
+      ]
+    },
+    {
+      "end_sec": 266.652,
+      "id": "009",
+      "slug": "chair-riley-adjourns-committee-on-land-use-meeting",
+      "start_sec": 257.652,
+      "summary": "Chair Riley concludes the business of the meeting. He thanks members of the public, colleagues, council members, staff, and the sergeant at arms, and then adjourns the meeting.",
+      "title": "Chair Riley adjourns Committee on Land Use meeting",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 257.652,
+          "text": "That concludes today's business."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 258.852,
+          "text": "I would like to thank the members of the public, my colleagues, council members, staff, and the sergeant at arms for participating in today's meeting."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 264.952,
+          "text": "This meeting is hereby adjourned."
+        },
+        {
+          "speaker": "Kevin C. Riley",
+          "t_sec": 266.252,
+          "text": "Thank you."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-15",
+  "duration_sec": 270.272,
+  "slug": "2026-12-15-1130-am-committee-on-land-use",
+  "summary": [
+    "Committee on Land Use convened for a vote on two land use items: HPD's East 138th Street/Exterior Street affordable housing project (LUs 161, 162, 163) and the Cozy Corner sidewalk caf\u00e9 application (LU 158).",
+    "Chair Riley outlined both projects, then the clerk called a roll call on all coupled items; the initial tally was 12-0.",
+    "Council Member Cab\u00e1n joined remotely and voted aye, making the final vote 13-0; Chair Riley adjourned the meeting."
+  ],
+  "tags": [
+    "VOTE",
+    "LAND_USE"
+  ],
+  "time": "11:30 AM",
+  "title": "Committee on Land Use",
+  "topic": "Zoning, Cozy Corner, Queens (D 2650082809 SWQ)",
+  "viebit_hash": "KMXObfNKQMuZ83NO"
+}

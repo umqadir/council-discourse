@@ -1,0 +1,3149 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 40.7,
+      "id": "001",
+      "slug": "committee-staff-opens-hearing-and-explains-appearance-card-procedures",
+      "start_sec": 21.5,
+      "summary": "Council staff welcomes attendees to the Committee on Technology hearing, asks for silence on electronic devices, and instructs those wishing to testify to fill out appearance cards with Sergeant-at-Arms officers.",
+      "title": "Committee staff opens hearing and explains appearance-card procedures",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 21.5,
+          "text": "Good morning and welcome to today's New York City Council hearing for the Committee on Technology."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 26.9,
+          "text": "At this time, we please ask to do silence on electronic devices."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 30.8,
+          "text": "If you would like to fill out an appearance card, then please see one of the sergeant arm officers and we would gladly have you fill out one."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 36.4,
+          "text": "Also, moving forward, those who approach the front desk, chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 57.3,
+      "id": "002",
+      "slug": "chair-de-la-rosa-opens-hearing-on-311-legislation",
+      "start_sec": 40.7,
+      "summary": "Chair Carmen De La Rosa convenes the Committee on Technology hearing and states the purpose is to consider legislation to improve New York City's 311 system and services. She introduces herself as chair and frames the hearing.",
+      "title": "Chair De La Rosa opens hearing on 311 legislation",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 40.7,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 42.6,
+          "text": "Good morning, everyone, and welcome to our hearing."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 44.8,
+          "text": "I am Councilmember Carmen De La Rosa, Chair of the Committee on Technology."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 48.9,
+          "text": "Today, we will be considering the following legislation intended, among other things, to improve New York City's 311 system and services it provides."
+        }
+      ]
+    },
+    {
+      "end_sec": 118.1,
+      "id": "003",
+      "slug": "chair-de-la-rosa-lists-six-311-related-bills-on-today-s-agenda",
+      "start_sec": 57.3,
+      "summary": "De La Rosa reads the bills: Intros 162, 169, 170, 487, 720, and 852, naming sponsors and topics including dog runs, mobile apps, live chat, translation, .gov domains, and proof of action.",
+      "title": "Chair De La Rosa lists six 311-related bills on today's agenda",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 57.3,
+          "text": "Intro 162, sponsored by me in relation to adding 311 complaint categories for dog runs."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 63.7,
+          "text": "Intro 169, sponsored by Councilmember Dinowitz in relation to creating a mobile application to support efficient handling of 311 service requests by city employees."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 73.8,
+          "text": "Intro 170, also by Councilmember Dinowitz, in relation to requiring 311 customer service centers to provide live chat functionality."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 83.6,
+          "text": "Intro 487, sponsored by Councilmember Ung, in relation to requiring human translation."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 90.1,
+          "text": "of the 311 app."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 92.3,
+          "text": "Intro 720, sponsored by Councilmember Salam, in relation to top-level domain name requirement for websites maintained by city agencies, and Intro 852, sponsored by Deputy Speaker Williams,"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 105.6,
+          "text": "in relation to requiring the 311 Customer Service Center to indicate that an agency is unable to respond to a service request or complaint."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 114.6,
+          "text": "And implement protocols providing proof of action."
+        }
+      ]
+    },
+    {
+      "end_sec": 167.9,
+      "id": "004",
+      "slug": "chair-de-la-rosa-highlights-prior-311-hearing-and-system-importance",
+      "start_sec": 118.1,
+      "summary": "De La Rosa notes a recent September hearing and says today continues 311 oversight, following up on unanswered questions. She calls 311 a key communication channel and says the committee wants it resilient, accessible, user-friendly, and effective.",
+      "title": "Chair De La Rosa highlights prior 311 hearing and system importance",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 118.1,
+          "text": "Only a few months ago, we held a hearing on 311, during which we discussed many aspects of our 311 systems and several bills."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 125.6,
+          "text": "Today, we will continue our discussion of 311-related legislation."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 129.3,
+          "text": "I would also like to follow up on some of the questions that were not fully answered in September."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 135.0,
+          "text": "311 is one of the most important tools we have for providing New Yorkers with information, and it serves as the main channel of communication between the public and the city agencies."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 145.5,
+          "text": "Its data is used in many analysis, and we hope the 311 system remains available and continues to improve so that it can better serve New Yorkers."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 154.9,
+          "text": "We look forward to hearing from the administration, advocates, and members of the public about these bills, as well as broader opportunities to make New York City 311 more resilient, accessible, user-friendly, and effective for all New Yorkers."
+        }
+      ]
+    },
+    {
+      "end_sec": 185.8,
+      "id": "005",
+      "slug": "chair-de-la-rosa-thanks-committee-staff-for-hearing-preparation",
+      "start_sec": 167.9,
+      "summary": "De La Rosa thanks Technology Committee staff, Legislative Council Arvin Bayofsky, Legislation and Budget Director Hiba Imad, and communications staff for preparing the hearing.",
+      "title": "Chair De La Rosa thanks committee staff for hearing preparation",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 167.9,
+          "text": "I'd like to thank the Technology Committee staff, Legislative Council, Arvin Bayofsky, and my Legislation and Budget Director, Hiba Imad, as well as my Communications Director,"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 179.8,
+          "text": "free-for-all."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 180.0,
+          "text": "Familia for their work in putting together today's hearing."
+        }
+      ]
+    },
+    {
+      "end_sec": 266.3,
+      "id": "006",
+      "slug": "chair-de-la-rosa-reads-council-member-ung-s-statement-on-intro-487",
+      "start_sec": 185.8,
+      "summary": "De La Rosa reads a statement for Council Member Ung, sponsor of Intro 487, which requires human translation of the 311 mobile app. The statement says non-English speakers rely on confusing machine translation and that human translators are needed across designated city languages.",
+      "title": "Chair De La Rosa reads Council Member Ung's statement on Intro 487",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 185.8,
+          "text": "So I will now read a statement on behalf of Councilmember Ong, who is sponsor of Intro 487, but unfortunately could not attend to deliver her statement this morning."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 198.1,
+          "text": "Thank you, Chair De La Rosa, for convening today's Committee on Technology's hearing and for hearing my bill, Intro 487, which requires human translation for New York City 311 mobile app."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 209.0,
+          "text": "For millions of New Yorkers, 311 is the fastest and most convenient way to report quality of life issues and request city services."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 217.3,
+          "text": "Yet right now, non-English speakers are forced to rely on machine translation."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 222.5,
+          "text": "Since taking office, I have heard repeatedly from my constituents in Flushing and across the city that machine translation websites are often confusing, inaccurate, or even completely unintelligible."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 235.8,
+          "text": "Intro 487 ensures that the Office of Technology and Innovation uses qualified human translators for the 311 app across our designated city languages and keeps new service updates translated."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 250.1,
+          "text": "So every New Yorker can access city government without getting lost in translation."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 255.1,
+          "text": "I look forward to hearing from Moti on this bill."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 258.5,
+          "text": "We will also hear from Councilmember Salam when he arrives, who will deliver opening remarks on his bill."
+        }
+      ]
+    },
+    {
+      "end_sec": 286.0,
+      "id": "007",
+      "slug": "chair-de-la-rosa-outlines-witness-order-for-oti-and-public-testimony",
+      "start_sec": 266.3,
+      "summary": "De La Rosa says the committee will hear from the Office of Technology and Innovation, followed by public testimony, and welcomes OTI Deputy Commissioner Joe Morrisrow. She also notes Council Member Salaam will deliver remarks on his bill when he arrives.",
+      "title": "Chair De La Rosa outlines witness order for OTI and public testimony",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 266.3,
+          "text": "And today we will hear testimonies from the Office of Technology and Innovation."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 270.9,
+          "text": "followed by any public testimony."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 272.8,
+          "text": "I now want to welcome once again Joe Morris or Morris Morris Rowe."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 278.6,
+          "text": "OTI Deputy Commissioner for 311 and turn to our Committee Counsel, Irene Bajowski."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 284.0,
+          "text": "This is where I'm in."
+        }
+      ]
+    },
+    {
+      "end_sec": 305.172,
+      "id": "008",
+      "slug": "committee-counsel-swears-in-oti-deputy-commissioner-morrisrow",
+      "start_sec": 286.0,
+      "summary": "Committee counsel asks Deputy Commissioner Morris-Rowe to raise his right hand and affirm to tell the truth and respond honestly to Council Member questions before testimony begins.",
+      "title": "Committee counsel swears in OTI Deputy Commissioner Morrisrow",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 286.0,
+          "text": "Thank you, Chair."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 286.7,
+          "text": "Good morning, everyone."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 287.9,
+          "text": "Commissioner Morris-Rowe, before you begin, I'd like to ask you to raise your right hand."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 294.0,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 294.9,
+          "text": "Do you affirm to tell the truth and respond honestly to Councilmember questions?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 299.8,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 300.2,
+          "text": "May I begin your testimony?"
+        }
+      ]
+    },
+    {
+      "end_sec": 356.472,
+      "id": "009",
+      "slug": "deputy-commissioner-morrisrow-introduces-oti-and-311-s-multi-channel-evolution",
+      "start_sec": 305.172,
+      "summary": "Joe Morrisrow introduces himself as Deputy Commissioner of NYC 311 and describes 20 years of 311 transformation from call center to multi-channel, multi-language platform. He says 311 is available 24/7 through call center, portal, text, mobile app, and social media.",
+      "title": "Deputy Commissioner Morrisrow introduces OTI and 311's multi-channel evolution",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 305.172,
+          "text": "Good morning, Chair De La Rosa and to members of the City Council Committee on Technology."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 309.472,
+          "text": "I am Joe Morrisrow and I am the Deputy Commissioner of New York City 311."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 313.572,
+          "text": "Over the past 20 years, I've overseen 311's transformation from a call center to the multi-channel, multi-language platform that it is today."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 322.072,
+          "text": "I'm pleased to join the committee today to discuss additional proposed legislation."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 326.972,
+          "text": "As you all know, 311 delivers fast and easy access to government services and information to all New Yorkers with the highest possible level of customer service."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 336.072,
+          "text": "311 is available 24 hours a day, 7 days a week, 365 days a year, through multiple channels, including the call center, online portal, the text channel, mobile application, and social media."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 348.272,
+          "text": "Originally launched as a call center, 311 has evolved into the most comprehensive municipal government service platform in the nation."
+        }
+      ]
+    },
+    {
+      "end_sec": 377.372,
+      "id": "010",
+      "slug": "morrisrow-cites-37-million-annual-311-contacts-and-national-scale",
+      "start_sec": 356.472,
+      "summary": "Morrisrow says 311 received 37 million customer contacts last year and receives more calls annually than all other U.S. city 311 call centers combined.",
+      "title": "Morrisrow cites 37 million annual 311 contacts and national scale",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 356.472,
+          "text": "311 received 37 million customer contacts last year and on an annual basis."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 363.272,
+          "text": "And on an annual basis, receives more calls than any other U.S."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 367.472,
+          "text": "City 311 call centers combined."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 370.772,
+          "text": "It is important to note that New York City 311 serves as the platform to provide information and services to the public."
+        }
+      ]
+    },
+    {
+      "end_sec": 437.672,
+      "id": "011",
+      "slug": "morrisrow-explains-311-outcomes-and-agency-service-request-workflow",
+      "start_sec": 377.372,
+      "summary": "Morrisrow says 311 interactions result in information, referrals, or service requests sent to responsible agencies with confirmation numbers. He explains that 311 does not create requests unilaterally; agencies must accept, investigate, and respond.",
+      "title": "Morrisrow explains 311 outcomes and agency service-request workflow",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 377.372,
+          "text": "With few exceptions, public interactions with 311 result in one of the following outcomes."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 382.572,
+          "text": "The customer has an information request, such as a garbage pickup day, and the information is provided."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 388.172,
+          "text": "A customer is referred to an external entity, including a utility or a state."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 392.072,
+          "text": "or federal agency, and a customer's inquiry is submitted as a service request to the designated agency and a confirmation number is provided."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 402.872,
+          "text": "We rely on our collaborative relationships with each city agency to build out service request forms and information pages, also known as knowledge articles, that properly reflect the mission and services for each agency or office."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 417.972,
+          "text": "311 does not create service requests unilaterally."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 421.872,
+          "text": "There must be an agency that will accept the request, investigate, and if applicable, undertake appropriate action or resolution."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 429.472,
+          "text": "Once a service request is submitted through 311, it becomes the responding agency's responsibility to address and respond."
+        }
+      ]
+    },
+    {
+      "end_sec": 507.572,
+      "id": "012",
+      "slug": "morrisrow-testifies-on-intro-162-dog-run-complaint-category",
+      "start_sec": 437.672,
+      "summary": "Morrisrow says OTI supports the intent of Intro 162 to ease reporting about dog runs. He notes dog-run requests already exist under parks forms, but Parks has agreed to add dog run as an additional detail option for several problem types, expected next year.",
+      "title": "Morrisrow testifies on Intro 162 dog-run complaint category",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 437.672,
+          "text": "I will now turn to the legislation on today's docket."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 441.672,
+          "text": "Intro 162 would require the creation of a New York City 301 service request category for dog runs in public parks."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 451.572,
+          "text": "OTI supports the intent of this legislation to make it easier for New Yorkers to report concerns about dog runs in city parks."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 459.472,
+          "text": "311 users can already file service requests about dog runs through an existing parks service request form, but we do understand that the reporting path may be challenging to find."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 471.072,
+          "text": "Following the prior hearing on this bill in 2024,"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 474.572,
+          "text": "311 did update its instructions in the online portal and the call center to encourage customers to include the location type and"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 482.272,
+          "text": "Describe the area near the issue."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 485.072,
+          "text": "To that end, New York City Parks has now agreed to add dog run as an option under additional details for several problem types in the existing form, including broken glass, garbage or litter, graffiti or vandalism,"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 498.872,
+          "text": "grass or weeds, hours of operation, rodent sightings, and snow or ice."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 503.072,
+          "text": "We expect the update to go into effect sometime next year."
+        }
+      ]
+    },
+    {
+      "end_sec": 547.572,
+      "id": "013",
+      "slug": "morrisrow-opposes-new-city-employee-app-in-intro-169",
+      "start_sec": 507.572,
+      "summary": "Morrisrow says OTI sees no need for a new mobile application for city employees to handle 311 service requests. Agencies already receive request data in real time and many use their own applications; the existing 311 app can show requests on mobile if agencies opt in.",
+      "title": "Morrisrow opposes new city-employee app in Intro 169",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 507.572,
+          "text": "Intro 169 proposes the creation of a mobile application to support the efficient handling of 311 service requests by city employees."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 516.772,
+          "text": "As written, we do not believe there is a need for a new application for agencies to receive service request data."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 523.772,
+          "text": "NYC 311 coordinates with agencies to ensure they receive the service request information in real time and in a way that best suits the business workflow."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 533.172,
+          "text": "Many agencies use their own applications to handle service requests."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 537.372,
+          "text": "The 311 application already allows service requests to be viewed via a mobile device if an agency opts in for that specific functionality."
+        }
+      ]
+    },
+    {
+      "end_sec": 625.872,
+      "id": "014",
+      "slug": "morrisrow-says-311-already-offers-text-in-lieu-of-intro-170-live-chat",
+      "start_sec": 547.572,
+      "summary": "Morrisrow says 311 already provides real-time text via 311-692 and the mobile app, with text agents handling written communication. OTI opposes Intro 170's live-chat requirement as duplicative and requiring incremental resources beyond current levels.",
+      "title": "Morrisrow says 311 already offers text in lieu of Intro 170 live chat",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 547.572,
+          "text": "Intro 170 would require New York City 311 to provide a live chat option."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 553.172,
+          "text": "311 already offers real-time text capability through the 311-692 SMS code and through the text 311 option on the mobile app."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 563.072,
+          "text": "In addition to call center representatives, who are, of course, available 24-7."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 568.272,
+          "text": "Text agents engage in real-time written communication with customers."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 572.372,
+          "text": "to respond to questions and submit service requests using the existing enterprise service request format to submit to agencies."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 580.472,
+          "text": "The content that is on the New York City 311 website and available through the mobile app already provides customers with access to information comparable to what they would receive through a live chat interaction."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 592.272,
+          "text": "It incorporates user-friendly features such as prompts like need something else and what you need, in addition to curated sections and links."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 602.572,
+          "text": "As written, this legislation would require an increase in resources beyond current levels to provide services that 311 already offers to the public."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 612.072,
+          "text": "Through its phone, text, mobile, and social media channels."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 615.672,
+          "text": "At this time, 311 opposes adding incremental resources and will continue to monitor customer feedback and industry enhancements in this area."
+        }
+      ]
+    },
+    {
+      "end_sec": 676.972,
+      "id": "015",
+      "slug": "morrisrow-says-311-complies-with-local-law-30-on-language-access",
+      "start_sec": 625.872,
+      "summary": "Morrisrow says 311 already complies with Local Law 30 through language access coordinators, translated documents, telephonic interpretation in at least 100 languages, and language access plans. He notes 311 uses LanguageLine for up to 175 languages, free to customers 24/7.",
+      "title": "Morrisrow says 311 complies with Local Law 30 on language access",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 625.872,
+          "text": "Intro 487 would require a human translation of the 311 mobile application into the designated citywide languages."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 634.472,
+          "text": "While we appreciate the Council's commitment to language access, 311 is already compliant with Local Law 30, the law that requires covered agencies to appoint language access coordinators,"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 645.872,
+          "text": "translate commonly distributed documents into 10 designated languages, provide telephonic interpretation in at least 100 languages,"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 654.572,
+          "text": "and develop a language access implementation plan, among other requirements."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 659.972,
+          "text": "311 provides telephonic interpretation."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 662.072,
+          "text": "and translation services for up to 175 languages through a third-party vendor, LanguageLine."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 668.772,
+          "text": "LanguageLine is available for free to 311 customers 24 hours a day, 7 days a week."
+        }
+      ]
+    },
+    {
+      "end_sec": 720.372,
+      "id": "016",
+      "slug": "morrisrow-details-phone-channel-language-access-and-call-volumes",
+      "start_sec": 676.972,
+      "summary": "Morrisrow says phone customers can access announcements in 10 designated citywide languages, Spanish-speaking representatives assist Spanish-language callers, and 311 serves about 1 million non-English calls annually, having served 133 non-English languages over the years.",
+      "title": "Morrisrow details phone-channel language access and call volumes",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 676.972,
+          "text": "311 provides additional options for customers who speak a language other than English,"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 682.272,
+          "text": "or may be limited English proficient."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 684.672,
+          "text": "For the phone channel, a customer can access announcements and messages in the language integrated voice response system in the 10 designated citywide languages."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 694.572,
+          "text": "Spanish language customers can be assisted by a 311 customer service representative who does speak Spanish."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 701.372,
+          "text": "Annually,"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 702.172,
+          "text": "311 services approximately 1 million calls in languages other than English and has provided service in 133 non-English languages over the years."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 712.872,
+          "text": "The 311 mobile app allows customers to connect with an agent and use vendor partner language line for human translation."
+        }
+      ]
+    },
+    {
+      "end_sec": 754.372,
+      "id": "017",
+      "slug": "morrisrow-says-translating-311-app-would-require-significant-resources",
+      "start_sec": 720.372,
+      "summary": "Morrisrow says 311 has over 7,000 knowledge articles and thousands of annual edits, including emergency updates. He says providing up-to-date human translations of the mobile app would require significant additional support resources for OTI.",
+      "title": "Morrisrow says translating 311 app would require significant resources",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 720.372,
+          "text": "311 has over 7,000 discrete"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 722.972,
+          "text": "content items known as knowledge articles, and it performs thousands of edits annually, as well as revising content for readability on a consistent basis."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 732.972,
+          "text": "Certain content changes require in-the-moment creation and modification, such as during emergency situations."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 740.472,
+          "text": "Providing up-to-date translations of the 311 mobile application"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 744.672,
+          "text": "that meet 311 standards for customer satisfaction and service delivery would require significant additional support resources."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 752.072,
+          "text": "For OTI."
+        }
+      ]
+    },
+    {
+      "end_sec": 813.272,
+      "id": "018",
+      "slug": "morrisrow-explains-311-limits-on-intro-852-proof-of-action-requirements",
+      "start_sec": 754.372,
+      "summary": "Morrisrow describes the closed-loop service request process: 311 handles triage and intake, while agencies respond and update status. He says 311 is not an oversight agency and cannot know the status of millions of requests until agencies close them, though it can help improve agency messaging.",
+      "title": "Morrisrow explains 311 limits on Intro 852 proof-of-action requirements",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 754.372,
+          "text": "An intro 852 would require 311 to indicate if an agency is unable to respond to a service request and implement protocols providing proof of action."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 764.872,
+          "text": "The 311 service request has a closed loop process where 311 is responsible for the triage and intake of the service request information."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 773.572,
+          "text": "And the agency is responsible for responding and updating the status of the service request to communicate the outcome directly to the customer."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 782.572,
+          "text": "There are thousands of different service requests with different service level agreements, some measured in hours and some measured in days."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 790.072,
+          "text": "311 is not an oversight agency and does not have the ability to know the status of each of the millions of service requests filed each year until the agency closes them with a description of the outcome as presented to the customer."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 804.072,
+          "text": "311 can work with an agency that wishes to update and improve their messaging of service request outcomes for a better customer experience."
+        }
+      ]
+    },
+    {
+      "end_sec": 851.372,
+      "id": "019",
+      "slug": "morrisrow-supports-concept-of-intro-720-gov-requirement",
+      "start_sec": 813.272,
+      "summary": "Morrisrow says OTI agrees it is good practice to have trusted, uniform URLs for government websites and supports the concept of Intro 720. He defers further discussion to OTI's product development team.",
+      "title": "Morrisrow supports concept of Intro 720 .gov requirement",
+      "type": "AGENCY_TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 813.272,
+          "text": "Finally, I will provide testimony on Intro 720 on behalf of my OTI colleagues who have more direct involvement in the maintenance of NYC.gov."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 824.472,
+          "text": "This bill would require agencies to use .gov for public-facing websites."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 830.172,
+          "text": "OTI agrees that it is a good practice to have a trusted and uniform URL for government websites."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 836.172,
+          "text": "And supports the concept of the legislation."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 839.372,
+          "text": "My colleagues look forward to working with the Council on the final"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 843.172,
+          "text": "I would respectfully defer any further discussion of this legislation to our product development team."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 849.172,
+          "text": "And I'll take council member questions."
+        }
+      ]
+    },
+    {
+      "end_sec": 936.78,
+      "id": "020",
+      "slug": "chair-de-la-rosa-questions-oti-on-mobile-app-encryption",
+      "start_sec": 851.372,
+      "summary": "De La Rosa thanks Morrisrow and asks follow-up questions from the September 30 hearing. She asks whether 311 mobile app data is encrypted in transit and at rest and who is responsible; Morrisrow says he researched it but does not have the answer handy and will follow up.",
+      "title": "Chair De La Rosa questions OTI on mobile app encryption",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 851.372,
+          "text": "Thank you, Deputy Commissioner, for being here once again."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 854.172,
+          "text": "I know we've already had an extensive hearing on 311, so we appreciate your collaboration and your seriousness about these issues."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 860.772,
+          "text": "You know, on their face, it may look like the council is obsessed with 311, but I guarantee you that it's only because we share the mission of serving our constituents and 311 is the vehicle to do that."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 874.272,
+          "text": "So I appreciate you all taking the time to be here today."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 877.972,
+          "text": "I have a few follow-up questions from our September 30th hearing."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 881.972,
+          "text": "We'll start there."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 883.072,
+          "text": "On the mobile app data, you committed to getting back to us on whether the mobile app data is encrypted in transit."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 890.672,
+          "text": "Please confirm whether it is."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 892.872,
+          "text": "Please also state whether the data is encrypted at rest and who's responsible for that."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 899.68,
+          "text": "Great."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 899.88,
+          "text": "Thank you for that question and for the opportunity to be able to research that."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 903.48,
+          "text": "If you bear with me for a moment, I have that answer, I believe."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 925.88,
+          "text": "So I do know we did research it and we have an answer."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 928.48,
+          "text": "I thought I had it handy here."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 930.18,
+          "text": "If it's possible, I'd like to be able to give the correct answer as a follow-up."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 934.08,
+          "text": "Great."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 934.78,
+          "text": "We'll follow up offline."
+        }
+      ]
+    },
+    {
+      "end_sec": 958.18,
+      "id": "021",
+      "slug": "chair-de-la-rosa-asks-about-311-data-retention-and-deletion-on-request",
+      "start_sec": 936.78,
+      "summary": "De La Rosa asks about the retention policy and whether OTI allows user data from 311 to be deleted on request. Morrisrow says OTI has researched the answers but he does not have them present and will include them in follow-up.",
+      "title": "Chair De La Rosa asks about 311 data retention and deletion on request",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 936.78,
+          "text": "And then to our question about the retention policy and question whether OTI allows user data from 311 to be deleted on request, you asked to take the question back and respond later."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 950.78,
+          "text": "Do you have an answer to that question now?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 952.58,
+          "text": "We do have the answers."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 953.38,
+          "text": "We did research it."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 954.28,
+          "text": "I just don't have it with me here."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 955.78,
+          "text": "So if I can include that in the follow-up as well."
+        }
+      ]
+    },
+    {
+      "end_sec": 979.28,
+      "id": "022",
+      "slug": "chair-de-la-rosa-asks-about-ai-smart-select-vendor-and-personal-data",
+      "start_sec": 958.18,
+      "summary": "De La Rosa asks whether the AI Smart Select tool was designed in-house or by a vendor, what personal data it holds, and the name of the MWBE vendor. Morrisrow says OTI has the answers but he does not have them with him and will follow up.",
+      "title": "Chair De La Rosa asks about AI Smart Select vendor and personal data",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 958.18,
+          "text": "Okay."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 958.88,
+          "text": "To our question, was the AI smart select tool designed in-house or by a vendor?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 964.08,
+          "text": "What personal data does it hold?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 965.88,
+          "text": "And you said you didn't know the name of the MWBE vendor at the time."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 970.08,
+          "text": "M-W-B-E vendor at the time."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 972.48,
+          "text": "Do you have that now?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 973.98,
+          "text": "So we do have the answer to that."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 975.68,
+          "text": "Okay."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 975.98,
+          "text": "I apologize again."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 976.98,
+          "text": "I had those answers and I don't have them present."
+        }
+      ]
+    },
+    {
+      "end_sec": 1013.48,
+      "id": "023",
+      "slug": "chair-de-la-rosa-questions-oti-on-king-teleservice-rfp-security-terms",
+      "start_sec": 979.28,
+      "summary": "De La Rosa notes King Teleservice is a backup location with a contract up in February 2027 and asks whether the new RFP requires cybersecurity standards, breach notification timelines, and indemnification, and who bears breach costs. Morrisrow says yes, whatever security requirements exist for the city will apply to the contracted vendor.",
+      "title": "Chair De La Rosa questions OTI on King Teleservice RFP security terms",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 979.28,
+          "text": "Okay, and then King Teleservice."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 980.98,
+          "text": "You said King Teleservice is one of your backup locations."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 984.28,
+          "text": "The contract is up February 2027, and there is a new RF."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 988.38,
+          "text": "Does the new RFP require cybersecurity standards, breach notification timelines, and indemnification?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 996.58,
+          "text": "Who bears the cost if the vendor breach exposes 311 cellular data?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1000.98,
+          "text": "Great."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1001.48,
+          "text": "Thank you for that question."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1002.78,
+          "text": "The answer is yes, as part of the contracting process, whatever security, whatever requirements exist for Citi will exist for the contracted vendor as well."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1012.58,
+          "text": "Okay, thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 1058.18,
+      "id": "024",
+      "slug": "chair-de-la-rosa-asks-for-timeline-on-dog-run-complaint-update",
+      "start_sec": 1013.48,
+      "summary": "De La Rosa welcomes movement on her Intro 162 dog-run bill and asks for a clearer implementation timeline. Morrisrow says he does not have a firm date but OTI groups changes on a schedule and will have a better sense in coming months.",
+      "title": "Chair De La Rosa asks for timeline on dog-run complaint update",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1013.48,
+          "text": "So now getting into the legislation, I'm happy to hear that on my legislation for the dog runs, and this came at the request of my constituents, you know, dog runs in New York City are a volunteer and park-led effort."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1027.98,
+          "text": "And so the communication between the agencies is important."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1030.68,
+          "text": "And so we're glad to hear that there is positive movement from the agency side on this."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1035.88,
+          "text": "And we're looking forward to seeing the implementation."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1039.38,
+          "text": "You said that we expect the update to go into effect sometime next year."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1043.48,
+          "text": "Do you have a more clear timeline?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1045.98,
+          "text": "At this point, I don't have a firm date."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1048.58,
+          "text": "We go through a process where we group things and put them on a schedule."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1052.48,
+          "text": "In the coming months, we'll have a better sense of what that date would be."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1055.38,
+          "text": "Okay, I would love to hear back from you on that."
+        }
+      ]
+    },
+    {
+      "end_sec": 1162.58,
+      "id": "025",
+      "slug": "chair-de-la-rosa-questions-oti-on-intro-487-human-translation-costs",
+      "start_sec": 1058.18,
+      "summary": "De La Rosa asks about the timeline, budget, and languages for translating the 311 app. Morrisrow clarifies 311 is not currently translating the app and is in compliance with Local Law 30 through telephone interpretation; human translation of thousands of edits across 10 languages would be an incremental expense. De La Rosa requests cost estimates for the budget process.",
+      "title": "Chair De La Rosa questions OTI on Intro 487 human translation costs",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1058.18,
+          "text": "Okay, going into intro 487, the app translation."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1063.78,
+          "text": "You said that translating the app is something you are just getting into and that the..."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1070.18,
+          "text": "Is there a timeline or budget and how many languages will it support?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1075.68,
+          "text": "Will a separate app be created for each land?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1078.08,
+          "text": "or will the current app support multiple languages?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1081.48,
+          "text": "Thank you for that question, and I should clarify the position we've taken."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1086.48,
+          "text": "There's not work in effect to do any translation."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1090.48,
+          "text": "What we're saying is 311 is in compliance with local law 30 through the telephone."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1094.88,
+          "text": "The language line."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1095.88,
+          "text": "Through language lines."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1096.88,
+          "text": "So Councilmember Ung's bill is asking for human translation."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1101.78,
+          "text": "My understanding, and correct me if I'm wrong, is that the language line is kind of like a machine translation."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1107.48,
+          "text": "So there is no intent, unless we pass this bill, obviously, to move to human translation."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1113.58,
+          "text": "Thank you again for that one, and I can clarify."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1115.68,
+          "text": "So the language line that 311 uses is human interpretation service."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1119.68,
+          "text": "Interpretation, okay."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1121.38,
+          "text": "With respect to the mobile app and the proposed legislation, what we've said is that to be able to translate the volume would be an incremental expense that's not been expected at this point."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1134.58,
+          "text": "Human translation for literally the thousands of edits that 311 makes each year across 10 languages would be, again, an incremental expense that hasn't been considered at this point."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1144.98,
+          "text": "Okay."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1145.68,
+          "text": "Luckily, we have a budget process, so if you could get us any cost estimates that you have of that expense, we'd love to bring it back to the council side and have that conversation within the budget process, obviously."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1160.38,
+          "text": "If you could get back to committee on that."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1162.08,
+          "text": "Will do."
+        }
+      ]
+    },
+    {
+      "end_sec": 1283.236,
+      "id": "026",
+      "slug": "chair-de-la-rosa-resumes-hearing-and-questions-oti-on-intro-169-agency-notification-workflow",
+      "start_sec": 1162.58,
+      "summary": "After a brief pause, De La Rosa returns to Intro 169 and asks how agencies typically become aware of 311 complaints. Morrisrow walks through intake, standard service request forms, agency-specific requirements, confirmation numbers, service-level expectations, agency updates, and open data publication. De La Rosa asks whether OTI believes a new app is unnecessary because 311 already serves as a clearinghouse.",
+      "title": "Chair De La Rosa resumes hearing and questions OTI on Intro 169 agency notification workflow",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1162.58,
+          "text": "Give me one second."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1163.48,
+          "text": "Let me."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1170.636,
+          "text": "Okay, we're going to hear from Councilmember Salam in a few minutes, but let me just continue my questioning while we get everything ready over here."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1177.036,
+          "text": "So, okay."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1180.136,
+          "text": "Intro, let's see, 169."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1186.136,
+          "text": "How do agencies typically become, can you walk us through how agencies typically become aware of the 311 complaint?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1194.036,
+          "text": "Yes, sure."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1194.536,
+          "text": "I appreciate that question."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1196.436,
+          "text": "So 311 is the starting point."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1198.436,
+          "text": "It's the intake."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1199.536,
+          "text": "The customer can go multiple different ways, as we shared earlier, whether they call the phone, whether they call, whether they use the online portal, the mobile app."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1209.236,
+          "text": "You can text and you can go via social media."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1211.936,
+          "text": "Those requests from customers are put into a standard form."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1215.536,
+          "text": "We call them a service request form."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1217.936,
+          "text": "And they go to the agencies that are responsible for fulfilling on that request."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1222.536,
+          "text": "Each form that goes to an agency is worked out with that agency, what the requirements are, what is necessary for them to take the action."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1230.336,
+          "text": "The customer receives two things."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1232.136,
+          "text": "One is a confirmation number of the request and also an expectation of the time it takes to complete the request."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1238.836,
+          "text": "We call that a surface level agreement."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1241.136,
+          "text": "Once the agency actions that request, it can be an action step or it can be closure."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1246.636,
+          "text": "The agency updates that, and that information is then provided back to the customer."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1250.836,
+          "text": "It's also made available to the public through multiple open data sites."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1254.536,
+          "text": "Okay."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1255.036,
+          "text": "And so you testified that at this time you don't believe that the creation of mobile applications are necessary."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1261.536,
+          "text": "Is that because you're comfortable with 311 continue to sort of be the clearinghouse for..."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1268.436,
+          "text": "Or portal for updates on the status of complaints?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1272.736,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1273.036,
+          "text": "Thank you for that clarification."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1274.836,
+          "text": "We believe it's because 311 already provides that and that the agencies already have tools to address what they need to do to resolve service requests."
+        }
+      ]
+    },
+    {
+      "end_sec": 1388.136,
+      "id": "027",
+      "slug": "chair-de-la-rosa-raises-closed-311-tickets-without-visible-action",
+      "start_sec": 1283.236,
+      "summary": "De La Rosa says constituents often see complaints marked closed while the expected action has not occurred, using a downed tree as an example. Morrisrow says 311 focuses on enabling agencies with correct intake information but cannot control agency action or resolution.",
+      "title": "Chair De La Rosa raises closed 311 tickets without visible action",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1283.236,
+          "text": "I think one of the conflicts that occurs on our end as the channelers of the complaints is that sometimes the complaint requests are closed."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1293.636,
+          "text": "And, you know, it's showing as closed."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1296.036,
+          "text": "And we talked about this in the last hearing."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1297.836,
+          "text": "It's showing as closed on the 311 website, but the action that the constituent is expecting hasn't happened, right?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1306.036,
+          "text": "And so I think that this bill seeks to have, I guess, more direct input from the agencies."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1312.036,
+          "text": "How are you all contending with that problem, right?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1315.636,
+          "text": "Because we understand that 311 is kind of like the clearinghouse."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1319.636,
+          "text": "But if, for example..."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1322.036,
+          "text": "A constituent is complaining of a downed tree, just to give that example, and the service request has been sent over to the Parks Department."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1332.536,
+          "text": "And they're in the process of clearing the tree, but the tree's still on the street."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1336.436,
+          "text": "How do we bridge that?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1339.136,
+          "text": "Divide on how New Yorkers are experiencing the problem in real time."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1344.536,
+          "text": "Great."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1344.836,
+          "text": "Thank you for that."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1345.436,
+          "text": "And I can appreciate the scenario, but the example and the broader context."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1349.836,
+          "text": "So on the 311 side, what we commit to do and we really focus on is we need to make sure the agency is enabled to do their action."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1357.936,
+          "text": "We can't control the agency's action, obviously."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1360.736,
+          "text": "So what we put our focus and our energy is make sure they're getting correct information."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1365.536,
+          "text": "We work with them to make sure, you know, do you need an additional field?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1368.436,
+          "text": "Do you need additional values?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1370.936,
+          "text": "Do we need to clean it, like, you know, make it clear, like the dog run example?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1374.836,
+          "text": "So we're really focused on that front end, which is what we can control."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1379.136,
+          "text": "If an agency needs additional information to be able to resolve that, they'll work with us and we'll update that service request."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1386.436,
+          "text": "But that's where we put our focus."
+        }
+      ]
+    },
+    {
+      "end_sec": 1434.536,
+      "id": "028",
+      "slug": "chair-de-la-rosa-asks-whether-311-staff-could-verify-service-requests",
+      "start_sec": 1388.136,
+      "summary": "De La Rosa asks whether 311 employees could be deployed to communities to check on requests or whether 311 could gain more follow-up power. Morrisrow says such a role would move 311 into oversight responsibility and would create a capacity issue.",
+      "title": "Chair De La Rosa asks whether 311 staff could verify service requests",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1388.136,
+          "text": "Has there ever been a conversation or a thought?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1390.636,
+          "text": "I know there's been a lot of conversations about reforming the systems, about giving 311 a little bit more power in following up."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1400.836,
+          "text": "So has there ever been a conversation around having maybe 311 employees, right, deployed to communities to try and check on these requests?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1411.736,
+          "text": "I appreciate that question."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1413.236,
+          "text": "I do imagine over the years that the variations of those conversations have occurred, but that would move 311 into an oversight agency responsibility."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1422.036,
+          "text": "So I think it's a broader conversation that would address that."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1424.636,
+          "text": "Okay."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1425.236,
+          "text": "And at this point, there would be a capacity issue on the agency."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1429.236,
+          "text": "Yes, there would be."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1430.836,
+          "text": "Anything that would be incremental would be a capacity."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1433.136,
+          "text": "Okay, we'll continue our question."
+        }
+      ]
+    },
+    {
+      "end_sec": 1465.736,
+      "id": "029",
+      "slug": "council-member-salaam-thanks-committee-and-introduces-intro-720",
+      "start_sec": 1434.536,
+      "summary": "Council Member Yusef Salaam thanks Chair De La Rosa, committee members, staff, and co-sponsors, then introduces Intro 720. He says the bill requires every city agency to use a .gov address for public-facing websites.",
+      "title": "Council Member Salaam thanks committee and introduces Intro 720",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1434.536,
+          "text": "I want to lend some space for Councilmember Salam to give his statement."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1439.636,
+          "text": "Thank you, Chair Carmen De La Rosa."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1443.336,
+          "text": "Thank you for hearing this hearing and this bill today and also to the members of the committee and to the committee staff on their work on it."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1451.236,
+          "text": "I also want to thank my co-sponsors, Council Members Juan, Hanif, Luis, Gutierrez and Nurse."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1456.936,
+          "text": "Intro 720."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1458.836,
+          "text": "Does one simple thing."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1459.936,
+          "text": "It requires every city agency to use a .gov address for its public-facing websites."
+        }
+      ]
+    },
+    {
+      "end_sec": 1503.636,
+      "id": "030",
+      "slug": "salaam-explains-gov-verification-protects-residents-from-fake-sites",
+      "start_sec": 1465.736,
+      "summary": "Salaam says New Yorkers apply for benefits, pay fines, request records, and share personal information online and should not have to guess whether a site is real. He notes anyone can buy .com or .org, but .gov requires verification as a U.S. government organization by CISA.",
+      "title": "Salaam explains .gov verification protects residents from fake sites",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1465.736,
+          "text": "That matters because New Yorkers go online to apply for benefits, pay fines, request records, and share personal information with the government."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1475.136,
+          "text": "When they do, they shouldn't have to guess whether the site in front of them is real or fraudulent."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1482.336,
+          "text": "Anyone can buy a .com or .org address."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1485.936,
+          "text": "A .gov address is different."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1487.636,
+          "text": "Nobody gets one without first being verified as a U.S."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1490.636,
+          "text": "Government organization."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1492.336,
+          "text": "And the Federal Cybersecurity Agency, CISA, runs the domain and checks every applicant."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1499.736,
+          "text": "Eligible governments pay nothing to register one."
+        }
+      ]
+    },
+    {
+      "end_sec": 1583.568,
+      "id": "031",
+      "slug": "salaam-ties-intro-720-to-comptroller-s-cybersecurity-directive",
+      "start_sec": 1503.636,
+      "summary": "Salaam says Comptroller Levine recently issued an immediate cybersecurity directive requiring agencies to harden systems handling payroll, payments, and revenues. He warns AI makes attacks faster and larger, and says Intro 720 protects the resident-facing side of transactions.",
+      "title": "Salaam ties Intro 720 to Comptroller's cybersecurity directive",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1503.636,
+          "text": "The timing of this hearing matters."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1506.536,
+          "text": "Two weeks ago, Comptroller Levine issued a cybersecurity directive effective immediately requiring agencies to harden the systems that handle the city's payroll, payments, and revenues."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1518.736,
+          "text": "He warned that cyber attacks are a growing risk to governments nationwide."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1524.736,
+          "text": "And that artificial intelligence is making those attacks faster, larger, and more efficient."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1533.036,
+          "text": "He said New Yorkers must be able to trust that the city's systems are protected."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1538.436,
+          "text": "I agree."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1540.336,
+          "text": "And that trust has to start where the public meets those systems."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1545.636,
+          "text": "The directive tells agencies to account for every system that collects payments, including the platforms run by outside vendors."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1552.636,
+          "text": "For a resident, that system is a web page."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1555.236,
+          "text": "The same AI tools that worry the comptroller make it cheap to build a convincing copy of that page."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1562.736,
+          "text": "We can secure everything behind the screen and still lose a family's money to take a fake site with an official-looking name."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1576.168,
+          "text": "The directive protects the city's site of the transactions."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1581.068,
+          "text": "Intro 720 protects the resident side."
+        }
+      ]
+    },
+    {
+      "end_sec": 1627.268,
+      "id": "032",
+      "slug": "salaam-outlines-intro-720-exemptions-timeline-and-reports",
+      "start_sec": 1583.568,
+      "summary": "Salaam says Intro 720 gives residents one rule: if it does not end in .gov, it is not the city. He notes exemptions for social media, commercial survey tools, and open data, a 120-day implementation period, and two reports to the mayor and speaker listing noncompliant agencies.",
+      "title": "Salaam outlines Intro 720 exemptions, timeline, and reports",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1583.568,
+          "text": "It gives every New Yorker one easy rule to follow."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1586.268,
+          "text": "If it doesn't end in .gov, it isn't the city."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1590.568,
+          "text": "This bill is also practical."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1592.368,
+          "text": "It exempts social media, commercial survey tools, and the open data portal."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1596.968,
+          "text": "It gives agencies 120 days before the requirement takes effect."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1602.268,
+          "text": "And it requires two reports to the mayor and the speaker listing which agencies are out of compliance, which addresses they are using and why."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1613.068,
+          "text": "I look forward to this hearing and from the administration."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1618.268,
+          "text": "I'm sorry, I look forward to hearing from the administration and the public today, and I urge my colleagues to support Intro 720."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1625.168,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 1625.468,
+          "text": "I appreciate it."
+        }
+      ]
+    },
+    {
+      "end_sec": 1727.244,
+      "id": "033",
+      "slug": "chair-de-la-rosa-questions-oti-on-gov-transition-and-costs",
+      "start_sec": 1627.268,
+      "summary": "De La Rosa thanks Salaam and asks OTI about reasons agencies have not used .gov, whether cybersecurity for .gov is handled federally, associated costs, and what switching requires. Morrisrow repeats OTI supports the concept and will take the questions back to the product development team; De La Rosa requests a meeting with Salaam to move the bill.",
+      "title": "Chair De La Rosa questions OTI on .gov transition and costs",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1627.268,
+          "text": "Thank you, Councilmember Salam."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1628.668,
+          "text": "And just switching over quickly to Councilmember Salam's bill, which has been a priority for the colleague since I became the chair, he's asked for this hearing."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1636.568,
+          "text": "And I know that you testified, Deputy Commissioner, that we need to speak to the product development team to have more of a robust conversation on this."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1645.468,
+          "text": "Some of the questions that the committee have come up with are, like, for example, what are the reasons why these agencies have chosen not to use a .gov domain?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1656.668,
+          "text": "Is it accurate that cybersecurity protections and maintenance of .gov domains are handled by the federal government?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1663.168,
+          "text": "for agencies using .gov, .com domains?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1666.268,
+          "text": "What are the associated costs for securing and maintaining those domains?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1670.668,
+          "text": "And what does it take to switch to .gov?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1672.668,
+          "text": "And while I know that your product development team is not here today, I'd request that we set up a meeting with Member Salam to discuss these questions and whatever other questions he has because it is our intent to move his bill."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1686.968,
+          "text": "We want to make sure that we're on the same page."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1689.668,
+          "text": "Thank you for the recap and thank you for the context."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1692.468,
+          "text": "If I may, I would like to iterate what I mentioned earlier that OTI agrees that it is a good practice to have a trusted and uniform URL for government websites and supports the concept of the legislation."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1707.568,
+          "text": "I am representing my colleagues in the product development group who have more expertise at this, so I'll take those requests and the intro back to them."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1716.268,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1719.044,
+          "text": "We look forward to that."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1720.444,
+          "text": "Do you have any other questions?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1722.944,
+          "text": "Okay."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1724.744,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1725.244,
+          "text": "Great."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1725.844,
+          "text": "Okay."
+        }
+      ]
+    },
+    {
+      "end_sec": 1791.044,
+      "id": "034",
+      "slug": "chair-de-la-rosa-questions-oti-on-intro-169-acknowledgment-and-notifications",
+      "start_sec": 1727.244,
+      "summary": "De La Rosa returns to Intro 169 and asks whether agencies can confirm they have seen a request through an acknowledgment or read receipt. Morrisrow says requests are transmitted instantly with confirmation numbers and agencies have different time periods to update; customers receive an SR confirmation but no further notification until agency action.",
+      "title": "Chair De La Rosa questions OTI on Intro 169 acknowledgment and notifications",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1727.244,
+          "text": "So going back to intro 169."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1731.644,
+          "text": "So is there a way right now to confirm an agency has seen a request such as an acknowledge or red receipt?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1738.044,
+          "text": "Does that exist right now in the system?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1740.644,
+          "text": "So it is a process that when a request is submitted,"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1746.244,
+          "text": "the agency receives that record."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1747.844,
+          "text": "It's an instantaneous action, right?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1750.944,
+          "text": "And it has a confirmation number."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1752.344,
+          "text": "So that is something that can be tracked."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1754.644,
+          "text": "The agency then has different time periods to be able to update that."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1758.044,
+          "text": "So there could be no action, no visible action, if you will, from the time a complaint is submitted to the time an agency takes their first action."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1766.544,
+          "text": "That could be hours in some cases, and some agencies, the timeline may be days for different types."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1772.444,
+          "text": "So when that update occurs, then that will be evidence as well."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1776.044,
+          "text": "Okay, and there isn't a notification to the consumer, to the customer?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1781.144,
+          "text": "There is."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1781.444,
+          "text": "There's what we call the SR confirmation that someone has been submitted."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1785.944,
+          "text": "You get that confirmation."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1786.944,
+          "text": "Okay."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1787.744,
+          "text": "You didn't go into a black hole."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1790.144,
+          "text": "Great."
+        }
+      ]
+    },
+    {
+      "end_sec": 1871.4,
+      "id": "035",
+      "slug": "chair-de-la-rosa-questions-oti-on-intro-852-unresponded-service-requests",
+      "start_sec": 1791.044,
+      "summary": "De La Rosa asks what happens under Intro 852 if no one responds within the service-level time. Morrisrow says the request remains open and can be tracked by confirmation number or open data, but 311 does not have infrastructure to sweep or follow up on open requests.",
+      "title": "Chair De La Rosa questions OTI on Intro 852 unresponded service requests",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1791.044,
+          "text": "Okay, so going into Intro 852 by Deputy Speaker Williams, which relates to customer service centers."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1801.2,
+          "text": "requiring 3-in-1 customer service centers to indicate that an agency is unable to respond to a service complaint or request and implement protocols for proof of action."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1813.6,
+          "text": "What happens if no one responds within the service level time?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1820.0,
+          "text": "Good question."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1820.5,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1820.8,
+          "text": "I appreciate the framing of that."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1823.6,
+          "text": "The request would remain open."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1826.0,
+          "text": "So the visibility to that is if the customer has the confirmation number, is tracking it."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1831.1,
+          "text": "And I mentioned before on public websites, on open data websites, that could be tracked as well."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1837.2,
+          "text": "But if the agency has not taken an action and updated it, it would remain open."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1842.6,
+          "text": "And if it remains open for an extended period of time, understanding that 3-in-1 is not an oversight agency, but is there ever a time where your people go back and say, hey, this has been open for a month?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1853.2,
+          "text": "Great."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1853.4,
+          "text": "I understand that question."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1854.6,
+          "text": "I appreciate that."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1855.7,
+          "text": "Our process moves in a way where we take the intake and then pass on to the agency."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1860.2,
+          "text": "We don't have the infrastructure or the capability to go back and do a sweep, if you will, back on anything that's been opened."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1868.5,
+          "text": "Because, again, we're on the intake side."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1870.5,
+          "text": "Okay."
+        }
+      ]
+    },
+    {
+      "end_sec": 1915.1,
+      "id": "036",
+      "slug": "chair-de-la-rosa-says-expanded-311-capacity-could-improve-trust",
+      "start_sec": 1871.4,
+      "summary": "De La Rosa says expanding 311 capacity could greatly improve New Yorker satisfaction, noting constituents often believe complaints will simply be closed. She says the experience side matters when residents see problems like downed trees persist.",
+      "title": "Chair De La Rosa says expanded 311 capacity could improve trust",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1871.4,
+          "text": "Also another area where I think, you know, if conversations were had about expanding capacity, this would be something that would greatly improve, I think, New Yorker satisfaction with making the 311 complaint."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1884.6,
+          "text": "One of the toughest things is to get our constituents to make 311 complaints."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1888.0,
+          "text": "I mean, they tell me all the time, nothing's going to happen."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1889.7,
+          "text": "I'm going to make it happen."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1890.0,
+          "text": "A 311 complaint, they're going to close it."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1891.6,
+          "text": "So we want to make sure, because we understand, like when I call a city agency and they say, did you all make a 311 complaint?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1899.3,
+          "text": "I understand the importance of it."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1901.2,
+          "text": "But for our constituents, they're just seeing, you know, that downed tree on the floor for a week."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1905.7,
+          "text": "And they're like, why should I continue to call 311 or use the app, right?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1910.7,
+          "text": "So I think the experience side is important."
+        }
+      ]
+    },
+    {
+      "end_sec": 2061.2,
+      "id": "037",
+      "slug": "chair-de-la-rosa-questions-oti-on-intro-170-live-chat",
+      "start_sec": 1915.1,
+      "summary": "De La Rosa asks whether the 311 website offers live chat and whether it would help residents. Morrisrow says no live chat currently; 311 offered it until 2018 but usage was under 1% of contacts, and OTI instead invested in website content and text channel. He says text goes to a live call-center person and runs parallel to chat.",
+      "title": "Chair De La Rosa questions OTI on Intro 170 live chat",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1915.1,
+          "text": "On intro 170, which is the live chat functionality, does 311 website currently offer a live chat feature?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1926.4,
+          "text": "No, it does not."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 1928.0,
+          "text": "In your opinion, would a live chat feature be helpful to residents?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1931.6,
+          "text": "Thank you for that question."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1932.7,
+          "text": "We have experience in that area that helps inform our position."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1937.3,
+          "text": "We previously offered live chat going back quite a few years now."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1941.0,
+          "text": "I think the last year was 2018."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1943.6,
+          "text": "It was in effect."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1945.4,
+          "text": "And what we learned was a few things, including the ability to help improve our process at that time."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1952.7,
+          "text": "But it was relatively very, very low usage relative to all our other channels."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1960.8,
+          "text": "So while it got good customer satisfaction ratings from the people who did use it, in total, if memory serves me correct, it was less than 1% of all contacts that year went through the live chat capability."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1974.5,
+          "text": "I think it was like 0.6%."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1977.5,
+          "text": "But what we realized is a few things."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1979.3,
+          "text": "One,"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1980.0,
+          "text": "We were able to enhance our own website because sometimes a chat would ask a question that we should have been able to cover it."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1986.1,
+          "text": "You didn't need chat."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1987.6,
+          "text": "That was a great learning experience, allowed us to overhaul the website."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1990.8,
+          "text": "So it even further reduces the need for chat."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 1994.7,
+          "text": "And then we also monitor through our text channel today, which is akin to chat, and that we see how that progresses."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2000.9,
+          "text": "So at this point, given the low demand at the time, but more importantly, the increased and incremental expense that would be required to staff it, we don't see the value in that."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2012.5,
+          "text": "So the text chat is kind of meant to replace this in a way?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2016.4,
+          "text": "They actually ran parallel, you know, kind of two different devices."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2019.3,
+          "text": "The key difference is the chat, the live chat as described here, the customer is already on the 311 website."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2025.9,
+          "text": "So what we've done over the years is invest more and more into making sure that website works well."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2031.4,
+          "text": "Plain language standards, a readability level, a grade reading level of seventh grade, visually structuring it so it's comprehensible and consumable."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2042.4,
+          "text": "So that's where a lot of efforts there."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2044.3,
+          "text": "Text is more akin to a call."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2046.3,
+          "text": "A customer just prefers to text us rather than call us."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2049.1,
+          "text": "And that goes to a live person, the text?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2051.4,
+          "text": "The text does go to a live person in the call center, same as a call would."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2055.8,
+          "text": "Okay."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2057.6,
+          "text": "Okay."
+        }
+      ]
+    },
+    {
+      "end_sec": 2117.5,
+      "id": "038",
+      "slug": "chair-de-la-rosa-asks-about-google-translate-on-311-website",
+      "start_sec": 2061.2,
+      "summary": "De La Rosa asks how many languages the 311 website supports and whether OTI has tested Google Translate accuracy. Morrisrow says the website uses Google Translate and offers over 100 languages, and OTI is aware of its use and limitations.",
+      "title": "Chair De La Rosa asks about Google Translate on 311 website",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2061.2,
+          "text": "Okay, going back to Councilmember Ung's bill, you had stated in the past that 311 website uses Google Translate tool."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2070.8,
+          "text": "While the app's built-in service request forms are available only in English, how many languages does the website support?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2080.1,
+          "text": "Oh, good."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2080.5,
+          "text": "Thank you for that and the context on the prior discussion on that."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2084.7,
+          "text": "So the website, to answer that question, the website does use Google Translate, so it does offer the number of languages associated there."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2093.3,
+          "text": "It's over 100."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2094.1,
+          "text": "I'm not sure of the exact number, but it's the Google Translate suite."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2098.5,
+          "text": "And has 311 or OTI tested how accurately Google Translate renders 311 content?"
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2105.4,
+          "text": "As users of that, we do look at that."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2108.4,
+          "text": "I think, like many of us, we use it in our personal lives as well as in our work lives."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2114.4,
+          "text": "So it's something that we are aware of."
+        }
+      ]
+    },
+    {
+      "end_sec": 2181.1,
+      "id": "039",
+      "slug": "chair-de-la-rosa-asks-whether-oti-will-replace-google-translate",
+      "start_sec": 2117.5,
+      "summary": "De La Rosa asks whether OTI plans to replace or supplement Google Translate with professional human translation. Morrisrow says there is no current plan due to resource structure, and OTI instead focuses on plain-language, readable content that translates better.",
+      "title": "Chair De La Rosa asks whether OTI will replace Google Translate",
+      "type": "QA",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2117.5,
+          "text": "Are there any plans to replace or supplement it with professional, again, human translation?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2121.8,
+          "text": "I know you said that there's sort of a cost related there, as is done with plain language content."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2128.2,
+          "text": "Great."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2128.5,
+          "text": "Thank you for that question."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2130.1,
+          "text": "At this time, there's not a plan to augment it or replace it with human translation and large part resource structure."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2138.5,
+          "text": "But one of the things I appreciate you mentioned, plain language."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2141.8,
+          "text": "With that in mind, with the experience with Google Translate, what we've done is go back and look at our content."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2148.0,
+          "text": "And we've learned that if you can construct it in a certain way, if you curate it in a certain way, plain language, readability, grade level, it does improve the translation process."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2159.1,
+          "text": "So where we put our effort."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2160.0,
+          "text": "for it is in making sure our, you know, 7,000 different articles in our system are following a content structure that works for any sort of translation, whether it be language translation, American Sign Language translation, whatever that may be."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2174.3,
+          "text": "Great."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2174.7,
+          "text": "Thank you for answering those questions."
+        }
+      ]
+    },
+    {
+      "end_sec": 2218.088,
+      "id": "040",
+      "slug": "chair-de-la-rosa-closes-oti-testimony-and-thanks-deputy-commissioner",
+      "start_sec": 2181.1,
+      "summary": "De La Rosa confirms she has no further questions, thanks Morrisrow for appearing, notes more 311 bills are coming, and says she looks forward to visiting 311. She wishes him happy holidays and closes the administration portion.",
+      "title": "Chair De La Rosa closes OTI testimony and thanks deputy commissioner",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2181.1,
+          "text": "You have any questions?"
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2188.7,
+          "text": "All right."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2189.3,
+          "text": "I think we're good."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2190.8,
+          "text": "Thank you for coming in today."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2192.4,
+          "text": "There are more 311 bills, if you could believe it."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2195.2,
+          "text": "This is a first batch that we're listening to today, so I'm sure we'll see you here again, and I'm looking forward to also visiting 311 soon."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2202.7,
+          "text": "So happy holidays, and thank you for taking the time to be here."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2205.6,
+          "text": "Thank you very much."
+        },
+        {
+          "speaker": "Joe Morrisrow",
+          "t_sec": 2206.4,
+          "text": "Appreciate it."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2207.0,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 2289.388,
+      "id": "041",
+      "slug": "chair-de-la-rosa-opens-public-testimony-and-sets-three-minute-rule",
+      "start_sec": 2218.088,
+      "summary": "De La Rosa thanks the administration and opens public testimony. She reminds attendees this is a formal government proceeding, bars video or audio recordings from the witness table, instructs speakers to fill out appearance cards, and gives each recognized speaker three minutes on Intros 162, 169, 170, 487, 720, and 852.",
+      "title": "Chair De La Rosa opens public testimony and sets three-minute rule",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2218.088,
+          "text": "All right."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2218.688,
+          "text": "Thank you to the admin for being here."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2221.388,
+          "text": "I now open the hearing for public testimony."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2224.388,
+          "text": "And I remind members of the public that this is a formal government proceeding and that decorum shall be observed at all times."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2231.388,
+          "text": "As such, members of the public shall remain silent at all times."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2234.588,
+          "text": "The witness table is reserved for people who wish to testify."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2238.688,
+          "text": "No video recording or photography is allowed from the witness table."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2242.088,
+          "text": "And furthermore, members of the public may not present audio or video recordings as testimony, but submit transcripts of such recording to the Sergeant-at-Arms for inclusion in our hearing record."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2252.988,
+          "text": "If you wish to speak at today's hearing, please fill out an appearance card at the Sergeant-at-Arms and wait to be recognized."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2259.888,
+          "text": "When recognized, you'll have three minutes to speak on today's hearing topics on Intro 162, 169, 170, 487, 720, and 852."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2271.188,
+          "text": "If you have a written statement or additional testimony you wish to submit for the record, please provide a copy of that testimony to the sergeant at arm."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2278.588,
+          "text": "You may also email written testimony to testimony at council.NYCHA.gov within 72 hours of the hearing."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2286.388,
+          "text": "Audio and video recordings will not be accepted."
+        }
+      ]
+    },
+    {
+      "end_sec": 2468.852,
+      "id": "042",
+      "slug": "kevin-conan-testifies-on-digital-divide-and-municipal-broadband",
+      "start_sec": 2289.388,
+      "summary": "Kevin Conan testifies that outdated systems and unequal digital access harm vulnerable New Yorkers, especially in the Bronx where nearly one in four households lack home internet. He calls for municipal broadband expansion, modernized government systems, and free internet in poor neighborhoods.",
+      "title": "Kevin Conan testifies on digital divide and municipal broadband",
+      "type": "TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2289.388,
+          "text": "And our first panelist is Kevin Conan."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2294.188,
+          "text": "Please come up to the dais."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2309.288,
+          "text": "All right, good."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2310.188,
+          "text": "Thank you for being here."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2311.588,
+          "text": "You may begin when you're ready."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2316.188,
+          "text": "Check."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2319.888,
+          "text": "New York's outdated systems, unequal digital access, and failed modernization efforts are not abstract problems."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2329.288,
+          "text": "They are costing New Yorkers education, health, opportunity, and ultimately lives, especially in our most vulnerable communities."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2339.888,
+          "text": "We stand in a city that leads the world in finance, culture, and innovation."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2343.888,
+          "text": "Yet, when it comes to technology, that should protect and empower the people."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2347.488,
+          "text": "New York City is failing dangerously behind."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2351.388,
+          "text": "And the consequences are not theoretical."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2353.888,
+          "text": "They are human."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2355.388,
+          "text": "And they are deadly."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2358.352,
+          "text": "The digital divide that leaves families behind in the Bronx."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2361.452,
+          "text": "Nearly one in four households lack home internet access in the past year."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2367.052,
+          "text": "Double the rate of Brooklyn and Queens."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2369.952,
+          "text": "One out of every four Bronx residents reported that they didn't even have enough digital services at home."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2376.052,
+          "text": "These are inconveniences that cost people's lives."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2379.952,
+          "text": "And it takes a lot longer for the fire department, the EMS, to get through without this technology."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2387.252,
+          "text": "The children are unable to keep up in school because they can't get onto their computer."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2393.352,
+          "text": "And there's a lot of things that the city needs to do to change these things."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2396.952,
+          "text": "And just to sum up everything."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2399.952,
+          "text": "They must expand the municipal broadband where the divide is greatest."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2405.352,
+          "text": "Modernize government systems with accountability and transparency."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2411.852,
+          "text": "Ensure every resident can access essential services regardless of their income, borough, or device."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2419.252,
+          "text": "So there's people dying out there because the city is so inefficient with technology."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2425.452,
+          "text": "They're way behind."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2427.852,
+          "text": "Their artificial intelligence systems are outdated, and they need to pick it up a little bit because..."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2437.452,
+          "text": "Because people, you know, need that internet access."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2440.752,
+          "text": "I don't think I would be able to function too long without it."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2445.452,
+          "text": "So whoever doesn't have it."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2447.552,
+          "text": "They need to get it."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2450.152,
+          "text": "All right, we're big on giving free stuff."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2452.052,
+          "text": "Let's give free internet to people who need it, you know, in the poor neighborhoods."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2457.952,
+          "text": "Okay?"
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2458.652,
+          "text": "And Mr."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2459.152,
+          "text": "Salam, God bless you, okay?"
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2461.952,
+          "text": "All right."
+        },
+        {
+          "speaker": "Member of the Public - Kevin Conan",
+          "t_sec": 2462.552,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2462.852,
+          "text": "Thank you so much for being here."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2464.352,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2464.552,
+          "text": "You guys, too."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2464.952,
+          "text": "Have a nice holiday."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2465.352,
+          "text": "All right."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2465.652,
+          "text": "Happy holidays."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2466.452,
+          "text": "Thank you so much."
+        }
+      ]
+    },
+    {
+      "end_sec": 2592.148,
+      "id": "043",
+      "slug": "leon-amor-brave-testifies-on-311-accountability-and-interagency-follow-through",
+      "start_sec": 2468.852,
+      "summary": "Leon Amor-Brave says 311 is not the problem but an information board, and that NYPD, DHS, and hospitals are failing to do their jobs. She argues against translating a broken front door and calls for real accountability on the back end so agencies prove they help people instead of closing tickets.",
+      "title": "Leon Amor-Brave testifies on 311 accountability and interagency follow-through",
+      "type": "TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2468.852,
+          "text": "Our next panelist is on Zoom, and it is Leon Amor-Brave."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2474.152,
+          "text": "Leon, when you're ready, you can unmute and begin."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 2481.348,
+          "text": "You should be able to begin now."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2483.648,
+          "text": "Good morning, Chair Carmen De La Rosa and members of the committee."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2487.848,
+          "text": "My name is Ms."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2488.548,
+          "text": "Brave."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2489.348,
+          "text": "Let me be very clear."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2490.748,
+          "text": "After hearing this morning's testimony, 311 is not the problem."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2495.348,
+          "text": "As we heard earlier today, 311 is just an information board."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2500.548,
+          "text": "It is not the police."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2502.148,
+          "text": "It is not DHS, and it is not our hospitals."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2505.248,
+          "text": "The public is calling 311 for help because NYPD, DHS, and our hospitals are not doing their jobs."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2512.348,
+          "text": "Racism is the problem."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2513.948,
+          "text": "Outside vendors and field leaders are the problem."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2517.048,
+          "text": "Today you're talking about expanding 311 into more languages while the city cannot even handle its calls in English."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2524.148,
+          "text": "Right now, complaints are ignored and just sitting in a box."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2527.748,
+          "text": "Do we really need dead-end portals in every language when nobody shows up to help?"
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2533.248,
+          "text": "We have also been seeing major boards use 311 as an escape goat in their testimony in multiple meetings."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2542.248,
+          "text": "And that is not good enough."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2544.048,
+          "text": "Blaming a call center."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2545.748,
+          "text": "Lets the real decision makers off the hook before we spend more money translating a broken front door."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2552.548,
+          "text": "We need real accountability on the back end."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2554.648,
+          "text": "So NYPD, DHS, and hospital leaders have to prove they actually help people instead of closing tickets and walking away."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2562.048,
+          "text": "I do have one suggestion."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2563.648,
+          "text": "Since they're an information board and most people who are"
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2567.248,
+          "text": "you know, suffering or exhausted, just like the people trying to help them are exhausted, could they at least pass on the information to the proper channels?"
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2575.748,
+          "text": "Like when it's a complaint about DHS, get it to DHS."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2578.248,
+          "text": "When it's a complaint about NYPD, get it to NYPD."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2581.048,
+          "text": "Can we at least expand information to proper boards?"
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2584.348,
+          "text": "Because there's major gaps in this city."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2586.448,
+          "text": "Anyways, Merry Christmas and Happy Hanukkah, New York."
+        },
+        {
+          "speaker": "Member of the Public - Leon Amor-Brave",
+          "t_sec": 2591.448,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 2617.848,
+      "id": "044",
+      "slug": "chair-de-la-rosa-adjourns-the-committee-on-technology-hearing",
+      "start_sec": 2592.148,
+      "summary": "De La Rosa thanks Ms. Brave and wishes her happy holidays. She asks if any registered speakers remain, sees no one, thanks everyone for their testimony, and adjourns the hearing.",
+      "title": "Chair De La Rosa adjourns the Committee on Technology hearing",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2592.148,
+          "text": "Thank you, Ms."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2592.848,
+          "text": "Brave, and happy holidays to you, too."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2595.848,
+          "text": "So if I have inadvertently missed anyone who has registered to testify today and has yet to be called on, please use the Zoom hand."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2605.848,
+          "text": "Raise hand function, and you will be called down in the order your hand has been raised."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2611.248,
+          "text": "I see no one, and I want to thank everyone for today's testimonies."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 2616.748,
+          "text": "This hearing is adjourned."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-15",
+  "duration_sec": 2624.619,
+  "slug": "2026-12-15-1000-am-committee-on-technology",
+  "summary": [
+    "Committee on Technology held a hearing on six 311-related bills: Intros 162, 169, 170, 487, 720, and 852.",
+    "OTI Deputy Commissioner Joe Morrisrow testified on 311 operations and bill positions, supporting dog-run and .gov concepts while opposing new app and live-chat requirements and citing costs for app translation.",
+    "Chair De La Rosa led Q&A on encryption, retention, vendor security, translation, and service-request follow-up; public witnesses Kevin Conan and Leon Amor-Brave testified before adjournment. No votes were taken."
+  ],
+  "tags": [
+    "HEARING"
+  ],
+  "time": "10:00 AM",
+  "title": "Committee on Technology",
+  "topic": "Adding a 311 complaint category for dog runs",
+  "viebit_hash": "eO5wXTZHgx4alLiA"
+}

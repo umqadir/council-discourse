@@ -1,0 +1,350 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 36.248,
+      "id": "001",
+      "slug": "council-staff-opens-zoning-and-franchises-vote-and-sets-housekeeping-rules",
+      "start_sec": 20.9,
+      "summary": "Council staff welcomes attendees to the New York City Council vote for the Committee on Zoning and Franchises, asks everyone to silence devices, directs that no one approach the desk, and invites the Chair to begin.",
+      "title": "Council staff opens Zoning and Franchises vote and sets housekeeping rules",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 20.9,
+          "text": "Good morning and welcome to the New York City Council vote for the Committee on Zoning and Franchises."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 26.1,
+          "text": "At this time, everyone please place all devices on silent."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 30.1,
+          "text": "Going forward, no one should approach the desk."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 33.2,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 53.248,
+      "id": "002",
+      "slug": "chair-louis-convenes-subcommittee-and-announces-attending-members",
+      "start_sec": 36.248,
+      "summary": "Chair Farah N. Louis welcomes the meeting of the Subcommittee on Zoning and Franchises, identifies herself as Chair, and lists attending Councilmembers including Shulman, Salaam, Felder, Encarnaci\u00f3n, Sanchez, Thomas-Henry, Carr, and Osei.",
+      "title": "Chair Louis convenes Subcommittee and announces attending members",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 36.248,
+          "text": "Good morning and welcome to a meeting of the Subcommittee on Zoning and Franchises."
+        },
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 40.048,
+          "text": "I am Councilmember Farrah Lewis, Chair of the Subcommittee."
+        },
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 43.048,
+          "text": "This morning I'm joined by Councilmembers Shulman, Salam, Felder, Encarnacion, Jay Sanchez, Thomas Henry, Minority Leader Carr, and Osei."
+        }
+      ]
+    },
+    {
+      "end_sec": 74.848,
+      "id": "003",
+      "slug": "chair-louis-describes-cozy-corner-sidewalk-caf-application-and-wong-support",
+      "start_sec": 53.248,
+      "summary": "Chair Louis says the subcommittee has one vote on LU 158, a revocable consent for the Cozy Corner Sidewalk Caf\u00e9 in Councilmember Wong's district. The applicant seeks to operate about 28 tables and 56 seats at an existing restaurant in Ridgewood, Queens, and Wong supports the application.",
+      "title": "Chair Louis describes Cozy Corner sidewalk caf\u00e9 application and Wong support",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 53.248,
+          "text": "Today we are holding just one vote on LU 158 for a revocable consent for the Cozy Corner Sidewalk Cafe application in Councilmember Wong's district."
+        },
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 63.348,
+          "text": "The applicant seeks to operate a sidewalk cafe with approximately 28 tables and 56 seats at an existing restaurant in Ridgewood, Queens."
+        },
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 72.448,
+          "text": "Councilmember Wong supports this application."
+        }
+      ]
+    },
+    {
+      "end_sec": 82.848,
+      "id": "004",
+      "slug": "chair-louis-calls-vote-and-directs-roll-call-on-lu-158",
+      "start_sec": 74.848,
+      "summary": "Chair Louis calls for a vote to approve LU 158 related to the Cozy Corner Sidewalk Caf\u00e9 application and asks Council staff to call the roll.",
+      "title": "Chair Louis calls vote and directs roll call on LU 158",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 74.848,
+          "text": "I now call for a vote to approve LU 158 related to Cozy Corner Sidewalk Cafe application."
+        },
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 80.948,
+          "text": "Council, please call the roll."
+        }
+      ]
+    },
+    {
+      "end_sec": 136.964,
+      "id": "005",
+      "slug": "roll-call-members-vote-aye-on-cozy-corner-sidewalk-caf",
+      "start_sec": 82.848,
+      "summary": "Council staff calls members for their votes. Chair Lewis, an unidentified member, Encarnaci\u00f3n, Sanchez, Thomas-Henry, and Carr vote aye; Sanchez jokes that this may be the last sidewalk caf\u00e9 vote and says it has been fun.",
+      "title": "Roll call: members vote aye on Cozy Corner sidewalk caf\u00e9",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 82.848,
+          "text": "Chair Lewis?"
+        },
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 84.048,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 86.484,
+          "text": "Ganz so mal besommen."
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 90.384,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 91.584,
+          "text": "Council Member Salam."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 94.884,
+          "text": "Councilmember Felder."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 98.584,
+          "text": "Council Member Encarnaci\u00f3n?"
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 100.584,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 104.284,
+          "text": "Councilmember Jay Sanchez."
+        },
+        {
+          "speaker": "Justin E. Sanchez",
+          "t_sec": 107.984,
+          "text": "In recognition of what I think is our last sidewalk cafe vote, maybe."
+        },
+        {
+          "speaker": "Justin E. Sanchez",
+          "t_sec": 113.784,
+          "text": "Well, if it isn't, yay."
+        },
+        {
+          "speaker": "Justin E. Sanchez",
+          "t_sec": 116.484,
+          "text": "It is?"
+        },
+        {
+          "speaker": "Justin E. Sanchez",
+          "t_sec": 117.084,
+          "text": "Aw, well, thank you, the city of New York."
+        },
+        {
+          "speaker": "Justin E. Sanchez",
+          "t_sec": 118.984,
+          "text": "This has been so fun."
+        },
+        {
+          "speaker": "Justin E. Sanchez",
+          "t_sec": 120.484,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 124.164,
+          "text": "I."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 128.664,
+          "text": "Council member Thomas Henry."
+        },
+        {
+          "speaker": "Shanel Thomas-Henry",
+          "t_sec": 130.364,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 132.464,
+          "text": "Councilman Minority Leader Carr?"
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 134.764,
+          "text": "Aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 400.14,
+      "id": "006",
+      "slug": "council-staff-holds-vote-open-for-council-member-far-as-and-reports-8-0",
+      "start_sec": 136.964,
+      "summary": "Council staff says the vote will be held open briefly for Councilmember Far\u00edas and reports that so far eight Councilmembers are in favor, with zero abstentions and zero opposition on the sidewalk caf\u00e9 application.",
+      "title": "Council staff holds vote open for Council Member Far\u00edas and reports 8-0",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 136.964,
+          "text": "And I believe we'll just hold the vote open for a minute as Councilmember Furias is trying to join us."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 147.864,
+          "text": "So far we have eight council members in favor, zero abstentions, zero opposition of the sidewalk application."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 155.064,
+          "text": "Sidewalk cafe application."
+        }
+      ]
+    },
+    {
+      "end_sec": 423.18,
+      "id": "007",
+      "slug": "council-member-far-as-joins-late-and-votes-aye",
+      "start_sec": 400.14,
+      "summary": "Councilmember Far\u00edas joins the meeting after the initial roll call. Staff asks how she votes, and Far\u00edas apologizes while finding the vote button, then votes aye.",
+      "title": "Council Member Far\u00edas joins late and votes aye",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 400.14,
+          "text": "We've just been joined by Councilmember Farias."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 405.88,
+          "text": "Good morning, Council Member."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 407.28,
+          "text": "How do you vote?"
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 415.58,
+          "text": "Sorry, trying to find the vote button, the mute button."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 418.28,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Amanda C. Far\u00edas",
+          "t_sec": 418.78,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 419.48,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 432.68,
+      "id": "008",
+      "slug": "revised-tally-lu-158-approved-9-0-and-referred-to-land-use",
+      "start_sec": 423.18,
+      "summary": "Council staff announces the revised count of nine in favor, zero abstentions, and zero opposition. The item is referred to the full Land Use Committee.",
+      "title": "Revised tally: LU 158 approved 9-0 and referred to Land Use",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 423.18,
+          "text": "So by a revised count of nine in favor, zero abstention, and zero opposition, this item is referred to a full land use committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 442.38,
+      "id": "009",
+      "slug": "chair-louis-thanks-participants-and-adjourns-meeting",
+      "start_sec": 432.68,
+      "summary": "Chair Louis thanks members of the public, colleagues, subcommittee, Council, Land Use, Council staff, and the sergeant at arms for participating. She declares the meeting adjourned.",
+      "title": "Chair Louis thanks participants and adjourns meeting",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 432.68,
+          "text": "That concludes today's business."
+        },
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 434.08,
+          "text": "I would like to thank members of the public, my colleagues, subcommittee, council, land use, and council staff, and the sergeant at arms for participating in today's meeting."
+        },
+        {
+          "speaker": "Farah N. Louis",
+          "t_sec": 440.98,
+          "text": "This meeting is hereby adjourned."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-15",
+  "duration_sec": 445.44,
+  "slug": "2026-12-15-1115-am-subcommittee-on-zoning-and-franchises",
+  "summary": [
+    "The Subcommittee on Zoning and Franchises convened to vote on LU 0158-2026, a revocable consent for the Cozy Corner sidewalk caf\u00e9 at 60-01 70th Avenue in Ridgewood, Queens.",
+    "Chair Farah N. Louis announced Council Member Wong's support and called the roll; members voted 9-0 in favor after Council Member Far\u00edas joined late.",
+    "The item was referred to the full Land Use Committee, and Chair Louis adjourned the meeting."
+  ],
+  "tags": [
+    "VOTE",
+    "LAND_USE"
+  ],
+  "time": "11:15 AM",
+  "title": "Subcommittee on Zoning and Franchises",
+  "topic": "Zoning, Cozy Corner, Queens (D 2650082809 SWQ)",
+  "viebit_hash": "hTEMBzpPvYV4I0EK"
+}

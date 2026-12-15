@@ -1,0 +1,537 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 90.464,
+      "id": "001",
+      "slug": "staff-opens-webinar-and-conducts-tech-check",
+      "start_sec": 37.1,
+      "summary": "Council staff asks the Zoom host to start the webinar, instructs attendees to silence devices, and Chair Marte checks whether Zoom participants can hear the room. After confirmation, the chair is cleared to begin.",
+      "title": "Staff opens webinar and conducts tech check",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 37.1,
+          "text": "Will the Zoom host please start the webinar?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 58.02,
+          "text": "Good morning and welcome to the New York City Council subcommittee vote for the on landmarks, public siding, resiliency, and disposition."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 69.92,
+          "text": "At this time, no one should approach the desk."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 72.92,
+          "text": "Silence all devices."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 74.22,
+          "text": "Chair, you may begin."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 77.72,
+          "text": "Can you hear me?"
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 78.72,
+          "text": "It doesn't seem like it's working."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 82.764,
+          "text": "I guess, can someone on Zoom let us know if you can hear us?"
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 88.264,
+          "text": "We can hear you."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 89.364,
+          "text": "Okay."
+        }
+      ]
+    },
+    {
+      "end_sec": 106.564,
+      "id": "002",
+      "slug": "chair-marte-opens-meeting-and-introduces-subcommittee-members",
+      "start_sec": 90.464,
+      "summary": "Chair Christopher Marte welcomes attendees to the Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions, identifies himself as chair, and lists attending colleagues: Councilmembers Nurse, Oss\u00e9, Thomas-Henry, and Encarnaci\u00f3n.",
+      "title": "Chair Marte opens meeting and introduces subcommittee members",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 90.464,
+          "text": "So, good morning."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 92.064,
+          "text": "Welcome to a meeting of the Subcommittee on Landmarks, Public Sighting, Resiliency, and Disposition."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 96.964,
+          "text": "I'm Councilmember Christopher-Marte on the chair of the subcommittee."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 100.364,
+          "text": "I'm joined today by my colleagues, Councilmember Nurse, Osei, Thomas Henry, and Encarnacion."
+        }
+      ]
+    },
+    {
+      "end_sec": 168.764,
+      "id": "003",
+      "slug": "chair-marte-outlines-agenda-vote-on-lus-161-162-163-for-110-east-138th-street",
+      "start_sec": 106.564,
+      "summary": "Marte explains the subcommittee will vote on three land use actions for the 110 East 138th Street/63 Exterior Street proposal, including UDAAP designation, disposition, a special permit for height and bulk, and a waterfront public access authorization. The project will create 537 income-restricted units, commercial and community space, and public open space in Bronx Community District 1.",
+      "title": "Chair Marte outlines agenda: vote on LUs 161, 162, 163 for 110 East 138th Street",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 106.564,
+          "text": "On today's agenda, we have one vote for an application of the subcommittee."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 110.264,
+          "text": "The subcommittee heard last month."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 113.864,
+          "text": "We'll hold a vote on LUs 161, 162, and 163 for 110 East 138th Street, 63rd Exterior Street proposal in Councilmember Encarnacion's district."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 127.964,
+          "text": "We are voting on three actions to facilitate the development of two mixed-use buildings containing 537"
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 134.464,
+          "text": "total income-restricted units, commercial and community facility space, and publicly accessible open space in the Bronx Community District 1 and Councilmember Encarnacion's district."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 145.364,
+          "text": "The actions include the designation of an urban development action area, the approval of an urban action area project, and the disposition of"
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 155.564,
+          "text": "city-owned land, together with a special permit to modify height and bulk requirement, and an authorization to modify requirements for the waterfront public access area."
+        }
+      ]
+    },
+    {
+      "end_sec": 175.064,
+      "id": "004",
+      "slug": "chair-marte-recognizes-council-member-encarnaci-n-s-support-and-invites-her-statement",
+      "start_sec": 168.764,
+      "summary": "Marte notes that Councilmember Encarnaci\u00f3n supports the applications and asks if she has a statement for the project.",
+      "title": "Chair Marte recognizes Council Member Encarnaci\u00f3n's support and invites her statement",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 168.764,
+          "text": "Councilmember Encarnacion is supporting."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 170.864,
+          "text": "of these applications."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 172.564,
+          "text": "Do you have a statement for the project?"
+        }
+      ]
+    },
+    {
+      "end_sec": 205.264,
+      "id": "005",
+      "slug": "council-member-encarnaci-n-speaks-in-strong-support-of-padded-wagon-development",
+      "start_sec": 175.064,
+      "summary": "Council Member Elsie Encarnaci\u00f3n thanks the committee and expresses strong support for the 110 East 138th Street project, which she calls the 'padded wagon development.' She emphasizes it is about creating opportunities and making meaningful investment in the community.",
+      "title": "Council Member Encarnaci\u00f3n speaks in strong support of 'padded wagon' development",
+      "type": "TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 175.064,
+          "text": "Sure."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 178.564,
+          "text": "Good afternoon."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 179.464,
+          "text": "Oh, well, good morning, actually, chair members of the committee."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 182.264,
+          "text": "Thank you for the opportunity to speak in strong support of the proposed padded wagon development."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 187.464,
+          "text": "That's what I call it, not the 110th exterior street."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 190.164,
+          "text": "We call it the padded wagon development."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 192.664,
+          "text": "I've been involved with this project for several years, and I want to emphasize that this is much more than constructing two new buildings."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 200.364,
+          "text": "It's about creating opportunities and making meaningful investment in the future of our community."
+        }
+      ]
+    },
+    {
+      "end_sec": 250.464,
+      "id": "006",
+      "slug": "encarnaci-n-highlights-537-affordable-apartments-including-183-for-seniors",
+      "start_sec": 205.264,
+      "summary": "Encarnaci\u00f3n details that the development will bring approximately 537 affordable apartments, with 183 dedicated to older adults and about 350 for families. She notes rents as low as $900/month for seniors and stresses the need for permanent affordability.",
+      "title": "Encarnaci\u00f3n highlights 537 affordable apartments, including 183 for seniors",
+      "type": "TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 205.264,
+          "text": "This development will bring approximately 537 affordable apartments to our district, including 183 apartments dedicated to older adults, with approximately 350 apartments for families."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 218.464,
+          "text": "I want to emphasize that this is about making sure the housing is accessible to people that need it the most."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 224.864,
+          "text": "Some of the apartments in this development will have rents as low as $900 a month for seniors and those living on fixed income."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 233.864,
+          "text": "It really does make a difference."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 235.964,
+          "text": "Just as importantly, we must ensure that these homes remain permanently affordable for generations to come."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 241.464,
+          "text": "I want to highlight also that, you know, our seniors, obviously they invest in our communities."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 246.264,
+          "text": "And so making sure that they have a safe place to be is important to me."
+        }
+      ]
+    },
+    {
+      "end_sec": 280.264,
+      "id": "007",
+      "slug": "encarnaci-n-touts-waterfront-access-and-landscaping-improvements",
+      "start_sec": 250.464,
+      "summary": "Encarnaci\u00f3n emphasizes reconnecting the community to the Harlem River waterfront through a new walkway, significant landscaping, and new trees. She notes that the Bronx needs these investments and appreciates the commitment to maintaining public spaces.",
+      "title": "Encarnaci\u00f3n touts waterfront access and landscaping improvements",
+      "type": "TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 250.464,
+          "text": "And another important part of the project is reconnecting the community to the Harlem River waterfront."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 255.464,
+          "text": "Our residents have not had access in the way they should to this waterfront."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 259.164,
+          "text": "And this proposed project."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 261.064,
+          "text": "walkway opens up that space."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 264.564,
+          "text": "There's significant landscaping improvements."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 267.064,
+          "text": "It will create a space that families and residents throughout the neighborhood can enjoy."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 270.664,
+          "text": "And I really appreciate the commitment to maintaining these public spaces and investing in new trees and landscaping."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 276.864,
+          "text": "And we all know that in the Bronx, we really, really need that."
+        }
+      ]
+    },
+    {
+      "end_sec": 306.564,
+      "id": "008",
+      "slug": "encarnaci-n-acknowledges-community-engagement-and-plans-for-traffic-safety-follow-up",
+      "start_sec": 280.264,
+      "summary": "Encarnaci\u00f3n recognizes years of community engagement and says work continues after approval. She looks forward to working with the development team and the Department of Transportation on street safety, pedestrian crossings, and traffic conditions, especially for older adults.",
+      "title": "Encarnaci\u00f3n acknowledges community engagement and plans for traffic safety follow-up",
+      "type": "TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 280.264,
+          "text": "I want to recognize the years of community engagement that have brought us to this point."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 283.964,
+          "text": "And I want to be clear that our work does not end with the approval of this development."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 287.864,
+          "text": "I look forward to continuing our engagement, not only with the development team, but also with the Department of Transportation to take a comprehensive look at the surrounding streets, pedestrian crossing, traffic conditions, and overall safety."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 300.164,
+          "text": "We need to make sure that the infrastructure surrounding the development really works for everyone, particularly our older adults."
+        }
+      ]
+    },
+    {
+      "end_sec": 323.264,
+      "id": "009",
+      "slug": "encarnaci-n-concludes-project-is-more-than-two-buildings",
+      "start_sec": 306.564,
+      "summary": "Encarnaci\u00f3n reiterates that the project is about affordability for older adults and waterfront access, not just two buildings. She strongly supports the proposal, thanks everyone involved, and looks forward to continued partnership.",
+      "title": "Encarnaci\u00f3n concludes: project is more than two buildings",
+      "type": "TESTIMONY",
+      "utterances": [
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 306.564,
+          "text": "Ultimately, the project is more than the two buildings."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 309.564,
+          "text": "It's about..."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 310.764,
+          "text": "Getting affordability opportunities for our older adults and having a waterfront access."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 316.164,
+          "text": "So I strongly support the proposal."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 317.964,
+          "text": "I want to thank everyone who had a hand in this and I look forward to our continued partnership."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 322.164,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 331.24,
+      "id": "010",
+      "slug": "chair-marte-thanks-encarnaci-n-and-calls-for-subcommittee-questions",
+      "start_sec": 323.264,
+      "summary": "Marte thanks Encarnaci\u00f3n for her statement and asks if any subcommittee members have questions or comments. No questions are raised.",
+      "title": "Chair Marte thanks Encarnaci\u00f3n and calls for subcommittee questions",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 323.264,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 325.364,
+          "text": "Does any of the subcommittee members have any questions or comments?"
+        }
+      ]
+    },
+    {
+      "end_sec": 341.84,
+      "id": "011",
+      "slug": "chair-marte-calls-vote-to-approve-lus-161-162-and-163",
+      "start_sec": 331.24,
+      "summary": "Marte calls for a vote to approve the three land use applications related to the 110 East 138th Street/63 Exterior Street proposal and asks staff to call the roll.",
+      "title": "Chair Marte calls vote to approve LUs 161, 162, and 163",
+      "type": "VOTE",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 331.24,
+          "text": "I now call for a vote to approve LUs 161, 162, and 163 related to the 110 East 138th Street 63 Exterior Street proposal."
+        }
+      ]
+    },
+    {
+      "end_sec": 353.54,
+      "id": "012",
+      "slug": "roll-call-marte-thomas-henry-and-oss-vote-aye",
+      "start_sec": 341.84,
+      "summary": "Staff calls the roll. Chair Marte votes aye, Councilmember Thomas-Henry votes aye, and Councilmember Oss\u00e9 votes aye. Councilmember Nurse is called but no vote is recorded.",
+      "title": "Roll call: Marte, Thomas-Henry, and Oss\u00e9 vote aye",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 341.84,
+          "text": "Council, please call the roll."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 343.84,
+          "text": "Chair Marte?"
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 345.04,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 346.04,
+          "text": "Councilmember Nurse?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 348.54,
+          "text": "Councilmember Thomas Henry?"
+        },
+        {
+          "speaker": "Shanel Thomas-Henry",
+          "t_sec": 350.14,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 350.94,
+          "text": "Councilmember Osei?"
+        },
+        {
+          "speaker": "Chi A. Oss\u00e9",
+          "t_sec": 352.04,
+          "text": "Aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 360.04,
+      "id": "013",
+      "slug": "subcommittee-adopts-lus-161-162-163-by-4-0-vote",
+      "start_sec": 353.54,
+      "summary": "Staff announces the items are adopted by a vote of four in the affirmative, zero negative, and zero abstentions. The applications are referred to the full Land Use Committee.",
+      "title": "Subcommittee adopts LUs 161, 162, 163 by 4-0 vote",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 353.54,
+          "text": "By a vote of four in the affirmative, zero in the negative, zero abstentions, the items are adopted and referred to the full Land Use Committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 370.14,
+      "id": "014",
+      "slug": "chair-marte-adjourns-meeting-after-thanking-participants",
+      "start_sec": 360.04,
+      "summary": "Marte states that concludes today's business, thanks the public, colleagues, subcommittee staff, land use staff, and the sergeant at arms, and adjourns the meeting.",
+      "title": "Chair Marte adjourns meeting after thanking participants",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 360.04,
+          "text": "That concludes today's business."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 361.44,
+          "text": "I would like to thank the members of the public, my colleagues, subcommittee, council, land use staff, and the sergeant at arms for your participation today."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 368.54,
+          "text": "This meeting is hereby adjourned."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-15",
+  "duration_sec": 373.376,
+  "slug": "2026-12-15-1100-am-subcommittee-on-landmarks-public-sitings-resiliency-and-dispositions",
+  "summary": [
+    "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions held a vote on three land use applications for the 110 East 138th Street/63 Exterior Street development in the Bronx.",
+    "Council Member Encarnaci\u00f3n spoke in strong support, highlighting 537 affordable units (183 for seniors), waterfront access, and community engagement.",
+    "The subcommittee adopted the applications by a 4-0 vote, referring them to the full Land Use Committee."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE",
+    "STATED_MEETING",
+    "LAND_USE"
+  ],
+  "time": "11:00 AM",
+  "title": "Subcommittee on Landmarks, Public Sitings, Resiliency and Dispositions",
+  "topic": "Landmarks, 110 East 138th Street/63 Exterior Street, Bronx (C 260190 ZSX)",
+  "viebit_hash": "xSTqDaukmLTgtYbc"
+}
