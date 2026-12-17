@@ -1,0 +1,724 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 60.316,
+      "id": "001",
+      "slug": "committee-staff-opens-aging-committee-vote-and-sets-room-rules",
+      "start_sec": 24.8,
+      "summary": "A Council staff member welcomes attendees to the New York City Council Committee on Aging vote, asks everyone to silence cell phones and electronic devices, and warns that no one may approach the dais. The staff member then tells the Chair she may begin.",
+      "title": "Committee staff opens Aging Committee vote and sets room rules",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 24.8,
+          "text": "Good morning and welcome to the New York City Council vote for the Committee on Aging."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 30.5,
+          "text": "At this time, we're going to ask everyone in the room to silence all cell phones and electronic devices."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 36.6,
+          "text": "And at no point may you approach the dais."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 40.1,
+          "text": "Chair, you may begin."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 40.8,
+          "text": "They're requesting the laughs and all that type of stuff."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 43.4,
+          "text": "So it's a whole lot of..."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 45.7,
+          "text": "So when she comes on like 29, then yeah, we've got a lot to do."
+        }
+      ]
+    },
+    {
+      "end_sec": 121.916,
+      "id": "002",
+      "slug": "chair-zhuang-opens-hearing-and-outlines-intro-1011-a-and-1088-a",
+      "start_sec": 60.316,
+      "summary": "Council Member Susan Zhuang, Chair of the Committee on Aging, calls the hearing to order and says the committee will vote on several bills. She describes Intro 1011-A, sponsored by Council Member Mealy, which would require owners to disclose information to the city before evicting older adult tenants and require HPD to provide legal assistance information. She also describes Intro 1088-A, also by Mealy, which would require DFTA to develop an informational toolkit about programs, benefits, and services for older adults.",
+      "title": "Chair Zhuang opens hearing and outlines Intro 1011-A and 1088-A",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 60.316,
+          "text": "Good morning, I'm Councilmember Susan Zhuang, Chair of New York City Council's Committee on Aging."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 65.216,
+          "text": "I want to thank you all for being here today for this hearing where we will vote on several important bills as follows."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 73.316,
+          "text": "Proposal Intro 1011A, sponsored by Councilmember Mealy,"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 79.016,
+          "text": "could require owner to disclose information to city before evicting older adults'tenants."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 87.816,
+          "text": "That information could include the name, address, phone number of the older adult occupant."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 95.916,
+          "text": "It would also require HPD to provide information to those tenants"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 100.616,
+          "text": "about valuable legal assistance."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 104.116,
+          "text": "Proposal Intro 1088A, also proposed by Councilmember Mealy, could require DFTA to develop an informational toolkit about programs, benefits, and several"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 119.216,
+          "text": "and a service available to older adults."
+        }
+      ]
+    },
+    {
+      "end_sec": 230.56,
+      "id": "003",
+      "slug": "chair-zhuang-outlines-resolutions-on-scrie-drie-enrollment-and-sche-tax-relief",
+      "start_sec": 121.916,
+      "summary": "Chair Zhuang presents Resolution 55-B, sponsored by Council Member Cab\u00e1n, urging state passage of S.2220/A.5232 to allow automatic enrollment and re-enrollment in senior citizen rent increase exemption programs. She then describes Resolution 512-A, which she proposed, to continue SCRIE or DRIE benefits after temporary income ineligibility. Finally, she outlines Resolution 610-A, also hers, urging the state to let New York City grant a full property tax exemption to SCHE-eligible homeowners whose only income is Social Security.",
+      "title": "Chair Zhuang outlines resolutions on SCRIE/DRIE enrollment and SCHE tax relief",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 121.916,
+          "text": "Proposal Resolution 55B, sponsored by Councilmember Cabon, calls on the New York State Legislature to pass and the Governor to sign S-2220A."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 136.912,
+          "text": "5232, which would allow municipalities and"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 147.812,
+          "text": "localities that have a senior citizen rent increase exemption program to establish an"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 155.012,
+          "text": "automatic enrollment program for eligible seniors to be automatically enrolled or automatically re-enrolled in the program, which is very good."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 165.012,
+          "text": "Proposal Resolution 512A, which I have proposed, would call upon the New York State Legislature to pass and the governor to sign"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 176.212,
+          "text": "S-4252A-10721 to provide for continuation of senior citizen rent increase exemption or disability rent increase exemption."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 188.812,
+          "text": "Benefits after a period of ineligible due to a head of household temporary increase in income."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 197.812,
+          "text": "And finally, Proposal Resolution 610A, which I also proposed, would call on New York State Legislature to pass the governor to sign legislation"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 209.612,
+          "text": "authorizing the city of New York to provide the full exemption for real estate property tax to taxation to homeowners eligible for senior citizen homeowner exemption"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 224.012,
+          "text": "and also and those"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 226.26,
+          "text": "households only source of income is social security."
+        }
+      ]
+    },
+    {
+      "end_sec": 284.46,
+      "id": "004",
+      "slug": "chair-zhuang-cites-dfta-data-on-housing-instability-and-rent-burden-among-older-adults",
+      "start_sec": 230.56,
+      "summary": "Chair Zhuang says affordability is a major issue for vulnerable New Yorkers and can determine whether they remain in the city. She cites a 2025 DFTA needs assessment finding that one in four older adults surveyed lack stable housing or fear losing it. She notes many older adults are rent-burdened, spending more than 30% of fixed incomes on housing.",
+      "title": "Chair Zhuang cites DFTA data on housing instability and rent burden among older adults",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 230.56,
+          "text": "As I said, when I heard this bill back in September, affordability is an issue that so many vulnerable New Yorkers are struggling with."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 240.06,
+          "text": "And it often"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 241.66,
+          "text": "can make the difference between whether people are able to remain in this city or not."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 247.66,
+          "text": "This is especially true for older New Yorkers."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 251.06,
+          "text": "A 2025 DFTA needs assessment of older adults found that one in four older adults"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 259.86,
+          "text": "survey reported that they lack stable housing, either because they fear losing their housing in future or because they are currently lack housing."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 272.46,
+          "text": "Older adults are often rent-burned, means they are"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 278.76,
+          "text": "they spend more than 30% of their income on housing while living on fixed income."
+        }
+      ]
+    },
+    {
+      "end_sec": 405.016,
+      "id": "005",
+      "slug": "chair-zhuang-says-scrie-is-critical-but-under-enrolled-due-to-awareness-and-enrollment-barriers",
+      "start_sec": 284.46,
+      "summary": "Chair Zhuang calls SCRIE critical to protecting older adults from rent increases and ensuring property owners receive corresponding tax benefits. She says the program is only effective if people know about it, and many eligible older New Yorkers are unaware, especially those with language barriers, social isolation, or limited digital literacy. She also cites burdensome documentation and the income eligibility ceiling as drivers of under-enrollment.",
+      "title": "Chair Zhuang says SCRIE is critical but under-enrolled due to awareness and enrollment barriers",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 284.46,
+          "text": "This is why programs such as SCRI are critical to ensure eligible older adults are not overburdened by raising rent."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 294.36,
+          "text": "For so many older adults living on fixed income,"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 298.46,
+          "text": "even the slightest rent increase can represent the difference between whether or not"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 309.672,
+          "text": "they are able to afford the basic like rent, food, medication, and transportation."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 315.972,
+          "text": "SCRI is intended to protect seniors from rent increase and also ensures the property owners receive the corresponding property tax benefits."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 331.872,
+          "text": "While a program like SCRI"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 335.172,
+          "text": "exist, they are only effective if people know about them."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 339.872,
+          "text": "Many eligible older New Yorkers are totally unaware of this program."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 344.772,
+          "text": "This city must do better to ensure that everyone has access to benefits they are entitled to, including those who have language barriers, experience"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 355.872,
+          "text": "social isolation and have limited digital literacy."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 360.672,
+          "text": "These challenges should never get in the way of older adults accessing critical programs like Scree."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 369.272,
+          "text": "Beyond awareness, this program should be more efficient if"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 374.272,
+          "text": "policymakers are thoughtful about improving them."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 377.672,
+          "text": "There are many barriers to enrollment and utilization of those programs."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 383.372,
+          "text": "For example, providing certain documentation in order to complete application for SCRI can be overly burdensome."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 393.716,
+          "text": "And the income eligibility ceiling in the rent freeze program has been central driver of under-enrollment in the program."
+        }
+      ]
+    },
+    {
+      "end_sec": 426.616,
+      "id": "006",
+      "slug": "chair-zhuang-says-today-s-bills-will-help-older-new-yorkers-age-in-place",
+      "start_sec": 405.016,
+      "summary": "Chair Zhuang says the bills being voted on could better support older New Yorkers to age in place with dignity and security. She expresses hope that the vote will strengthen the city's social safety net for older adults.",
+      "title": "Chair Zhuang says today's bills will help older New Yorkers age in place",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 405.016,
+          "text": "The bills we are voting on today could better support older New Yorkers to age in place with dignity and security."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 414.516,
+          "text": "We hope that today's vote will serve to strengthen the city's social safety net for one of its most vulnerable population, our older adults."
+        }
+      ]
+    },
+    {
+      "end_sec": 479.104,
+      "id": "007",
+      "slug": "chair-zhuang-thanks-staff-and-recognizes-attending-members",
+      "start_sec": 426.616,
+      "summary": "Chair Zhuang thanks her colleagues and committee staff, including Jennifer Thumb, Son Moscon, senior counsel Amita Kiwa, senior policy analyst Joshua Newman, and financial analyst Margaret Barsley. She recognizes Council Members Schulman, Aldebol, Dinowitz, Hudson, Mealy, and Brewer on Zoom, then passes the microphone to Council Member Mealy.",
+      "title": "Chair Zhuang thanks staff and recognizes attending members",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 426.616,
+          "text": "Thank you to my colleagues for joining me today and to my staff, Jennifer Thumb."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 432.616,
+          "text": "Son Moscon and the committee staff senior counsel, Amita"
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 440.116,
+          "text": "Kiwa, sorry, senior policy analyst, Joshua Newman, and the final financial analyst, Margaret Barsley."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 453.516,
+          "text": "Before we continue, I want to recognize my colleagues who are here with us today."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 458.016,
+          "text": "I have Councilmember Schumann, Councilmember Audible, Councilmember Dinnowetz, Councilmember Hudson, Councilmember Mealy, Councilmember Brewer on Zoom."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 470.216,
+          "text": "I will now pass the microphone to Councilmember Millie to deliver her remarks."
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 477.204,
+          "text": "On the bills."
+        }
+      ]
+    },
+    {
+      "end_sec": 543.104,
+      "id": "008",
+      "slug": "council-member-mealy-introduces-her-two-bills-and-describes-challenges-facing-older-new-yorkers",
+      "start_sec": 479.104,
+      "summary": "Council Member Darlene Mealy greets the Chair and colleagues and says she will highlight two pieces of legislation she introduced. She describes older adults struggling to navigate government agencies, access benefits, and maintain stable housing amid rising costs. She notes many have lived in their neighborhoods for decades but may not know where to turn for help.",
+      "title": "Council Member Mealy introduces her two bills and describes challenges facing older New Yorkers",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 479.104,
+          "text": "Good morning, Chair."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 480.004,
+          "text": "Good morning, my colleagues."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 485.104,
+          "text": "I would like to take a moment to highlight two pieces of legislation I have introduced to better support older New Yorkers."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 493.004,
+          "text": "For many older adults in this city,"
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 496.204,
+          "text": "Navigating government agencies, applying for and accessing benefits, and maintaining stable housing can be challenging."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 506.504,
+          "text": "The rising cost of living has placed additional pressure on households across New York, particularly older adults living on fixed incomes or without strong support systems."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 519.404,
+          "text": "Many of these individuals have spent decades living in the same neighborhood, raising their family, and contributing to the communities that make this city what it is today."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 532.004,
+          "text": "Yet when they find themselves facing difficult circumstances, they may not know where to turn or what assistance is available to them."
+        }
+      ]
+    },
+    {
+      "end_sec": 599.656,
+      "id": "009",
+      "slug": "mealy-explains-intro-1011-a-on-legal-services-for-older-tenants-facing-eviction",
+      "start_sec": 543.104,
+      "summary": "Mealy says Intro 1011-A would require the Department for the Aging to develop informational material about legal services for older adult tenants facing eviction. The materials would be available at older adult centers, to homebound tenants, and by sheriffs when executing eviction warrants or displacement orders. She says the bill should go viral because people on the streets do not know what happens when sheriffs come.",
+      "title": "Mealy explains Intro 1011-A on legal services for older tenants facing eviction",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 543.104,
+          "text": "My first bill is Intro 1011A."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 546.204,
+          "text": "Will require the Department for the Aging to develop informational material about legal services available to adult tenants."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 556.704,
+          "text": "Facing eviction, older adults tenants facing eviction."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 561.804,
+          "text": "These resources would help older New Yorkers understand"
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 565.956,
+          "text": "what legal assistance may be available to them, and during increasingly difficult and uncertain times."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 574.056,
+          "text": "The materials would be made available at older adult centers to homebound older adult tenants,"
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 581.756,
+          "text": "and by sheriffs when executing eviction warrants or other qualifying displacement orders."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 589.656,
+          "text": "And I feel that bill should go viral for everyone."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 594.656,
+          "text": "On the streets, people don't know what happens when the sheriffs come."
+        }
+      ]
+    },
+    {
+      "end_sec": 680.712,
+      "id": "010",
+      "slug": "mealy-explains-intro-1088-a-on-an-informational-toolkit-for-older-adults",
+      "start_sec": 599.656,
+      "summary": "Mealy says Intro 1088-A would require the Department for the Aging to develop an informational toolkit outlining programs, benefits, and services for New Yorkers age 60 and older. She notes it would include information about rent freezes, meal delivery, and other resources, and be distributed at older adult centers, to homebound older adults, and to new DFTA participants. She urges colleagues to review both bills and sign on as co-sponsors.",
+      "title": "Mealy explains Intro 1088-A on an informational toolkit for older adults",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 599.656,
+          "text": "So my second bill intro, excuse me."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 603.156,
+          "text": "1088A will require the department for the agent to develop an informational toolkit"
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 612.356,
+          "text": "outlining programs, benefits, and services available to New Yorkers age 60 and older."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 620.356,
+          "text": "And I'm in that category."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 622.056,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 623.556,
+          "text": "This includes information about rent freezes, programs, meal delivery services, and other resources designed to support older adults."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 635.356,
+          "text": "The toolkit would be distributed at older adult centers to homebound older adults and to new participants in the Department for the Aging programs."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 648.012,
+          "text": "Our older adults deserve to age with dignity and have access to the information, services, and to support their needs."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 659.212,
+          "text": "I encourage my colleagues to review both pieces of legislation and consider signing on as a co-sponsor."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 667.712,
+          "text": "Together, we can help ensure that older New Yorkers are informed, supported, and connected to the resources available to them."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 677.612,
+          "text": "And thank you, Chair."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 679.212,
+          "text": "For holding this hearing."
+        }
+      ]
+    },
+    {
+      "end_sec": 693.412,
+      "id": "011",
+      "slug": "chair-zhuang-thanks-mealy-and-calls-committee-clerk-for-roll-call",
+      "start_sec": 680.712,
+      "summary": "Chair Zhuang thanks Council Member Mealy and recognizes Council Member Cab\u00e1n as present. She then passes the microphone to the committee clerk to conduct the roll call vote.",
+      "title": "Chair Zhuang thanks Mealy and calls committee clerk for roll call",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 680.712,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 681.312,
+          "text": "And also I want to thank Councilmember Kapan."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 684.112,
+          "text": "She's here with us today."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 685.912,
+          "text": "And now I'd like to pass the microphone to clerks to do the roll call for this morning's vote."
+        }
+      ]
+    },
+    {
+      "end_sec": 720.512,
+      "id": "012",
+      "slug": "committee-clerk-conducts-roll-call-on-coupled-aging-bills",
+      "start_sec": 693.412,
+      "summary": "Committee Clerk Matthew DiStefano announces the roll call vote and says all items are coupled. The clerk calls the names, and Chair Zhuang, Brewer, Dinowitz, Hudson, Mealy, Schulman, and Aldebol each vote aye.",
+      "title": "Committee clerk conducts roll call on coupled aging bills",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 693.412,
+          "text": "Matthew DiStefano, Committee Clerk, Committee on Aging, roll call vote."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 697.312,
+          "text": "All items are coupled."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 698.712,
+          "text": "Chair is long."
+        },
+        {
+          "speaker": "Susan Zhuang",
+          "t_sec": 699.812,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 701.612,
+          "text": "Brewer."
+        },
+        {
+          "speaker": "Gale A. Brewer",
+          "t_sec": 702.712,
+          "text": "Yes."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 703.712,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 705.412,
+          "text": "Dinnowitz."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 706.112,
+          "text": "Yes."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 707.912,
+          "text": "Hudson."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 708.712,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 710.412,
+          "text": "Mealy."
+        },
+        {
+          "speaker": "Darlene Mealy",
+          "t_sec": 712.312,
+          "text": "Aye, and thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 714.512,
+          "text": "Shulman."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 716.412,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 718.012,
+          "text": "Aldeball."
+        },
+        {
+          "speaker": "Shirley Aldebol",
+          "t_sec": 719.712,
+          "text": "Aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 731.348,
+      "id": "013",
+      "slug": "aging-committee-adopts-all-items-by-7-0-vote",
+      "start_sec": 720.512,
+      "summary": "The clerk announces that by a vote of seven in the affirmative, zero in the negative, and no abstentions, the items have been adopted. The meeting concludes with thanks.",
+      "title": "Aging Committee adopts all items by 7-0 vote",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 720.512,
+          "text": "By a vote of seven in the affirmative, zero in the negative, and no abstentions, the items have been adopted."
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 730.948,
+          "text": "Thank you."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "duration_sec": 736.747,
+  "slug": "2026-12-17-1030-am-committee-on-aging",
+  "summary": [
+    "Committee on Aging held a hearing and vote on five aging-related items: Int. 1011-A, Int. 1088-A, Res. 55-B, Res. 512-A, and Res. 610-A.",
+    "Chair Susan Zhuang and Council Member Darlene Mealy described bills on eviction disclosures, legal services, an informational toolkit, SCRIE/DRIE automatic enrollment and benefit continuation, and SCHE tax relief.",
+    "The committee adopted all coupled items by a 7-0 roll-call vote."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE"
+  ],
+  "time": "10:30 AM",
+  "title": "Committee on Aging",
+  "topic": "Evictions of older adult tenants",
+  "viebit_hash": "vtc7SvETo1DanhZs"
+}

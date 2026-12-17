@@ -1,0 +1,460 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 26.1,
+      "id": "001",
+      "slug": "council-staff-opens-disabilities-committee-hearing-with-housekeeping-instructions",
+      "start_sec": 9.5,
+      "summary": "Council staff welcomes attendees to the New York City Council Committee on Disabilities hearing and asks everyone to silence cell phones and electronic devices. Staff also instructs the public that no one may approach the dais, then turns the floor over to the chair.",
+      "title": "Council staff opens Disabilities Committee hearing with housekeeping instructions",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 9.5,
+          "text": "Good morning and welcome to the New York City Council vote for the Committee on Disabilities."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 14.8,
+          "text": "At this time, we're asking everyone to please silence all cell phones and electronic devices."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 19.4,
+          "text": "And at no point may you approach the dais."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 21.4,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 36.1,
+      "id": "002",
+      "slug": "chair-hanif-convenes-hearing-and-notes-attending-committee-members",
+      "start_sec": 26.1,
+      "summary": "Council Member Shahana Hanif identifies herself as Chair of the Committee on Disabilities and welcomes those present. She notes that Council Members Caban, Epstein, and Joseph have joined the hearing.",
+      "title": "Chair Hanif convenes hearing and notes attending committee members",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 26.1,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 26.9,
+          "text": "I'm Councilmember Shahana Hanif, Chair of the New York City Council's Committee on Disabilities."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 31.6,
+          "text": "We've been joined by Councilmembers Caban, Epstein, and Joseph."
+        }
+      ]
+    },
+    {
+      "end_sec": 72.0,
+      "id": "003",
+      "slug": "hanif-announces-the-two-resolutions-before-the-committee",
+      "start_sec": 36.1,
+      "summary": "Chair Hanif states the committee will consider two resolutions she sponsors. Proposed Resolution 665-A calls on the federal government to ratify the Convention on the Rights of Persons with Disabilities and its Optional Protocol, while Resolution 721 honors the life and legacy of Becky Ogle.",
+      "title": "Hanif announces the two resolutions before the committee",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 36.1,
+          "text": "Today, the committee will consider two resolutions, Proposed Resolution 665A,"
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 41.7,
+          "text": "sponsored by myself, calling on the United States federal government to ratify the Convention on the Rights of Persons with Disabilities and to sign and ratify its optional protocol in recognition of the convention's 20th anniversary."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 56.0,
+          "text": "And Resolution 721, also sponsored by myself, honoring the life, legacy, and enduring contributions of Becky Ogle"
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 64.5,
+          "text": "to the disability rights movement and the advancement of accessibility, inclusion, and equal opportunity in the city of New York."
+        }
+      ]
+    },
+    {
+      "end_sec": 88.664,
+      "id": "004",
+      "slug": "hanif-frames-the-shared-purpose-of-both-resolutions",
+      "start_sec": 72.0,
+      "summary": "Chair Hanif explains that the two resolutions share a common purpose of advancing disability rights. One urges the U.S. to join the international community in protecting those rights, while the other honors a leader who fought to secure them domestically.",
+      "title": "Hanif frames the shared purpose of both resolutions",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 72.0,
+          "text": "The two resolutions before us today share a common purpose, advancing the rights of people with disabilities, both by calling for the United States to join the international community in protecting those rights"
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 83.9,
+          "text": "and by honoring a leader who fought to secure them here at home."
+        }
+      ]
+    },
+    {
+      "end_sec": 124.564,
+      "id": "005",
+      "slug": "hanif-explains-the-crpd-and-its-optional-protocol",
+      "start_sec": 88.664,
+      "summary": "Hanif describes the Convention on the Rights of Persons with Disabilities, adopted by the United Nations in December 2006, as affirming that people with all types of disabilities hold the same human rights and fundamental freedoms as everyone else. She notes the Optional Protocol lets the treaty's oversight committee hear complaints and investigate serious or systematic violations in participating countries.",
+      "title": "Hanif explains the CRPD and its Optional Protocol",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 88.664,
+          "text": "Proposed Resolution 665A concerns the Convention on the Rights of Persons with Disabilities, or CRPD, which the United Nations adopted in December 2006, along with its optional protocol."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 103.764,
+          "text": "The CRPD affirms that people with all types of disabilities are entitled to the same human rights and fundamental freedoms as everyone else."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 113.864,
+          "text": "The optional protocol allows the treaty's oversight committee to hear complaints and investigate serious or systematic violations in countries that have joined it."
+        }
+      ]
+    },
+    {
+      "end_sec": 153.864,
+      "id": "006",
+      "slug": "hanif-recounts-u-s-failure-to-ratify-the-crpd",
+      "start_sec": 124.564,
+      "summary": "Hanif notes the U.S. has never signed the CRPD, which now has 194 parties. She recounts that President Obama signed it in 2009, the Senate fell five votes short of the two-thirds majority in 2012, and after the Foreign Relations Committee approved it again in 2014 it never received another full Senate vote.",
+      "title": "Hanif recounts U.S. failure to ratify the CRPD",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 124.564,
+          "text": "The U.S."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 125.664,
+          "text": "Has never signed it."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 126.964,
+          "text": "Today, the CRPD has 194 parties, but the United States is not among them."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 132.964,
+          "text": "President Obama signed it in 2009, but in 2012, the Senate fell just five votes short of the two-thirds majority needed to approve it."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 143.264,
+          "text": "The Senate Foreign Relations Committee approved it again in 2014, but it never received another vote by the full Senate, and it remains pending there today."
+        }
+      ]
+    },
+    {
+      "end_sec": 168.912,
+      "id": "007",
+      "slug": "hanif-cites-national-council-on-disability-on-benefits-of-ratification",
+      "start_sec": 153.864,
+      "summary": "Chair Hanif says that according to the National Council on Disability, ratification would give the United States a voice in the Conference of States Parties. She adds that supporters believe it could improve life for Americans with disabilities who live or travel abroad.",
+      "title": "Hanif cites National Council on Disability on benefits of ratification",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 153.864,
+          "text": "According to the National Council on Disability, ratification would give the United States a voice in the conference of states'parties."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 162.264,
+          "text": "Supporters say it could improve life for Americans with disabilities who live or travel abroad."
+        }
+      ]
+    },
+    {
+      "end_sec": 214.112,
+      "id": "008",
+      "slug": "hanif-honors-becky-ogle-s-disability-rights-career",
+      "start_sec": 168.912,
+      "summary": "Hanif presents Resolution 721 honoring the late Becky Ogle, a disability rights organizer, strategist, and policy leader born with spina bifida. She describes Ogle mobilizing grassroots advocates for the 1990 ADA, co-founding Justice for All in 1995, leading disability outreach for presidential campaigns, and directing the Presidential Task Force on Employment of Adults with Disabilities, work that laid the foundation for the Labor Department's Office of Disability Employment Policy.",
+      "title": "Hanif honors Becky Ogle's disability rights career",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 168.912,
+          "text": "Resolution 721 honors the late Becky Ogle, a disability rights organizer, strategist, and policy leader."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 177.012,
+          "text": "Born with spina bifida, Ms."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 180.012,
+          "text": "Ogle mobilized grassroots advocates to help pass the Americans with Disabilities Act in 1990."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 185.712,
+          "text": "And in 1995, she co-founded Justice for All to defend that landmark law from congressional rollbacks."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 192.512,
+          "text": "Over a career of more than three decades, she led the disability outreach for multiple presidential campaigns and served as..."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 201.212,
+          "text": "Executive Director of the Presidential Task Force on Employment of Adults with Disabilities."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 206.612,
+          "text": "Her work there laid the foundation for what is now the U.S."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 209.712,
+          "text": "Department of Labor's Office of Disability Employment Policy."
+        }
+      ]
+    },
+    {
+      "end_sec": 229.212,
+      "id": "009",
+      "slug": "hanif-closes-remarks-tying-both-resolutions-to-disability-rights-as-human-rights",
+      "start_sec": 214.112,
+      "summary": "Chair Hanif concludes that the resolutions remind the committee that disability rights are human rights won by advocates like Becky Ogle. She says it is up to everyone to defend and advance those rights both at home and around the world.",
+      "title": "Hanif closes remarks tying both resolutions to disability rights as human rights",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 214.112,
+          "text": "Together, these resolutions remind us that disability rights are human rights, won by advocates like Becky Ogle, and that it's up to all of us to defend and advance them both here, at home, and around the world."
+        }
+      ]
+    },
+    {
+      "end_sec": 232.512,
+      "id": "010",
+      "slug": "chair-hanif-directs-the-clerk-to-begin-the-vote",
+      "start_sec": 229.212,
+      "summary": "Chair Hanif tells the clerk the committee is ready to begin the vote on the two resolutions.",
+      "title": "Chair Hanif directs the clerk to begin the vote",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 229.212,
+          "text": "Clerk, we are ready to begin the vote."
+        }
+      ]
+    },
+    {
+      "end_sec": 259.692,
+      "id": "011",
+      "slug": "clerk-conducts-roll-call-both-items-adopted-4-0",
+      "start_sec": 232.512,
+      "summary": "Committee Clerk Matthew DiStefano calls the roll with all items coupled. Chair Hanif, Caban, Joseph, and Epstein each vote aye, and the clerk announces the items adopted by a vote of four in the affirmative, zero in the negative, and no abstentions.",
+      "title": "Clerk conducts roll call; both items adopted 4-0",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 232.512,
+          "text": "Matthew DiStefano, Committee Clerk, Committee on Disabilities, roll call vote."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 237.012,
+          "text": "All items are coupled."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 238.212,
+          "text": "Chair, Hanif."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 239.612,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 240.912,
+          "text": "Caban."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 241.712,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 243.512,
+          "text": "Joseph."
+        },
+        {
+          "speaker": "Rita C. Joseph",
+          "t_sec": 244.812,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 246.512,
+          "text": "Nurse."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 249.992,
+          "text": "Epstein."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 251.292,
+          "text": "Yes."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 253.192,
+          "text": "By a vote of four in the affirmative, zero in the negative, and no abstentions, the items have been adopted."
+        }
+      ]
+    },
+    {
+      "end_sec": 347.084,
+      "id": "012",
+      "slug": "hanif-keeps-the-vote-open-for-an-absent-member",
+      "start_sec": 259.692,
+      "summary": "After thanking the committee, Chair Hanif announces that the vote will remain open, allowing time for a member not yet recorded to cast a vote.",
+      "title": "Hanif keeps the vote open for an absent member",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 259.692,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 260.092,
+          "text": "We are keeping the vote open."
+        }
+      ]
+    },
+    {
+      "end_sec": 358.768,
+      "id": "013",
+      "slug": "roll-call-resumes-and-nurse-votes-aye-making-it-5-0",
+      "start_sec": 347.084,
+      "summary": "The clerk continues the roll call for the Committee on Disabilities and calls on Council Member Nurse. Nurse votes aye, and the clerk announces the vote is now five in the affirmative, zero in the negative, and no abstentions.",
+      "title": "Roll call resumes and Nurse votes aye, making it 5-0",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 347.084,
+          "text": "Continuation of roll call."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 348.384,
+          "text": "Committee on Disabilities."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 349.584,
+          "text": "Council member."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 350.384,
+          "text": "Nurse."
+        },
+        {
+          "speaker": "Sandy Nurse",
+          "t_sec": 351.184,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 352.184,
+          "text": "The vote is now five in the affirmative, zero in the negative, and no abstentions."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 355.584,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 361.068,
+      "id": "014",
+      "slug": "chair-hanif-closes-out-the-vote",
+      "start_sec": 358.768,
+      "summary": "Chair Hanif thanks the members and declares the vote closed, concluding the committee's consideration of both resolutions.",
+      "title": "Chair Hanif closes out the vote",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 358.768,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 359.368,
+          "text": "We'll close out the vote now."
+        },
+        {
+          "speaker": "Shahana K. Hanif",
+          "t_sec": 360.768,
+          "text": "Thank you."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "duration_sec": 374.379,
+  "slug": "2026-12-17-1100-am-committee-on-disabilities",
+  "summary": [
+    "The Committee on Disabilities, chaired by Council Member Shahana Hanif, convened a hearing to consider two resolutions: Res 665-A urging the U.S. federal government to ratify the Convention on the Rights of Persons with Disabilities (CRPD) and its Optional Protocol, and Res 721 honoring the late disability rights leader Becky Ogle.",
+    "Hanif delivered opening remarks explaining the CRPD's history and the U.S.'s failure to ratify it, then detailed Ogle's career, including her role in passing the ADA and founding Justice for All.",
+    "The committee voted on both coupled items, adopting them 5-0 after a roll call that was briefly held open so Council Member Nurse could cast her vote."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE"
+  ],
+  "time": "11:00 AM",
+  "title": "Committee on Disabilities",
+  "topic": "Ratify the Convention on the Rights of Persons with Disabilities and to sign and ratify its Optional Protocol, in recognition of the Convention\u2019s 20th anniversary",
+  "viebit_hash": "4gark2cQzUjyLoOi"
+}

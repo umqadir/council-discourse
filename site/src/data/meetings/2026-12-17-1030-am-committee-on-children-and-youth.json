@@ -1,0 +1,376 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 19.5,
+      "id": "001",
+      "slug": "council-staff-opens-children-and-youth-vote-and-sets-room-rules",
+      "start_sec": 5.9,
+      "summary": "Council staff welcomes attendees to the Committee on Children and Youth vote, asks everyone to silence electronic devices, and instructs that no one approach the front desk. The chair is then invited to begin.",
+      "title": "Council staff opens Children and Youth vote and sets room rules",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 5.9,
+          "text": "Good morning and welcome to today's New York City Council vote for the Committee on Children and Youth."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 10.4,
+          "text": "Ladies and gentlemen, at this time, we please ask that you silence all electronic devices."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 14.9,
+          "text": "Moving forward, no one is to approach the front desk."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 17.3,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 28.0,
+      "id": "002",
+      "slug": "deputy-speaker-williams-chairs-vote-for-absent-chair-stevens",
+      "start_sec": 19.5,
+      "summary": "Deputy Speaker Nantasha M. Williams introduces herself as acting chair of the Committee on Children and Youth, filling in for Chair Althea V. Stevens who could not attend. She thanks everyone for joining the committee vote.",
+      "title": "Deputy Speaker Williams chairs vote for absent Chair Stevens",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 19.5,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 20.4,
+          "text": "I am Deputy Speaker Williams, and today I'm chairing the Committee on Children and Youth on behalf of Chair Stevens, who couldn't be here today."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 26.1,
+          "text": "Thank you all for joining us."
+        }
+      ]
+    },
+    {
+      "end_sec": 33.3,
+      "id": "003",
+      "slug": "williams-announces-vote-on-intro-801a",
+      "start_sec": 28.0,
+      "summary": "Williams states that the committee will vote on Introduction 801A, sponsored by Chair Stevens. The bill concerns internship, employment, and credit-bearing opportunities in early childhood education.",
+      "title": "Williams announces vote on Intro 801A",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 28.0,
+          "text": "Today, the committee will vote on introduction number 801A, sponsored by Chair Stevens."
+        }
+      ]
+    },
+    {
+      "end_sec": 47.8,
+      "id": "004",
+      "slug": "williams-highlights-dycd-summer-programs-like-work-learn-grow",
+      "start_sec": 33.3,
+      "summary": "Williams describes how thousands of young New Yorkers participate each summer in Department of Youth and Community Development programs such as Work, Learn, Grow. These programs provide paid experience, career exploration, and work-readiness skills.",
+      "title": "Williams highlights DYCD summer programs like Work, Learn, Grow",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 33.3,
+          "text": "Every summer, thousands of young New Yorkers take part in Department of Youth and Community Development programs like Work, Learn, Grow."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 40.2,
+          "text": "These programs give young people paid experience, a chance to explore careers, and the work readiness skills that set them up for success."
+        }
+      ]
+    },
+    {
+      "end_sec": 64.2,
+      "id": "005",
+      "slug": "williams-cites-child-care-and-early-education-staffing-shortage",
+      "start_sec": 47.8,
+      "summary": "Williams says the city faces a serious shortage of child care and early childhood education workers. Families feel the shortage through wait lists, closed classrooms, and providers unable to fill open positions.",
+      "title": "Williams cites child care and early education staffing shortage",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 47.8,
+          "text": "At the same time, our city faces a serious shortage of child care and early childhood education workers."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 54.5,
+          "text": "Early childhood education workers."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 56.9,
+          "text": "Families across the five boroughs feel that shortage every day in wait lists, closed classrooms, and providers who can't fill open positions."
+        }
+      ]
+    },
+    {
+      "end_sec": 82.756,
+      "id": "006",
+      "slug": "williams-explains-intro-801a-would-connect-youth-programs-to-ece-jobs",
+      "start_sec": 64.2,
+      "summary": "Williams says Intro 801A connects the need for youth employment with the early childhood education staffing shortage. The bill would require DYCD to offer employment, internship, and credit-bearing opportunities in child care and early education through programs like Work, Learn, Grow.",
+      "title": "Williams explains Intro 801A would connect youth programs to ECE jobs",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 64.2,
+          "text": "Intro 801A connects these two needs."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 67.6,
+          "text": "The bill would require DYCD to offer employment, internship, and credit-bearing opportunities in the child care and early childhood education sectors to young people in DYCD's paid experiential learning and career exploration programs such as"
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 81.156,
+          "text": "work, learn, and grow."
+        }
+      ]
+    },
+    {
+      "end_sec": 93.956,
+      "id": "007",
+      "slug": "williams-says-bill-creates-career-pathway-and-educator-pipeline",
+      "start_sec": 82.756,
+      "summary": "Williams argues the bill gives young people a real pathway into a meaningful, in-demand career. It also helps build the pipeline of educators and caregivers that young New Yorkers and their families rely on.",
+      "title": "Williams says bill creates career pathway and educator pipeline",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 82.756,
+          "text": "This gives young people a real pathway into a meaningful career that's in demand."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 87.156,
+          "text": "It also helps build the pipeline of educators and caregivers that our youngest New Yorkers and their families rely on."
+        }
+      ]
+    },
+    {
+      "end_sec": 107.856,
+      "id": "008",
+      "slug": "williams-thanks-chair-stevens-and-committee-staff",
+      "start_sec": 93.956,
+      "summary": "Williams thanks Chair Stevens for her leadership on the bill and her commitment to young people. She also thanks committee staff, naming Rie, Elizabeth, and Sandra, for preparing for the vote.",
+      "title": "Williams thanks Chair Stevens and committee staff",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 93.956,
+          "text": "I want to thank Chair Stevens for her leadership on this bill and her longstanding commitment to the young people of our city."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 99.856,
+          "text": "I also want to thank committee staff for their hard work in preparing for this vote."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 104.156,
+          "text": "Rie?"
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 104.856,
+          "text": "Rie."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 105.256,
+          "text": "Rie, Elizabeth, and Sandra."
+        }
+      ]
+    },
+    {
+      "end_sec": 111.156,
+      "id": "009",
+      "slug": "williams-asks-clerk-to-call-roll-on-intro-801a",
+      "start_sec": 107.856,
+      "summary": "Acting Chair Williams asks the committee clerk to call the roll for the vote on Intro 801A. This begins the formal roll-call procedure.",
+      "title": "Williams asks clerk to call roll on Intro 801A",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 107.856,
+          "text": "I now ask the committee clerk to call the roll."
+        }
+      ]
+    },
+    {
+      "end_sec": 118.756,
+      "id": "010",
+      "slug": "clerk-martin-opens-roll-call-on-intro-801a",
+      "start_sec": 111.156,
+      "summary": "Committee Clerk William Martin greets the committee and announces the roll-call vote on proposed Introduction 801A. He begins by calling Acting Chair Williams.",
+      "title": "Clerk Martin opens roll call on Intro 801A",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 111.156,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 111.656,
+          "text": "Hello again."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 112.756,
+          "text": "William Martin, committee clerk, roll call vote committee on children and youth proposed introduction 801A."
+        }
+      ]
+    },
+    {
+      "end_sec": 122.256,
+      "id": "011",
+      "slug": "acting-chair-williams-votes-aye-on-intro-801a",
+      "start_sec": 118.756,
+      "summary": "Clerk Martin calls Acting Chair Williams, who votes aye on Introduction 801A. This is the first recorded vote on the bill.",
+      "title": "Acting Chair Williams votes aye on Intro 801A",
+      "type": "VOTE",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 118.756,
+          "text": "Acting chair, Williams."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 120.656,
+          "text": "I vote aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 128.056,
+      "id": "012",
+      "slug": "clerk-calls-chair-stevens-and-council-member-joseph-joseph-votes-aye",
+      "start_sec": 122.256,
+      "summary": "Clerk Martin calls Chair Stevens, who is not present, and then calls Council Member Rita C. Joseph. Joseph votes aye on Intro 801A.",
+      "title": "Clerk calls Chair Stevens and Council Member Joseph; Joseph votes aye",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 122.256,
+          "text": "Chair Stevens."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 125.156,
+          "text": "Joseph."
+        },
+        {
+          "speaker": "Rita C. Joseph",
+          "t_sec": 126.856,
+          "text": "Aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 130.456,
+      "id": "013",
+      "slug": "council-member-oss-votes-aye-on-intro-801a",
+      "start_sec": 128.056,
+      "summary": "Clerk Martin calls Council Member Chi A. Oss\u00e9, who votes aye on Introduction 801A. The roll call continues.",
+      "title": "Council Member Oss\u00e9 votes aye on Intro 801A",
+      "type": "VOTE",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 128.056,
+          "text": "Osei."
+        },
+        {
+          "speaker": "Chi A. Oss\u00e9",
+          "t_sec": 128.856,
+          "text": "Aye, would I."
+        }
+      ]
+    },
+    {
+      "end_sec": 139.544,
+      "id": "014",
+      "slug": "clerk-calls-felder-and-announces-intro-801a-adopted-3-0",
+      "start_sec": 130.456,
+      "summary": "Clerk Martin calls Council Member Felder, with no vote recorded. He then announces that the committee adopted Intro 801A with three affirmative votes, zero negative votes, and no abstentions.",
+      "title": "Clerk calls Felder and announces Intro 801A adopted, 3-0",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 130.456,
+          "text": "Felder."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 133.444,
+          "text": "With a vote of three in the affirmative, zero in the negative, and no abstention, item has been adopted by the committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 142.144,
+      "id": "015",
+      "slug": "williams-thanks-committee-and-adjourns-hearing",
+      "start_sec": 139.544,
+      "summary": "Acting Chair Williams thanks the committee after the vote. She then adjourns the Committee on Children and Youth hearing.",
+      "title": "Williams thanks committee and adjourns hearing",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 139.544,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Nantasha M. Williams",
+          "t_sec": 140.544,
+          "text": "This committee hearing is adjourned."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "duration_sec": 156.096,
+  "slug": "2026-12-17-1030-am-committee-on-children-and-youth",
+  "summary": [
+    "Committee on Children and Youth held a roll-call vote on Intro 801A, chaired by Deputy Speaker Nantasha M. Williams for absent Chair Althea V. Stevens.",
+    "Intro 801A would require DYCD to create employment, internship, and credit-bearing opportunities in child care and early childhood education for youth in programs like Work, Learn, Grow.",
+    "The committee adopted Intro 801A by a 3-0 vote, with Chair Stevens and Council Member Felder not recorded as voting."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE"
+  ],
+  "time": "10:30 AM",
+  "title": "Committee on Children and Youth",
+  "topic": "Creating internship, employment, and credit-bearing opportunities in the early childhood education sector",
+  "viebit_hash": "k3CFVJZSUwwJLCJZ"
+}

@@ -1,0 +1,741 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 21.0,
+      "id": "001",
+      "slug": "council-staff-opens-finance-committee-vote-and-sets-housekeeping-rules",
+      "start_sec": 6.9,
+      "summary": "Staff welcomes attendees to the Committee on Finance vote, asks that all electronic devices be silenced, and instructs that no one approach the desk before handing the floor to the Chair.",
+      "title": "Council staff opens Finance Committee vote and sets housekeeping rules",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 6.9,
+          "text": "Good morning and welcome to today's New York City Council vote for the Committee on Finance."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 11.6,
+          "text": "Ladies and gentlemen, at this time, we please ask that you silence all electronic devices."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 15.9,
+          "text": "Also, moving forward, no one is to approach the desk."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 18.4,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 30.9,
+      "id": "002",
+      "slug": "chair-linda-lee-opens-the-finance-committee-s-last-meeting-of-the-year",
+      "start_sec": 21.0,
+      "summary": "Chair Linda Lee convenes the Committee on Finance meeting, notes it is the committee's final meeting of the year, and introduces herself as chair.",
+      "title": "Chair Linda Lee opens the Finance Committee's last meeting of the year",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 21.0,
+          "text": "Great."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 22.5,
+          "text": "Good morning and welcome to today's meeting of the Committee on Finance."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 26.8,
+          "text": "It is our last one of the year."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 29.6,
+          "text": "Woo-hoo!"
+        }
+      ]
+    },
+    {
+      "end_sec": 55.0,
+      "id": "003",
+      "slug": "lee-recognizes-committee-members-present-and-joining-online",
+      "start_sec": 30.9,
+      "summary": "Lee recognizes members in attendance \u2014 Narcisse, Feliz, Sanchez, Aldebol, Marano, Wong, Hudson, Marte, Mealy, Maloney, Abreu, and Williams \u2014 and notes Gennaro and Brooks-Powers joining online, with Aviles arriving later.",
+      "title": "Lee recognizes committee members present and joining online",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 30.9,
+          "text": "Councilmember Linda Lee, Chair of the Committee on Finance, and I'd like to recognize my fellow committee members."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 35.6,
+          "text": "We are joined by Councilmembers Narcisse, Feliz, Jay Sanchez, Aldabal,"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 42.4,
+          "text": "Marano, Wong, Hudson, Marte, Mealy, Maloney, Abreu, and Williams."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 49.2,
+          "text": "And oh, and online we're joined by Council Members Gennaro and Brooks Powers."
+        }
+      ]
+    },
+    {
+      "end_sec": 126.924,
+      "id": "004",
+      "slug": "lee-honors-retiring-revenue-and-economics-assistant-director-paul-sturm",
+      "start_sec": 55.0,
+      "summary": "Lee announces the departure of Paul Sturm, an assistant director in the Revenue and Economics Unit retiring after over 20 years of service, crediting his expertise on the city's personal income tax and the council's reliably accurate revenue forecasts.",
+      "title": "Lee honors retiring Revenue and Economics assistant director Paul Sturm",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 55.0,
+          "text": "So before going into today's agenda, I need to make a couple of bittersweet announcements."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 61.1,
+          "text": "At the end of this month, we will be saying farewell to a couple of our wonderful and valuable staff of the Council's Finance Division."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 69.4,
+          "text": "So just wanted to recognize both of them who are here."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 73.5,
+          "text": "First, Paul Sturm, an assistant director in the Revenue and Economics Union, is retiring at the end of this year."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 83.3,
+          "text": "After over 20 years of service with the city council, he is an expert on the city's personal income tax."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 90.6,
+          "text": "He's played a key role in helping run the council's..."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 93.1,
+          "text": "Woo!"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 93.8,
+          "text": "Yes."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 96.7,
+          "text": "I know, I'm gonna miss all the updates."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 99.5,
+          "text": "I know, he played a key role in helping run the city council's forecast smoothly and reliably, helped train numerous economists over the years, and has been a positive person all around."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 109.9,
+          "text": "And I will say, in the past, however many budget cycles, the council predictions on the forecasting have been pretty accurate, I will say, right?"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 118.5,
+          "text": "Or we've been the closest."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 119.7,
+          "text": "And so thank you, and that's all because of you."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 121.6,
+          "text": "So thank you so much, Paul."
+        }
+      ]
+    },
+    {
+      "end_sec": 196.368,
+      "id": "005",
+      "slug": "lee-bids-farewell-to-chief-economist-dilara-dimnakou-as-she-returns-to-dof",
+      "start_sec": 126.924,
+      "summary": "Lee recognizes chief economist and assistant deputy director Dilara Dimnakou, who is returning to the Department of Finance as an assistant commissioner overseeing property tax exemptions, praising her contributions to forecasting and tax policy.",
+      "title": "Lee bids farewell to chief economist Dilara Dimnakou as she returns to DOF",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 126.924,
+          "text": "And second, Dilara Dimnakou, our chief economist and an assistant deputy director."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 136.724,
+          "text": "In the Revenue and Economics Unit, we'll be heading back to Department of Finance, okay, fine, where I know you were there before, so I won't totally blame Richard Lee for this,"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 148.524,
+          "text": "where she worked before coming to the council nearly four years ago."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 152.624,
+          "text": "And while her time at the council was too short, Delara left a strong impression."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 157.424,
+          "text": "She has been incredibly generous with her expertise to both staff and council members alike."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 162.424,
+          "text": "She's improved the finance division's forecasting and analytical capacity, been instrumental in helping guide tax policy, and has always stepped up to help whenever and wherever she could."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 172.724,
+          "text": "In her new capacity as an assistant commissioner at DOF, Delara will oversee the city's property tax exemptions, where I have full confidence she will do an amazing job, as also she knows we care a lot about that in the council here."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 186.024,
+          "text": "So let's give both of them another huge round of applause."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 191.868,
+          "text": "And we wish you the best of luck in your future endeavors."
+        }
+      ]
+    },
+    {
+      "end_sec": 249.068,
+      "id": "006",
+      "slug": "lee-reads-the-agenda-scrie-drie-application-and-homeowner-exemption-bills",
+      "start_sec": 196.368,
+      "summary": "Lee lists the legislation before the committee: Int 307-A establishing a universal application and recertification system for SCRIE and DRIE, Int 934-A creating new income categories for the Senior Citizens Homeowners Exemption, and Int 1010-A raising income limits for senior and disabled homeowner exemptions.",
+      "title": "Lee reads the agenda: SCRIE/DRIE application and homeowner exemption bills",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 196.368,
+          "text": "Okay, so back to the agenda."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 197.968,
+          "text": "At today's meeting, the committee will consider and vote on the following legislation."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 202.568,
+          "text": "Proposed Intro No."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 203.668,
+          "text": "307A, prime sponsored by Councilmember Marte, in relation to establishing a universal application and recertification system for the Senior Citizen Rent Increase Exemption Program and Disability Rent Increase Exemption Program."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 220.068,
+          "text": "Proposed Introduction No."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 221.368,
+          "text": "934A, prime sponsored by Councilmember Felder, in relation to the creation of additional annual income categories and corresponding exemption percentages for certain households eligible for the Senior Citizens Homeowners Exemption."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 236.268,
+          "text": "Proposed Intro No."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 237.268,
+          "text": "1010A, prime sponsored by Councilmember Marte, in relation to increasing the maximum income level qualifying for the Senior Citizen Homeowners Exemption and the Disabled Homeowners Exemption."
+        }
+      ]
+    },
+    {
+      "end_sec": 281.172,
+      "id": "007",
+      "slug": "lee-continues-agenda-with-rent-freeze-outreach-bill-and-drie-state-resolution",
+      "start_sec": 249.068,
+      "summary": "Lee presents Int 1072-A on disseminating rent freeze program information and training participating agencies, and Res 470-A urging the State Legislature to pass S.3563/A.10927 so other qualifying household members can qualify for the disability rent increase exemption.",
+      "title": "Lee continues agenda with rent freeze outreach bill and DRIE state resolution",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 249.068,
+          "text": "Proposed Intro No."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 250.068,
+          "text": "1072A, prime sponsored by Councilmember Banks, in relation to the dissemination of information on the rent freeze program and training for participating agencies."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 260.168,
+          "text": "Proposed Reso No."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 261.468,
+          "text": "470A, prime sponsored by Councilmember Zhuang, calling upon the New York State Legislature to pass and the Governor to sign S3563A."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 272.972,
+          "text": "10-927 to permit other qualifying members of a household to qualify for the disability rent increase exemption."
+        }
+      ]
+    },
+    {
+      "end_sec": 302.272,
+      "id": "008",
+      "slug": "lee-introduces-transparency-resolution-and-1-153b-fy27-budget-modification",
+      "start_sec": 281.172,
+      "summary": "Lee describes her transparency resolution approving new designations of organizations to receive expense budget funding, and a preconsidered resolution approving OMB's request to appropriate $1.153 billion in new city revenues for FY2027 under Charter Section 107(e).",
+      "title": "Lee introduces transparency resolution and $1.153B FY27 budget modification",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 281.172,
+          "text": "A transparency resolution sponsored by myself to approve the new designation and changes in the designations of certain organizations to receive funding in the expense budget."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 290.872,
+          "text": "A pre-considered resolution."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 293.372,
+          "text": "To approve a modification of the city's budget pursuant to Charter Section 107E, approving a request received from the Director of OMB"
+        }
+      ]
+    },
+    {
+      "end_sec": 340.072,
+      "id": "009",
+      "slug": "lee-presents-four-article-11-tax-exemption-resolutions-for-bronx-housing-projects",
+      "start_sec": 302.272,
+      "summary": "Lee introduces four preconsidered resolutions granting real property tax exemptions under Article 11 of the Private Housing Finance Law for Prana 90, Prana 178, Prana 289, and DreamYard UAC3, naming the council districts each project touches.",
+      "title": "Lee presents four Article 11 tax exemption resolutions for Bronx housing projects",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 302.272,
+          "text": "to appropriate new city revenues in fiscal year 2027 in the amount of $1.153 billion, and four pre-considered resolutions sponsored by myself as well, approving real property tax exemptions under Article 11"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 315.772,
+          "text": "of the Private Housing Finance Law for the following projects."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 319.572,
+          "text": "Prana 90 in Councilmember Stevens'district."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 322.772,
+          "text": "Prana 178 in the districts of Councilmembers Dinowitz, Riley, P."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 327.272,
+          "text": "Sanchez, and Feliz."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 329.172,
+          "text": "Prana 289 in the districts of Council Members Dinowitz, P."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 332.772,
+          "text": "Sanchez, and Feliz, and DreamYard UAC3 in Council Member P."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 337.972,
+          "text": "Sanchez's district."
+        }
+      ]
+    },
+    {
+      "end_sec": 380.368,
+      "id": "010",
+      "slug": "lee-invites-comment-and-praises-the-senior-housing-bills",
+      "start_sec": 340.072,
+      "summary": "Lee asks whether any colleagues wish to speak on the bills; none do. She adds a personal note from her experience running senior centers and home-delivered meals programs, calling the SCRIE/DRIE and homeowner exemption bills much needed and impactful for marginalized New Yorkers.",
+      "title": "Lee invites comment and praises the senior housing bills",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 340.072,
+          "text": "And just wanted to ask if any of our colleagues here would like to speak on any of these bills."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 346.472,
+          "text": "No?"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 347.472,
+          "text": "Okay, oh, and we've also been joined by Councilmember Aviles."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 351.972,
+          "text": "And just wanted to say, as a personal note for all the bills we're sponsoring, especially around Scree, Dree, Dehee, Shehee,"
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 359.668,
+          "text": "that I think these bills are amazing."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 361.868,
+          "text": "And as someone that used to run senior centers and home-built meals programs and all the senior programs, this is very, very much needed."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 367.968,
+          "text": "So I'm very proud and congratulations to all the members today who are passing these bills."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 372.268,
+          "text": "It is really hopefully going to have a significant impact on our most marginalized New Yorkers."
+        }
+      ]
+    },
+    {
+      "end_sec": 394.968,
+      "id": "011",
+      "slug": "chair-moves-to-the-vote-and-clerk-couples-all-items",
+      "start_sec": 380.368,
+      "summary": "Lee proceeds to the vote, and Committee Clerk Lee Martin calls the Committee on Finance roll call, announcing that all items are coupled.",
+      "title": "Chair moves to the vote and clerk couples all items",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 380.368,
+          "text": "Okay, and with that, we will now proceed to vote."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 386.768,
+          "text": "I should make sure it's the morning."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 387.768,
+          "text": "Good."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 388.068,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 389.868,
+          "text": "Lee Martin, Committee Clerk, Roll Call, Vote Committee on Finance."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 393.368,
+          "text": "All items are coupled."
+        }
+      ]
+    },
+    {
+      "end_sec": 460.18,
+      "id": "012",
+      "slug": "finance-committee-roll-call-votes-aye-on-all-coupled-items",
+      "start_sec": 394.968,
+      "summary": "Clerk Lee Martin calls the roll; Chair Lee, Gennaro, Brooks-Powers, Feliz, Abreu, Hudson, Aldebol, Maloney, Sanchez, and Wong vote aye, with Morano voting aye and congratulating the sponsors, especially Councilmember Marte.",
+      "title": "Finance Committee roll call votes aye on all coupled items",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 394.968,
+          "text": "Chair Lee."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 396.068,
+          "text": "Aye and all."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 397.868,
+          "text": "Gennaro."
+        },
+        {
+          "speaker": "James F. Gennaro",
+          "t_sec": 399.068,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 399.868,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 402.584,
+          "text": "Brooks Powers."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 406.384,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 407.884,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 410.384,
+          "text": "Feliz."
+        },
+        {
+          "speaker": "Oswald J. Feliz",
+          "t_sec": 411.584,
+          "text": "Aye and all."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 412.884,
+          "text": "Abreu."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 413.884,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 415.384,
+          "text": "Aviles."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 418.084,
+          "text": "Hudson."
+        },
+        {
+          "speaker": "Crystal Hudson",
+          "t_sec": 418.884,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 420.184,
+          "text": "Marte."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 422.984,
+          "text": "Mealy."
+        },
+        {
+          "speaker": "Selvena N. Brooks-Powers",
+          "t_sec": 424.084,
+          "text": "I don't know."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 425.984,
+          "text": "Narcisse."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 430.384,
+          "text": "Rustler."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 433.58,
+          "text": "Williams."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 436.68,
+          "text": "Alibol."
+        },
+        {
+          "speaker": "Shirley Aldebol",
+          "t_sec": 438.78,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 440.28,
+          "text": "Maloney."
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 442.28,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Justin E. Sanchez",
+          "t_sec": 444.48,
+          "text": "Sanchez."
+        },
+        {
+          "speaker": "Justin E. Sanchez",
+          "t_sec": 446.08,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 448.08,
+          "text": "Wong."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 449.88,
+          "text": "Aye on all."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 451.58,
+          "text": "Morano."
+        },
+        {
+          "speaker": "Frank Morano",
+          "t_sec": 452.98,
+          "text": "Aye, and congratulations to all the sponsors, especially Councilmember Marte, who I know worked real hard on this."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 459.78,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 466.78,
+      "id": "013",
+      "slug": "committee-approves-all-items-16-0",
+      "start_sec": 460.18,
+      "summary": "The clerk announces a vote of 16 in the affirmative, zero in the negative, and no abstentions, and declares that all items have been approved by the committee.",
+      "title": "Committee approves all items 16-0",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 460.18,
+          "text": "With a vote of 16 in the affirmative, zero in the negative, no abstentions."
+        },
+        {
+          "speaker": "Lee Martin",
+          "t_sec": 463.88,
+          "text": "All items have been approved by the committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 479.932,
+      "id": "014",
+      "slug": "lee-thanks-members-and-closes-out-the-vote",
+      "start_sec": 466.78,
+      "summary": "Lee thanks everyone, closes out the vote, and adjourns the committee's final meeting of the year.",
+      "title": "Lee thanks members and closes out the vote",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 466.78,
+          "text": "Great."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 467.08,
+          "text": "Thank you, everyone."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 467.98,
+          "text": "And I think..."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 475.832,
+          "text": "Okay, great."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 476.532,
+          "text": "And then with that, we are going to close out the vote."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 479.032,
+          "text": "Thank you, everyone."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "duration_sec": 501.12,
+  "slug": "2026-12-17-1100-am-committee-on-finance",
+  "summary": [
+    "Committee on Finance held its final meeting of 2026, chaired by Linda Lee, with members present in person and several joining online.",
+    "The committee voted 16-0 to approve a package of senior and disability housing measures, including SCRIE/DRIE application and recertification reforms, homeowner exemption expansions, and rent freeze outreach.",
+    "Members also approved a transparency resolution, a $1.153 billion FY2027 revenue appropriation, and four Article 11 tax exemption resolutions for Bronx housing projects, after honoring two departing Finance Division staff."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE",
+    "STATED_MEETING"
+  ],
+  "time": "11:00 AM",
+  "title": "Committee on Finance",
+  "topic": "Establishing a universal application system for the senior citizen rent increase exemption program and disability rent increase exemption program",
+  "viebit_hash": "Q6Nvwa7KDMTHMqpb"
+}

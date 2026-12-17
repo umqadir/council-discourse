@@ -1,0 +1,921 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 30.7,
+      "id": "001",
+      "slug": "council-staff-opens-the-consumer-and-worker-protection-vote-and-sets-housekeeping-rules",
+      "start_sec": 14.5,
+      "summary": "Council staff calls the meeting to order for the Committee on Consumer and Worker Protection vote, asks attendees to silence phones, and warns that no one may approach the dais. The chair is then invited to begin.",
+      "title": "Council staff opens the Consumer and Worker Protection vote and sets housekeeping rules",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 14.5,
+          "text": "Hello, good morning."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 15.8,
+          "text": "Welcome to today's New York City Council vote for the Committee on Consumer and Worker Protection."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 22.0,
+          "text": "At this time, please silence all phones."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 24.7,
+          "text": "Moving forward, no one is to approach the dais."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 27.8,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 90.776,
+      "id": "002",
+      "slug": "chair-epstein-introduces-int-518-a-and-last-mile-delivery-statistics",
+      "start_sec": 30.7,
+      "summary": "Chair Harvey Epstein opens the vote on Proposed Introduction 518-A, sponsored by Councilmember Cab\u00e1n, which would require licensing of last-mile facilities. He notes roughly 7,830 vehicles move 2.4 million packages daily across the five boroughs and that about 50 last-mile facilities over 50,000 square feet operate in the city as of January 2025.",
+      "title": "Chair Epstein introduces Int. 518-A and last-mile delivery statistics",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 30.7,
+          "text": "Good morning and welcome to today's Consumer and Worker Protection Committee vote on proposed introduction 518A, sponsored by Councilmember Caban, requiring the licensing of last mile facilities."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 40.8,
+          "text": "I'm Harvey Epstein, the chair of the committee."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 42.7,
+          "text": "I'm joined by my colleagues today."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 48.576,
+          "text": "De La Rosa, Krishnan Online, Osei, Shulman, Banks, Audible, Wilson, Areola."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 56.276,
+          "text": "And each weekday, about approximately 7,830 vehicles travel throughout the five boroughs to transport 2.4 million packages to consumers."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 68.576,
+          "text": "These vehicles generally pick up packages from the last mile facilities, warehouses, and transfer stations where prepackaged parcels are sorted and loaded on vehicles for delivery to end at consumers."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 82.676,
+          "text": "As of January 2025, there's approximately 50 last mile facilities greater than 50,000 square feet in New York City."
+        }
+      ]
+    },
+    {
+      "end_sec": 143.444,
+      "id": "003",
+      "slug": "epstein-details-street-and-worker-safety-problems-in-last-mile-delivery",
+      "start_sec": 90.776,
+      "summary": "Epstein describes how productivity demands push delivery workers to drive unsafely and how scarce loading space forces vehicles into bike and bus lanes. He says high turnover and subcontracting models like Amazon's Delivery Service Partner program reduce training and let facilities evade liability for street safety problems.",
+      "title": "Epstein details street and worker safety problems in last-mile delivery",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 90.776,
+          "text": "The high volume of the last mile combined with the demand for speed creates both street and worker safety issues."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 97.176,
+          "text": "Last mile delivery workers report that productivity demands led them to drive unsafely."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 103.076,
+          "text": "The sheer volume of delivery vehicles and the scarcity of appropriate loading space makes it extremely difficult for last mile workers to find safe locations to stop in timely manners for those vehicles parked in bike lanes and bus lanes."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 117.376,
+          "text": "These safety issues are increased by high delivery worker turnover and the subcontracting employment model used by some operators, such as Amazon Delivery Service Partner Program."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 128.576,
+          "text": "High turnover means that workers delivering packages throughout the city have less training on the job."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 135.444,
+          "text": "Subcontracting models allow last mile facilities to evade liability and accountability for street safety problems they create."
+        }
+      ]
+    },
+    {
+      "end_sec": 213.144,
+      "id": "004",
+      "slug": "epstein-recounts-april-hearing-testimony-from-delivery-workers-and-dsp-owners",
+      "start_sec": 143.444,
+      "summary": "Epstein recalls the April hearing, where Amazon subcontractor workers described vehicles with broken backup cameras, working through severe pain, and only 15 minutes of training, and said they feared retaliation for speaking up. He also notes DSP owners and their workers testified to the opportunities the sector provides, especially for minority- and women-owned small businesses.",
+      "title": "Epstein recounts April hearing testimony from delivery workers and DSP owners",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 143.444,
+          "text": "At our April hearing on this legislation, we heard harrowing stories from workers from Amazon delivery subcontractors who are expected to drive vehicles with no functioning backup cameras,"
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 154.444,
+          "text": "pushed through severe pain to complete their routes, and delivered packages on city streets after training was consistent to just 15 minutes of driving, backing up in a parking lot."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 165.644,
+          "text": "We heard that these workers and their subcontractors employed had no meaningful ability to push back against the Amazon to address these safety issues, and they were afraid to say no for fear of losing their job or contracts."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 179.644,
+          "text": "At the same time, we heard from owners of delivery companies about the importance of subcontracting less mile delivery and the opportunities the sector provided"
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 188.144,
+          "text": "local entrepreneurs to establish small businesses, particularly for minority and women and individuals of nontraditional backgrounds."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 195.644,
+          "text": "We also heard from workers from these subcontracted delivery companies who testified to their appreciation for their benefits and support they received from their employees, the opportunities provided to them, and their preference for working for small companies and their large"
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 210.844,
+          "text": "facility operators."
+        }
+      ]
+    },
+    {
+      "end_sec": 257.46,
+      "id": "005",
+      "slug": "epstein-outlines-int-518-a-framework-and-compliance-options-for-operators",
+      "start_sec": 213.144,
+      "summary": "Epstein says Int. 518-A addresses street safety while giving operators flexibility, letting companies like Amazon either directly hire delivery workers or give delivery businesses the independence they need. He argues the framework strengthens worker protections, enhances street safety, and ensures basic accountability.",
+      "title": "Epstein outlines Int. 518-A framework and compliance options for operators",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 213.144,
+          "text": "Proposed Introduction 518A presents a framework that addresses the street safety issues created by the last mile delivery model while also providing"
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 221.86,
+          "text": "operator flexibility so that the independent delivery businesses can continue to operate."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 227.96,
+          "text": "Delivery companies like Amazon would have several options for conducting last mile deliveries in New York City, all of which will improve worker protections and street safety."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 237.16,
+          "text": "These include direct hiring delivery workers or giving delivery businesses that employ them the independence that they need to safely deliver New York's orders."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 246.76,
+          "text": "The new framework would strengthen protection for delivery workers, enhance street safety, and ensure basic accountability for delivery options."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 253.86,
+          "text": "I look forward to moving forward this landmark legislation."
+        }
+      ]
+    },
+    {
+      "end_sec": 273.46,
+      "id": "006",
+      "slug": "epstein-thanks-committee-staff-and-yields-to-council-member-cab-n",
+      "start_sec": 257.46,
+      "summary": "Epstein thanks the Consumer and Worker Protection committee staff, naming Sarah and Natalie for their tireless work on the bill, and hands the floor to Councilmember Cab\u00e1n for her opening statement.",
+      "title": "Epstein thanks committee staff and yields to Council Member Cab\u00e1n",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 257.46,
+          "text": "I wanted to also thank the Committee Council for Consumer Worker Protection."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 261.46,
+          "text": "I know Sarah and Natalie have worked tirelessly on this bill and really want to applaud their work."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 267.86,
+          "text": "And I want to hand it over to Councilmember Fragon for her opening statement."
+        }
+      ]
+    },
+    {
+      "end_sec": 323.788,
+      "id": "007",
+      "slug": "cab-n-five-year-fight-to-end-amazon-s-subcontractor-shell-game",
+      "start_sec": 273.46,
+      "summary": "Sponsor Tiffany Cab\u00e1n says the Delivery Protection Act was the second bill she started working on and was brought to her by workers put in unsafe situations and retaliated against for raising concerns. She blames Amazon's \"corporate subcontractor shell game\" for enriching executives while endangering workers, pedestrians, cyclists, and drivers and saddling DSP owners with debt.",
+      "title": "Cab\u00e1n: five-year fight to end Amazon's subcontractor shell game",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 273.46,
+          "text": "Thank you, Chair."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 274.26,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 275.56,
+          "text": "This day has been five years in the making."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 279.26,
+          "text": "The Delivery Protection Act was the second bill I started working on as a council member, and it was brought to my attention by workers who were being put in unsafe situations and then retaliated against when they raised concerns."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 292.86,
+          "text": "And companies like Amazon, they could get away with it because of the corporate subcontractor shell game that they've been playing."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 300.06,
+          "text": "Amazon's executives have gotten to reap maximum profits."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 303.488,
+          "text": "While workers get put in impossible situations, pedestrians, cyclists, and drivers are put in physical danger, and DSP owners are saddled with debt and liability."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 313.688,
+          "text": "And the only people that this works for are billionaires like Jeff Bezos."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 319.188,
+          "text": "But that shell game ends today when we overwhelmingly pass the Delivery Protection Act."
+        }
+      ]
+    },
+    {
+      "end_sec": 366.388,
+      "id": "008",
+      "slug": "cab-n-thanks-her-team-council-staff-colleagues-and-the-teamsters",
+      "start_sec": 323.788,
+      "summary": "Cab\u00e1n thanks her team, including Jonah Birch, chief of staff Jackie Cohen, and comms director Matan Rod Neiman, along with the Speaker, Chair Epstein, and council colleagues. She also credits council staff Sarah Swain, Natalie Meltzer, and David Sizer for burning the midnight oil on amendments, and thanks the Teamsters.",
+      "title": "Cab\u00e1n thanks her team, council staff, colleagues, and the Teamsters",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 323.788,
+          "text": "And I just want to take a moment to thank my team, Jonah Birch, who has..."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 330.188,
+          "text": "I mean, blood, sweat and tears sacrificed it all and and everything to put this bill and bring it to fruition."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 338.288,
+          "text": "My chief of staff, Jackie Cohen, my comms director, Matan Rod Neiman."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 342.188,
+          "text": "And I want to take a moment to thank the speaker, Chair Epstein, as well as the council staff, my council colleagues, teamsters, of course."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 349.488,
+          "text": "But the council staff who worked so hard to drop this bill, who quite literally burned the midnight oil on amendments."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 355.688,
+          "text": "So really, truly, thank you."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 357.288,
+          "text": "Thank you to Sarah Swain, to Natalie Meltzer, David Sizer."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 360.888,
+          "text": "And I just I'm looking forward to the vote."
+        },
+        {
+          "speaker": "Tiffany L. Cab\u00e1n",
+          "t_sec": 364.188,
+          "text": "Back to you, Chair."
+        }
+      ]
+    },
+    {
+      "end_sec": 369.088,
+      "id": "009",
+      "slug": "epstein-directs-the-clerk-to-call-the-roll",
+      "start_sec": 366.388,
+      "summary": "Epstein thanks Cab\u00e1n and instructs the committee clerk to call the roll on Proposed Introduction 518-A.",
+      "title": "Epstein directs the clerk to call the roll",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 366.388,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 366.688,
+          "text": "You can click call the roll."
+        }
+      ]
+    },
+    {
+      "end_sec": 395.092,
+      "id": "010",
+      "slug": "clerk-opens-roll-call-epstein-brewer-and-de-la-rosa-vote-yes",
+      "start_sec": 369.088,
+      "summary": "Committee Clerk William Martin opens the roll call vote on Proposed Introduction 518-A. Chair Epstein votes yes \"proudly,\" and Brewer and De La Rosa vote yes, with De La Rosa congratulating Cab\u00e1n, the Teamsters, and everyone who worked on the bill.",
+      "title": "Clerk opens roll call; Epstein, Brewer, and De La Rosa vote yes",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 369.088,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 369.388,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 369.888,
+          "text": "William Martin, Committee Clerk, Roll Call Vote Committee on Consumer and Worker Protection."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 373.488,
+          "text": "Proposed Introduction 518A."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 376.888,
+          "text": "Chair Epstein."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 378.188,
+          "text": "Yes, proudly."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 380.488,
+          "text": "Brewer."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 383.092,
+          "text": "De La Rosa."
+        },
+        {
+          "speaker": "Carmen N. De La Rosa",
+          "t_sec": 385.392,
+          "text": "I, and congrats, Tiffany Caban, the Teamsters, and everyone else who worked on this."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 391.892,
+          "text": "Thanks."
+        }
+      ]
+    },
+    {
+      "end_sec": 414.192,
+      "id": "011",
+      "slug": "krishnan-and-oss-vote-aye-with-congratulations-to-cab-n-and-the-teamsters",
+      "start_sec": 395.092,
+      "summary": "Krishnan votes aye and congratulates Councilmember Cab\u00e1n and the Teamsters on the bill. Oss\u00e9 votes aye as well, noting the effort was five years in the making and shouting out the Teamsters.",
+      "title": "Krishnan and Oss\u00e9 vote aye with congratulations to Cab\u00e1n and the Teamsters",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 395.092,
+          "text": "Krishnan."
+        },
+        {
+          "speaker": "Shekar Krishnan",
+          "t_sec": 397.692,
+          "text": "Aye, and congrats to Councilmember Caban and all the Teamsters for the great work on this."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 402.292,
+          "text": "Thank you, Councilmember."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 404.092,
+          "text": "Osei."
+        },
+        {
+          "speaker": "Chi A. Oss\u00e9",
+          "t_sec": 405.692,
+          "text": "I vote aye, and congratulations, Councilmember Caban."
+        },
+        {
+          "speaker": "Chi A. Oss\u00e9",
+          "t_sec": 408.592,
+          "text": "Five years in the making."
+        },
+        {
+          "speaker": "Chi A. Oss\u00e9",
+          "t_sec": 409.492,
+          "text": "Wow."
+        },
+        {
+          "speaker": "Chi A. Oss\u00e9",
+          "t_sec": 409.692,
+          "text": "And congratulations to the Teamsters."
+        },
+        {
+          "speaker": "Chi A. Oss\u00e9",
+          "t_sec": 411.092,
+          "text": "Shout out to the Teamsters."
+        }
+      ]
+    },
+    {
+      "end_sec": 452.192,
+      "id": "012",
+      "slug": "shulman-explains-yes-vote-and-asks-for-dsp-seat-at-rulemaking-table",
+      "start_sec": 414.192,
+      "summary": "Shulman asks permission to explain her vote and confirms she is a yes. She congratulates Cab\u00e1n and the Teamsters but notes her district has 1,500 DSP members and asks that their concerns be heard and that they have a place at the table during the rulemaking process.",
+      "title": "Shulman explains yes vote and asks for DSP seat at rulemaking table",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 414.192,
+          "text": "Shulman."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 416.692,
+          "text": "Permission to explain my vote?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 419.192,
+          "text": "Permission granted."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 420.092,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 420.492,
+          "text": "First of all, I'm a yes, so people don't get scared."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 424.592,
+          "text": "I want to congratulate Councilmember Caban, and she actually, when I went to her on a number of things, she really listened, and I want to congratulate Teamsters."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 435.592,
+          "text": "But I also want to say I have 1,500 DSP members who are in my district, so I just want to make sure during the rulemaking process that their concerns are heard and that they have a place at the table."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 447.792,
+          "text": "And with that, again, I vote yes."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 449.292,
+          "text": "And thank you to everybody."
+        }
+      ]
+    },
+    {
+      "end_sec": 511.932,
+      "id": "013",
+      "slug": "banks-explains-vote-citing-three-amazon-facilities-and-dsp-workers-in-his-district",
+      "start_sec": 452.192,
+      "summary": "Banks asks to explain his vote, thanking Chair Epstein, the Speaker, leadership, and Councilmember Cab\u00e1n. He says his district has three Amazon facilities and hundreds of DSP employees, calls it a difficult vote given concerns about jobs and delivery costs, and says workers and small business owners deserve clarity about what the bill does.",
+      "title": "Banks explains vote, citing three Amazon facilities and DSP workers in his district",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 452.192,
+          "text": "Banks."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 456.432,
+          "text": "Permission to explain my vote."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 458.532,
+          "text": "Permission granted."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 459.532,
+          "text": "Thank you, Chair Epstein, and to the Speaker, Speaker Menon, to the entire leadership, to my colleagues, Councilmember Tiffany Cabon, for your work"
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 469.432,
+          "text": "on this particular bill and getting this Delivery Protection Act to this point."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 475.032,
+          "text": "You know, I have three Amazon facilities in my district, and there are hundreds who are employed by these DSP providers."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 485.532,
+          "text": "In addition to the thousands of constituents who have received packages by Amazon's delivery network, I've heard the concerns from each of these groups."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 496.032,
+          "text": "And the many perspectives that make this truly a difficult vote."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 501.732,
+          "text": "When workers hear their jobs could be on the line, New Yorkers hear that they might pay more for deliveries, I take those concerns very seriously."
+        }
+      ]
+    },
+    {
+      "end_sec": 597.048,
+      "id": "014",
+      "slug": "banks-details-revised-bill-s-compliance-options-licensing-and-anti-retaliation-rules",
+      "start_sec": 511.932,
+      "summary": "Banks explains that the revised bill lets Amazon and other covered operators hire drivers directly, work with common carriers, or continue with genuinely independent delivery service partners. He says it requires a city license, sets safety training requirements, and protects drivers and warehouse workers from retaliation for reporting unsafe conditions.",
+      "title": "Banks details revised bill's compliance options, licensing, and anti-retaliation rules",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 511.932,
+          "text": "While this bill isn't perfect,"
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 514.332,
+          "text": "I feel that we owe the workers, the small business owners, clarity about what this bill actually does."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 522.932,
+          "text": "The revised bill gives Amazon and other covered operators more than one way to comply."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 529.432,
+          "text": "They can hire drivers directly, work with common carriers, or continue working with delivery service partners that operate independently."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 539.632,
+          "text": "And that..."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 541.048,
+          "text": "Last point matters."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 543.348,
+          "text": "If you call these businesses your partners, let them run their own businesses, let them set their own routes, supervise their drivers, and decide how to make deliveries safely."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 555.548,
+          "text": "That has been the case under Amazon."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 558.248,
+          "text": "That hasn't been the case under Amazon's current model."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 562.448,
+          "text": "You can't call businesses independent partners and still dictate how they do their day-to-day work."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 569.148,
+          "text": "This bill also gives the city a way to hold delivery operators accountable for how they use our streets."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 577.448,
+          "text": "It requires covered operators to get a city license, set safety training requirements for drivers, and protects drivers and warehouse workers from retaliation for speaking up about unsafe conditions."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 592.148,
+          "text": "Nobody should have to risk their job to report a safety problem."
+        }
+      ]
+    },
+    {
+      "end_sec": 670.964,
+      "id": "015",
+      "slug": "banks-rebuts-amazon-s-scare-tactics-and-votes-yes-to-advance-the-bill",
+      "start_sec": 597.048,
+      "summary": "Banks calls Amazon's in-app warnings of up to $5 more per order and threats to move operations \"scare tactics,\" noting Amazon's own study of an earlier version did not find that outcome. He says compliance doesn't require price hikes, job cuts, or facility closures, and votes yes to advance the bill to the floor.",
+      "title": "Banks rebuts Amazon's scare tactics and votes yes to advance the bill",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 597.048,
+          "text": "I also want to be direct about Amazon's scare tactics."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 601.948,
+          "text": "It's disingenuous to use your own app to warn customers they could pay up to $5 more per order while threatening to move operations out the city."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 614.648,
+          "text": "Amazon's own study, which reviewed an earlier version of the bill, did not find that a $5 increase was the most likely outcome."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 625.064,
+          "text": "Compliance with this bill does not mean that Amazon will have to raise its prices, cut jobs, or move its facilities out of New York City."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 634.864,
+          "text": "If Amazon chooses to do that, they do that at their own."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 639.564,
+          "text": "And those things should not dictate the decisions we make today."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 645.464,
+          "text": "This bill is about setting a basic standard for doing business in New York City."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 650.864,
+          "text": "Train your drivers and let your business partners run their own operations."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 656.664,
+          "text": "Don't punish our workers for speaking up about safety."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 661.264,
+          "text": "That's the reasonable standard for any company making deliveries on our streets."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 666.464,
+          "text": "So with that, I vote yes in advancing the bill to the floor."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 670.364,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 686.328,
+      "id": "016",
+      "slug": "epstein-returns-to-brewer-who-votes-yes",
+      "start_sec": 670.964,
+      "summary": "Epstein asks to go back to Councilmember Brewer, who votes yes and congratulates Councilmember Cab\u00e1n on the bill's passage.",
+      "title": "Epstein returns to Brewer, who votes yes",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 670.964,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 671.664,
+          "text": "We'd like to go back to Councilmember Brewer if we can."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 675.464,
+          "text": "Sure, Councilmember Brewer."
+        },
+        {
+          "speaker": "Gale A. Brewer",
+          "t_sec": 676.364,
+          "text": "Congratulations to Councilmember McCubbin."
+        },
+        {
+          "speaker": "Harvey D. Epstein",
+          "t_sec": 678.764,
+          "text": "Did you hear that?"
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 679.564,
+          "text": "Yes."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 679.964,
+          "text": "Thank you, Councilmember Brewer."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 681.064,
+          "text": "Got it."
+        }
+      ]
+    },
+    {
+      "end_sec": 705.628,
+      "id": "017",
+      "slug": "aldebol-and-wilson-vote-aye-with-congratulations",
+      "start_sec": 686.328,
+      "summary": "Aldebol proudly votes aye and congratulates Cab\u00e1n and her team for moving the bill to the finish line. Wilson votes aye and congratulates the council member.",
+      "title": "Aldebol and Wilson vote aye with congratulations",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 686.328,
+          "text": "Alveolar."
+        },
+        {
+          "speaker": "Shirley Aldebol",
+          "t_sec": 690.728,
+          "text": "I very proudly vote aye, and congratulations to Tiffany and your entire team for moving this to the finish line."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 701.228,
+          "text": "Wilson."
+        },
+        {
+          "speaker": "Carl Wilson",
+          "t_sec": 702.528,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "Carl Wilson",
+          "t_sec": 702.928,
+          "text": "Congrats, council member."
+        }
+      ]
+    },
+    {
+      "end_sec": 710.328,
+      "id": "018",
+      "slug": "ariola-casts-the-lone-no-vote",
+      "start_sec": 705.628,
+      "summary": "Councilmember Joann Ariola votes no on Proposed Introduction 518-A, the only member to oppose the bill.",
+      "title": "Ariola casts the lone no vote",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 705.628,
+          "text": "Ariola."
+        },
+        {
+          "speaker": "Joann Ariola",
+          "t_sec": 707.328,
+          "text": "I vote no."
+        }
+      ]
+    },
+    {
+      "end_sec": 717.828,
+      "id": "019",
+      "slug": "committee-adopts-int-518-a-by-9-1-vote",
+      "start_sec": 710.328,
+      "summary": "The clerk announces the tally: nine in the affirmative, one in the negative, and no abstentions, so the bill is adopted by the committee. Staff congratulates everyone on the result.",
+      "title": "Committee adopts Int. 518-A by 9-1 vote",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 710.328,
+          "text": "With a vote of nine in the affirmative, one in the negative, and no abstention, the bill has been adopted by the committee."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 715.628,
+          "text": "Congratulations, everyone."
+        }
+      ]
+    },
+    {
+      "end_sec": 731.916,
+      "id": "020",
+      "slug": "meeting-adjourned",
+      "start_sec": 717.828,
+      "summary": "The clerk declares the Committee on Consumer and Worker Protection meeting adjourned following the vote on Int. 518-A.",
+      "title": "Meeting adjourned",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 717.828,
+          "text": "This meeting is now adjourned."
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 724.716,
+          "text": "I did."
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 731.316,
+          "text": "Thank you."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "duration_sec": 734.72,
+  "slug": "2026-12-17-1030-am-committee-on-consumer-and-worker-protection",
+  "summary": [
+    "Committee on Consumer and Worker Protection voted 9-1 to adopt Proposed Int. 518-A, the Delivery Protection Act, requiring licensing of last-mile facility operators.",
+    "Chair Harvey Epstein and sponsor Tiffany Cab\u00e1n framed the bill as a fix for unsafe delivery conditions and Amazon's subcontractor model, with Cab\u00e1n calling it five years in the making.",
+    "Members Shulman and Banks explained their yes votes, citing DSP workers in their districts and rebutting Amazon's claims of $5 price hikes; Joann Ariola cast the lone no vote."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE"
+  ],
+  "time": "10:30 AM",
+  "title": "Committee on Consumer and Worker Protection",
+  "topic": "Requiring the licensing of last-mile facility operators",
+  "viebit_hash": "kW5yoqmwxLGQP5rZ"
+}

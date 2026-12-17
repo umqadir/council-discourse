@@ -1,0 +1,714 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 21.7,
+      "id": "001",
+      "slug": "council-staff-opens-meeting-and-sets-housekeeping-rules",
+      "start_sec": 4.9,
+      "summary": "Council staff welcomes attendees to the Committee on Rules, Privileges, Elections, Standards and Ethics vote, asks everyone to silence electronic devices, warns that no one may approach the front desk, and invites the Chair to begin.",
+      "title": "Council staff opens meeting and sets housekeeping rules",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 4.9,
+          "text": "Good morning and welcome to today's New York City Council vote for the Committee on Rules, Privileges, Elections, Standards, and Ethics."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 12.0,
+          "text": "At this time, we please ask that you silence all electronic devices."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 15.3,
+          "text": "And also, moving forward, no one is to approach the front desk."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 18.2,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 54.1,
+      "id": "002",
+      "slug": "chair-sandra-ung-opens-meeting-and-recognizes-members-and-staff",
+      "start_sec": 21.7,
+      "summary": "Chair Sandra Ung welcomes attendees, identifies herself as Chair, and recognizes Minority Leader David Carr, Majority Leader Shaun Abreu, and Council Members Lee, Encarnaci\u00f3n, and Banks. She also acknowledges committee staff and the Public Integrity Unit, including Deputy Director Alicia Vassell.",
+      "title": "Chair Sandra Ung opens meeting and recognizes members and staff",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 21.7,
+          "text": "Good morning and welcome to this meeting of the Committee on Rules, Privileges, Elections, Standards, and Ethics."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 27.4,
+          "text": "I'm Council Member Sandra Ong, Chair of the Committee."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 30.2,
+          "text": "Before we begin, I'd like to recognize the other members of the Committee who are present."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 34.4,
+          "text": "Minority Leader David Carr, Majority Leader Shaun-Abreu, Council Members Lee, Aconacion, and Banks."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 40.6,
+          "text": "I would also like to acknowledge the Council's third Committee, Amanda DeGrasso and Pearl Moore, the Committee staff who worked on the matters before the Committee today."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 49.0,
+          "text": "Deputy Director of Public Integrity Alicia Vassell and the staff of Public Integrity Unit."
+        }
+      ]
+    },
+    {
+      "end_sec": 73.7,
+      "id": "003",
+      "slug": "ung-outlines-agenda-appointment-votes-then-executive-session",
+      "start_sec": 54.1,
+      "summary": "Ung states the committee will first vote on the Council's Soil and Water Conservation District appointments and the Mayor's TLC nominations, then move into executive session to discuss confidential matters under Rule 1060 of the Council Rules.",
+      "title": "Ung outlines agenda: appointment votes then executive session",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 54.1,
+          "text": "Today, we'll begin with a vote on the appointment by the Council to the Soil and Water Conservation District and nominations by the Mayor for his committees to the Taxi and Limousine Commission,"
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 66.7,
+          "text": "after which we'll go into executive session to discuss confidential matters pursuant to Rule 1060 of the Rules of the Council."
+        }
+      ]
+    },
+    {
+      "end_sec": 112.236,
+      "id": "004",
+      "slug": "ung-details-soil-and-water-conservation-district-appointments",
+      "start_sec": 73.7,
+      "summary": "Ung recounts the December 2, 2026 committee meeting and the pre-considered resolutions approving Sara Egendorf and reappointing Damien Griffin to the NYC Soil and Water Conservation District Board. Each would serve a three-year term from January 1, 2027 through December 31, 2029.",
+      "title": "Ung details Soil and Water Conservation District appointments",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 73.7,
+          "text": "On December 2, 2026, this committee met to consider pre-considered resolutions approving the appointment of Sarah Pearl Eggendorf and the reappointment of Damian Griffin"
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 84.736,
+          "text": "to the Soil and Water Conservation District, pursuant to Section 5, Paragraph 4 of the New York State Soil and Water Conservation District Law."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 93.136,
+          "text": "Upon appointment by the Council, Ms."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 95.236,
+          "text": "Eggerdorf, a resident of New York County, and Mr."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 97.736,
+          "text": "Griffin will each serve as a member of the New York City Soil and Water Conservation District Board of Directors for a term"
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 105.236,
+          "text": "three-year term that will commence on January 1st, 2027 and expire on December 31st, 2029."
+        }
+      ]
+    },
+    {
+      "end_sec": 157.836,
+      "id": "005",
+      "slug": "ung-details-tlc-nominations-m102-m103-m104",
+      "start_sec": 112.236,
+      "summary": "Ung describes the Mayor's communications submitting Ligia Guallpa, Felicia Singh, and Lorelei Salas for advice and consent to the Taxi and Limousine Commission under Local Law 12 of 1971 and the City Charter. She notes Guallpa and Salas would serve terms ending January 31, 2033, and Singh a term ending January 31, 2031.",
+      "title": "Ung details TLC nominations M102, M103, M104",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 112.236,
+          "text": "The committee will also consider M102, M103, and M104 communications to the mayor submitting the names of Lujia,"
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 121.936,
+          "text": "Galupa Zake, Felicia Singh, and Lorelei Salas, the council for his advice and consent regarding their appointment to the New York City Taxi and Limousine Commission pursuant to Local Law 12"
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 134.036,
+          "text": "of 1971 in Chapter 65 of the New York City Charter."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 139.536,
+          "text": "If appointed to commission, Ms."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 141.636,
+          "text": "Zake will serve the remainder of the seven-year term that will expire on January 31, 2033."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 147.136,
+          "text": "Ms."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 147.436,
+          "text": "Singh will serve the remainder of the seven-year term that will expire on January 31, 2031."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 152.736,
+          "text": "And Ms."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 153.136,
+          "text": "Salas will serve her term ending on January 31, 2033."
+        }
+      ]
+    },
+    {
+      "end_sec": 175.364,
+      "id": "006",
+      "slug": "ung-calls-the-vote-and-directs-the-clerk-to-call-the-roll",
+      "start_sec": 157.836,
+      "summary": "Ung moves the committee to vote on the resolutions approving Egendorf and Griffin to the Soil and Water Conservation District and the nominations of Guallpa, Singh, and Salas to the TLC, and asks the clerk to call the roll.",
+      "title": "Ung calls the vote and directs the clerk to call the roll",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 157.836,
+          "text": "We will now vote on the resolutions approving the appointments of Sarah Pearl Eggendorf and Damian Griffin to the Soil and Water Conservation District, along the nominations of Ms."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 167.636,
+          "text": "A."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 167.736,
+          "text": "Kay, Ms."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 168.436,
+          "text": "Singh, and Ms."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 169.036,
+          "text": "Alice to serve the New York City Taxi and Limousine Commission."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 172.736,
+          "text": "Clerk, please call the roll."
+        }
+      ]
+    },
+    {
+      "end_sec": 201.964,
+      "id": "007",
+      "slug": "clerk-william-martin-begins-roll-call-with-all-items-coupled",
+      "start_sec": 175.364,
+      "summary": "Committee Clerk William Martin identifies himself and opens the roll call vote, noting all items are coupled. Chair Ung votes aye on all, followed by aye votes from Council Members Abreu and Lee as the clerk proceeds through the roster.",
+      "title": "Clerk William Martin begins roll call with all items coupled",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 175.364,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 175.864,
+          "text": "William Martin, Committee Clerk, Roll Call Vote, Committee on Rules, Privileges, Elections, Standards, and Ethics."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 181.564,
+          "text": "All items are coupled."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 183.164,
+          "text": "Chair, on."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 184.264,
+          "text": "I vote aye on all."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 186.264,
+          "text": "Riley."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 188.564,
+          "text": "Abreu."
+        },
+        {
+          "speaker": "Shaun Abreu",
+          "t_sec": 190.764,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 192.064,
+          "text": "Krishnan."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 194.564,
+          "text": "Lee."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 195.464,
+          "text": "Aye."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 196.964,
+          "text": "Williams."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 199.264,
+          "text": "Banks."
+        }
+      ]
+    },
+    {
+      "end_sec": 317.192,
+      "id": "008",
+      "slug": "council-member-banks-abstains-on-guallpa-and-explains-his-vote",
+      "start_sec": 201.964,
+      "summary": "Chris Banks abstains on the Guallpa nomination, thanking the nominees for their testimony but criticizing Guallpa's outburst at a prior stated meeting. He says those seeking public trust must be held to a higher standard, accepts her apology, and votes aye on all other items.",
+      "title": "Council Member Banks abstains on Guallpa and explains his vote",
+      "type": "VOTE",
+      "utterances": [
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 201.964,
+          "text": "I accept on the nomination of Ms."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 206.764,
+          "text": "Galupa."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 207.764,
+          "text": "I'm going to abstain on that."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 209.264,
+          "text": "And I would also like permission to explain my vote."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 212.764,
+          "text": "Madam Chair?"
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 213.364,
+          "text": "Yes."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 214.164,
+          "text": "Thank you, Madam Chair."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 215.264,
+          "text": "First of all, I want to thank the nominees for their testimony earlier this month and for their willingness to commit, their willingness and their commitment to supporting drivers and protecting and preserving the TLC industry."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 228.464,
+          "text": "However, I want to take a moment to address one nominee in particular, Ms."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 233.564,
+          "text": "Galupa, who is being considered by this committee for a position as a TLC commissioner."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 240.364,
+          "text": "Ms."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 240.564,
+          "text": "Galupa, I also want to let her know I appreciate your willingness to proactively reach out to council members and apologize for your outbursts."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 250.564,
+          "text": "I'm someone who believes in redemption and second chances, but also believes strongly in accountability."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 257.476,
+          "text": "As we approach the anniversary of January 6th, we are reminded of the importance of respecting our democratic institutions, even when we disagree."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 267.976,
+          "text": "Passions may run high, disagreements are a natural part of democracy, but those disagreements must always be handled with respect and decorum."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 278.576,
+          "text": "Your outburst was unacceptable, and I believe it is important that we acknowledge that."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 284.676,
+          "text": "While I appreciate your apology, those seeking to serve in positions of public trust must be held at a higher standard, especially when appearing before this legislative body for consideration."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 297.176,
+          "text": "We can disagree."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 299.276,
+          "text": "We can disagree passionately, but we can respect one another for our democratic institutions, and we must always, which always must come first."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 308.676,
+          "text": "So with that, I vote aye on all, and I abstain on Ms."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 312.476,
+          "text": "Scott-Luper's nomination."
+        },
+        {
+          "speaker": "Chris Banks",
+          "t_sec": 313.776,
+          "text": "Thank you, Madam Chair."
+        }
+      ]
+    },
+    {
+      "end_sec": 322.992,
+      "id": "009",
+      "slug": "council-member-encarnaci-n-votes-aye",
+      "start_sec": 317.192,
+      "summary": "As the roll call continues, Council Member Elsie Encarnaci\u00f3n votes aye on the coupled items.",
+      "title": "Council Member Encarnaci\u00f3n votes aye",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 317.192,
+          "text": "Encarnaci\u00f3n."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 318.892,
+          "text": "Aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 570.88,
+      "id": "010",
+      "slug": "council-member-carr-votes-no-on-singh-and-guallpa-nominations",
+      "start_sec": 322.992,
+      "summary": "David Carr explains he finds Felicia Singh's for-hire vehicle industry experience insufficient and objects to Ligia Guallpa's outburst at the last stated meeting, saying it disqualifies her from serving. He votes no on M102 and M103 and aye on the remaining items.",
+      "title": "Council Member Carr votes no on Singh and Guallpa nominations",
+      "type": "VOTE",
+      "utterances": [
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 322.992,
+          "text": "Chair, I request permission to explain my vote."
+        },
+        {
+          "speaker": "Elsie Encarnaci\u00f3n",
+          "t_sec": 325.092,
+          "text": "Yes."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 325.792,
+          "text": "Thank you, Chair."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 327.492,
+          "text": "I just want to speak briefly on two of the nominees."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 330.692,
+          "text": "You know, I reviewed the background and expertise and experience of Ms."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 334.392,
+          "text": "Singh, and I find that she does not have a sufficient..."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 338.592,
+          "text": "Resume in regards to the for-hire vehicle industry for me to be comfortable with her appointment to the Taxi and Limousine Commission, and so I will not be supporting it today."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 347.792,
+          "text": "Additionally, I want to second the comments of my colleagues with respect to the outburst of Ms."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 353.092,
+          "text": "Welpa at the last stated meeting of the Council."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 356.992,
+          "text": "You know, I think it's important that when you're seeking to serve in a public capacity, that you show respect for public process, that you show respect for public meetings, and engaging in outbursts that I think"
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 369.092,
+          "text": "do not comport with the dignity of the democratic process, disqualify you from serving in positions on committees and commissions here in the city of New York."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 377.792,
+          "text": "And I have too much respect for this council and for the TLC for that matter."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 382.192,
+          "text": "To confirm the appointment of someone who clearly by her actions has shown that she does not have the appropriate sense of decorum or respect for the commissions and committees that engage in public process and public policy making decisions here in the five boroughs."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 396.692,
+          "text": "So I simply cannot vote to confirm her."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 399.292,
+          "text": "That doesn't mean I don't accept her apology to whomever it's been given and I don't believe, or I,"
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 404.14,
+          "text": "I doubt the contrition in which it was said, but I think Christian forgiveness does not require me to support her appointment here today."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 412.84,
+          "text": "And so I'll be voting no on M's 102 and 103 and I on the rest."
+        },
+        {
+          "speaker": "David M. Carr",
+          "t_sec": 417.24,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 421.54,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 422.04,
+          "text": "One moment, please."
+        }
+      ]
+    },
+    {
+      "end_sec": 596.028,
+      "id": "011",
+      "slug": "council-member-krishnan-casts-his-vote",
+      "start_sec": 570.88,
+      "summary": "After a pause in the proceedings, the clerk calls on Council Member Shekar Krishnan, who casts his vote on the coupled items.",
+      "title": "Council Member Krishnan casts his vote",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 570.88,
+          "text": "Council Member Krishnan."
+        },
+        {
+          "speaker": "Shekar Krishnan",
+          "t_sec": 574.328,
+          "text": "I know."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 575.828,
+          "text": "Thank you, sir."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 594.128,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 615.736,
+      "id": "012",
+      "slug": "committee-approves-all-appointments-m102-passes-5-1-1",
+      "start_sec": 596.028,
+      "summary": "Clerk William Martin reports the results: M102 passed 5-1 with 1 abstention, M103 passed 6-1 with no abstentions, and M104, M110, and M111 each passed 7-0. All items before the committee were approved.",
+      "title": "Committee approves all appointments; M102 passes 5-1-1",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 596.028,
+          "text": "The following votes, M102 with five in the affirmative, one in the negative, one abstention."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 600.428,
+          "text": "M103 with six in the affirmative, one in the negative, no abstentions."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 604.428,
+          "text": "M104, 110, and 111 all have seven in the affirmative, zero in the negative, no abstentions."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 610.428,
+          "text": "All items have been approved by the committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 663.636,
+      "id": "013",
+      "slug": "ung-moves-committee-into-executive-session",
+      "start_sec": 615.736,
+      "summary": "Chair Ung moves to go into executive session under Section 105 of the New York State Public Officers Law and Rule 7.160 of the Council Rules; the ayes have it. She asks all but committee staff to clear the room and the Sergeant at Arms to stop taping, explaining the committee will not return if no further action is needed.",
+      "title": "Ung moves committee into executive session",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 615.736,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 616.336,
+          "text": "Now it is necessary for a committee to discuss confidential matters pursuant to Rule 1060 of the Rules of the Council."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 623.436,
+          "text": "Therefore, I'm making a motion for the committee to move to executive session pursuant to Section 105 of the New York State Public Offices Law and Rule 7.160 of the Rules of the Council."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 633.836,
+          "text": "All those in favor say aye."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 636.636,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 637.436,
+          "text": "Knowing that the ayes have it, I'm now going to close this portion of the meeting and reopen executive session."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 642.536,
+          "text": "I ask that all except the committee staff clear the room."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 645.536,
+          "text": "I also ask the Sergeant Arms to stop taping the portion of this meeting."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 648.736,
+          "text": "If executive session results in a decision to consider further and reconvene, we will not return."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 654.336,
+          "text": "We will simply let the Sergeant Arms know we are not returning."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 657.136,
+          "text": "If executive session results in a vote, we return to regular session to report vote when the executive session concludes."
+        },
+        {
+          "speaker": "Sandra Ung",
+          "t_sec": 663.136,
+          "text": "Thank you."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "duration_sec": 698.795,
+  "slug": "2026-12-17-1000-am-committee-on-rules-privileges-elections-standards-and-ethics",
+  "summary": [
+    "The Committee on Rules, Privileges, Elections, Standards and Ethics, chaired by Sandra Ung, convened a hearing and vote on appointments to the NYC Soil and Water Conservation District Board and the Taxi and Limousine Commission.",
+    "The committee approved Sara Egendorf and Damien Griffin to the Soil and Water Conservation District and TLC nominees Ligia Guallpa, Felicia Singh, and Lorelei Salas, with Council Member Banks abstaining on Guallpa and Council Member Carr voting no on the Guallpa and Singh nominations.",
+    "After the roll call, Chair Ung moved the committee into executive session pursuant to Rule 1060 of the Council Rules and Section 105 of the Public Officers Law."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE"
+  ],
+  "time": "10:00 AM",
+  "title": "Committee on Rules, Privileges, Elections, Standards and Ethics",
+  "topic": "Ligia M. Guallpa, New York City Taxi and Limousine Commission",
+  "viebit_hash": "n7joQaN83Nf9oqob"
+}

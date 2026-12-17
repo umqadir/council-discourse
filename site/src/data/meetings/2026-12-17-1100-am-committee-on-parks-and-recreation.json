@@ -1,0 +1,618 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 39.1,
+      "id": "001",
+      "slug": "committee-staff-opens-parks-and-recreation-vote-and-sets-dais-rules",
+      "start_sec": 25.4,
+      "summary": "Council staff welcomes attendees to the New York City Council vote for the Committee on Parks and Recreation. Staff asks everyone to silence phones and warns that no one may approach the dais before turning the meeting over to Chair Hankerson.",
+      "title": "Committee staff opens Parks and Recreation vote and sets dais rules",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 25.4,
+          "text": "Hello, good morning."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 26.4,
+          "text": "Welcome to today's New York City Council vote for the Committee on Parks and Recreation."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 31.9,
+          "text": "At this time, please silence all phones."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 34.8,
+          "text": "Moving forward, no one is to approach the dais."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 37.5,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 58.0,
+      "id": "002",
+      "slug": "chair-hankerson-convenes-hearing-on-87-thoroughfare-co-namings",
+      "start_sec": 39.1,
+      "summary": "Chair Ty Hankerson introduces himself and welcomes attendees to the Parks and Recreation hearing. He announces the committee will vote on a pre-considered bill ceremonially co-naming 87 thoroughfares and public spaces across the city.",
+      "title": "Chair Hankerson convenes hearing on 87 thoroughfare co-namings",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 39.1,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 39.6,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 40.1,
+          "text": "I'm Ty Hankerson, Chair of the Committee on Parks and Recreation."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 42.8,
+          "text": "I'd like to welcome all of you to this hearing of the Committee on Parks and Recreation."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 47.8,
+          "text": "Where we will vote on a pre-considered bill that would ceremonially co-name 87 thoroughfares and public spaces throughout the city."
+        }
+      ]
+    },
+    {
+      "end_sec": 81.7,
+      "id": "003",
+      "slug": "chair-hankerson-explains-purpose-of-council-co-naming-process",
+      "start_sec": 58.0,
+      "summary": "Hankerson describes co-naming bills as part of the Council's periodic process to honor individuals and organizations with lasting contributions to New York City. He lists categories including active community members, heroic New Yorkers, public servants, and cultural figures.",
+      "title": "Chair Hankerson explains purpose of Council co-naming process",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 58.0,
+          "text": "Co-naming bills are the result of the council's periodic process where we seek to honor individuals and organizations that have had lasting contributions, have made lasting contributions to our city."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 69.0,
+          "text": "Some of these include co-names for active community members, heroic New Yorkers who sacrificed their lives for others, people who committed their lives to public service, or those who greatly enriched the city's cultural landscape."
+        }
+      ]
+    },
+    {
+      "end_sec": 103.596,
+      "id": "004",
+      "slug": "chair-hankerson-highlights-his-sponsored-co-namings-and-urges-aye-vote",
+      "start_sec": 81.7,
+      "summary": "Hankerson notes he sponsored Captain Jacqueline Payton Way and Reverend Dr. Archie Whitsel Way in his district. He congratulates colleagues on their co-namings and urges all committee members to vote in favor of the legislation.",
+      "title": "Chair Hankerson highlights his sponsored co-namings and urges aye vote",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 81.7,
+          "text": "Of the 87 co-namings in this bill, I'm proud to have sponsored Captain Jacqueline Payton Way and"
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 89.796,
+          "text": "Reverend Dr."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 90.696,
+          "text": "Archie Whitselway in my district."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 93.296,
+          "text": "I'd like to congratulate my colleagues who have sponsored various co-namings, and I urge all of my colleagues on the committee to vote in favor of the legislation before us."
+        }
+      ]
+    },
+    {
+      "end_sec": 124.396,
+      "id": "005",
+      "slug": "council-member-phil-wong-presents-two-ridgewood-co-namings",
+      "start_sec": 103.596,
+      "summary": "Chair Hankerson turns to Council Member Phil Wong for a statement. Wong says he is proud to have two street co-namings in the legislation that recognize people and communities shaping Ridgewood's history.",
+      "title": "Council Member Phil Wong presents two Ridgewood co-namings",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 103.596,
+          "text": "Before we go to the vote, I'd like to turn it over to Councilmember Phil Wong for his statement."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 111.096,
+          "text": "Thank you, Chair."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 112.996,
+          "text": "I'm proud to have two street co-namings in today's legislation."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 120.096,
+          "text": "That recognize people and communities who have helped shape the history of Richwood."
+        }
+      ]
+    },
+    {
+      "end_sec": 149.896,
+      "id": "006",
+      "slug": "wong-honors-filippo-barone-and-valentino-food-market",
+      "start_sec": 124.396,
+      "summary": "Wong describes Filippo Barone Way at Fresh Pond Road and Madison Street. He says Barone immigrated from Sicily in 1969 and built Valentino Food Market into a neighborhood institution that has helped Italian-American families carry on traditions for over 50 years.",
+      "title": "Wong honors Filippo Barone and Valentino Food Market",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 124.396,
+          "text": "The first is Filippo Baranway at Fresh Pond Road and Madison Street."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 129.696,
+          "text": "Filippo immigrated from Sicily in 1969 and, through hard work and dedication, built the Valentino Food Market into a neighborhood institution."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 140.896,
+          "text": "And for more than 50 years, Valentino has helped generations of Italian-American families carry on their traditions."
+        }
+      ]
+    },
+    {
+      "end_sec": 170.116,
+      "id": "007",
+      "slug": "wong-honors-gottscheer-community-with-gottscheer-way",
+      "start_sec": 149.896,
+      "summary": "Wong presents Gottscheer Way at Fairview Avenue and Linden Street in Ridgewood. He says the Gottscheer community has been integral to Ridgewood for generations and that Gottscheer Hall preserves heritage and brings the community together.",
+      "title": "Wong honors Gottscheer community with Gottscheer Way",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 149.896,
+          "text": "And the second one is Gottsheer Way at Fairview Avenue and Linden Street in Richwood."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 156.496,
+          "text": "The Gottsheer community has been an integral part of Richwood for generations."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 161.396,
+          "text": "And Gatshio Hall remains a wonderful institution that continues to preserve the heritage and bring our community together."
+        }
+      ]
+    },
+    {
+      "end_sec": 207.516,
+      "id": "008",
+      "slug": "wong-thanks-queens-community-board-5-and-reflects-on-preserving-heritage",
+      "start_sec": 170.116,
+      "summary": "Wong notes the two co-namings follow the passage of Assemblymember Kathy Nolan Way, which he hopes to unveil early next year. He says street co-namings help future generations appreciate those who came before them and thanks Queens Community Board 5 and local organizations.",
+      "title": "Wong thanks Queens Community Board 5 and reflects on preserving heritage",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 170.116,
+          "text": "These two co-namings follow the passage of Assemblymember Kathy Nolan-Way, which we hope to officially unveil early next year."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 178.416,
+          "text": "I've always believed that we have a responsibility to preserve the history, heritage, and institutions that make our neighborhoods special."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 187.416,
+          "text": "These street co-namings are one way we can ensure that future generations know and appreciate the people who came before them."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 195.716,
+          "text": "I want to thank Queens Community Board 5, which supported all three co-namings, our local community organizations, and everyone who helped make this possible."
+        },
+        {
+          "speaker": "Phil Wong",
+          "t_sec": 205.316,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 237.016,
+      "id": "009",
+      "slug": "chair-hankerson-acknowledges-members-and-calls-the-clerk-for-roll-call",
+      "start_sec": 207.516,
+      "summary": "Hankerson thanks Wong and acknowledges attending members, including Council Members Morano, Ung, Lee, Narcisse, Sanchez, Santosuosso, Wong, Marte, Salaam, and Krishnan on Zoom. He then turns the meeting over to the committee clerk to call the vote.",
+      "title": "Chair Hankerson acknowledges members and calls the clerk for roll call",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 207.516,
+          "text": "Thank you, Councilmember."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 209.116,
+          "text": "And I'd like to acknowledge that we are joined by the gentleman from Staten Island, Councilmember Frank Morano,"
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 217.616,
+          "text": "Councilmember Sandra Ung, Councilmember Linda Lee, Councilmember Narcisse, Councilmember Sanchez, P."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 225.216,
+          "text": "Sanchez, Councilmember Sanchez-Suoso, Councilmember Wong, Councilmember Marte, and Councilmember Salam and Councilmember Krishnan on Zoom."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 232.916,
+          "text": "With that, I'll turn it over to the clerk to call the vote."
+        }
+      ]
+    },
+    {
+      "end_sec": 271.328,
+      "id": "010",
+      "slug": "clerk-martin-begins-roll-call-on-co-naming-bill",
+      "start_sec": 237.016,
+      "summary": "Committee Clerk William Martin calls the roll on the pre-considered introduction. Chair Hankerson, Council Members Krishnan, Lee, Marte, and Narcisse vote aye; the clerk then calls on Council Members Nurse and Sanchez.",
+      "title": "Clerk Martin begins roll call on co-naming bill",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 237.016,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 237.416,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 237.916,
+          "text": "William Martin, Committee Clerk, Roll Call Vote Committee on Parks and Recreation."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 241.616,
+          "text": "A preconsidered introduction."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 243.216,
+          "text": "Chair Hankerson."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 245.716,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 247.516,
+          "text": "Krishnan."
+        },
+        {
+          "speaker": "Shekar Krishnan",
+          "t_sec": 250.528,
+          "text": "Bye."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 251.628,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 255.728,
+          "text": "Lee."
+        },
+        {
+          "speaker": "Linda Lee",
+          "t_sec": 258.628,
+          "text": "Aye."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 259.928,
+          "text": "Marte."
+        },
+        {
+          "speaker": "Christopher Marte",
+          "t_sec": 260.828,
+          "text": "Aye."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 262.128,
+          "text": "Narcisse."
+        },
+        {
+          "speaker": "Mercedes Narcisse",
+          "t_sec": 263.628,
+          "text": "Aye."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 265.228,
+          "text": "Nurse."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 267.928,
+          "text": "Sanchez."
+        }
+      ]
+    },
+    {
+      "end_sec": 309.928,
+      "id": "011",
+      "slug": "council-member-sanchez-explains-vote-honoring-kathryn-speller",
+      "start_sec": 271.328,
+      "summary": "Sanchez asks permission to explain her vote and receives it from Chair Hankerson. She describes Kathryn Speller, born in Harlem in 1932 and a longtime Bronx resident, who helped found the Morris Heights Neighborhood Improvement Association and served on the community board; Sanchez votes aye.",
+      "title": "Council Member Sanchez explains vote honoring Kathryn Speller",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 271.328,
+          "text": "Permission to explain my vote."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 274.628,
+          "text": "Permission granted."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 275.728,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 276.128,
+          "text": "Thank you, Chair."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 277.128,
+          "text": "I just wanted to share for a moment."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 280.028,
+          "text": "In my district, we're renaming a street for Catherine Speller, who was born in Harlem in 1932 but spent her life in the Bronx and right around that corner on 174th Street in Nelson Ave."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 291.728,
+          "text": "Fighting for our neighborhood."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 292.828,
+          "text": "She was part of the founding the Morris Heights Neighborhood Improvement Association."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 297.028,
+          "text": "She was on our community board."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 298.228,
+          "text": "She did so much and I'm so happy to be able to work with her family, with our boards, to do this renaming today."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 304.228,
+          "text": "With that, I vote aye."
+        },
+        {
+          "speaker": "Pierina Ana Sanchez",
+          "t_sec": 308.628,
+          "text": "Aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 319.728,
+      "id": "012",
+      "slug": "clerk-martin-continues-roll-call-with-salaam-santosuosso-and-morano",
+      "start_sec": 309.928,
+      "summary": "The clerk resumes the roll call. Council Members Yusef Salaam, Kayla Santosuosso, and Frank Morano each vote aye on the co-naming bill.",
+      "title": "Clerk Martin continues roll call with Salaam, Santosuosso, and Morano",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 309.928,
+          "text": "Salam."
+        },
+        {
+          "speaker": "Yusef Salaam",
+          "t_sec": 311.528,
+          "text": "I vote aye."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 312.928,
+          "text": "Santos-Wosso."
+        },
+        {
+          "speaker": "Kayla Santosuosso",
+          "t_sec": 314.528,
+          "text": "Aye."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 316.028,
+          "text": "Morano."
+        },
+        {
+          "speaker": "Frank Morano",
+          "t_sec": 317.528,
+          "text": "Aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 729.788,
+      "id": "013",
+      "slug": "committee-adopts-co-naming-bill-10-0-and-holds-roll-open",
+      "start_sec": 319.728,
+      "summary": "Clerk Martin announces 10 affirmative votes, zero negative, and no abstentions, so the item is adopted by the committee. The roll is held open at the request of the chair; an unknown speaker says 'Let's go' before a recess.",
+      "title": "Committee adopts co-naming bill 10-0 and holds roll open",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 319.728,
+          "text": "With a vote of 10 in the affirmative, 0 in the negative, and no abstentions, item has been adopted by the committee, and the roll will be held open at request of the chair."
+        },
+        {
+          "speaker": "UNKNOWN",
+          "t_sec": 336.012,
+          "text": "Let's go."
+        }
+      ]
+    },
+    {
+      "end_sec": 737.088,
+      "id": "014",
+      "slug": "clerk-martin-resumes-roll-call-for-council-member-nurse",
+      "start_sec": 729.788,
+      "summary": "After the break, Clerk Martin continues the roll call on the pre-considered introduction. Council Member Sandy Nurse votes aye, and the clerk thanks her.",
+      "title": "Clerk Martin resumes roll call for Council Member Nurse",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 729.788,
+          "text": "Continuation roll call."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 730.888,
+          "text": "Committee on Parks and Recreation."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 732.588,
+          "text": "Pre-considered introduction."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 733.788,
+          "text": "Council Member Nurse."
+        },
+        {
+          "speaker": "Sandy Nurse",
+          "t_sec": 735.588,
+          "text": "I would I."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 736.588,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 743.188,
+      "id": "015",
+      "slug": "committee-records-final-11-0-vote-on-co-naming-bill",
+      "start_sec": 737.088,
+      "summary": "Clerk Martin announces the final vote is 11 in the affirmative, zero in the negative, and no abstentions. He tells the chair that this constitutes a full committee vote.",
+      "title": "Committee records final 11-0 vote on co-naming bill",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "William Martin",
+          "t_sec": 737.088,
+          "text": "Final vote is now 11 in the affirmative, zero in the negative, no abstentions."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 740.788,
+          "text": "Mr."
+        },
+        {
+          "speaker": "William Martin",
+          "t_sec": 740.988,
+          "text": "Chair, that is a full committee."
+        }
+      ]
+    },
+    {
+      "end_sec": 748.188,
+      "id": "016",
+      "slug": "chair-hankerson-adjourns-parks-and-recreation-vote-meeting",
+      "start_sec": 743.188,
+      "summary": "Chair Hankerson thanks the clerk and declares the December 17 Committee on Parks and Recreation vote adjourned.",
+      "title": "Chair Hankerson adjourns Parks and Recreation vote meeting",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 743.188,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Ty Hankerson",
+          "t_sec": 743.688,
+          "text": "The vote on the Committee on Parks and Recreation, December 17th, is now adjourned."
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "duration_sec": 751.744,
+  "slug": "2026-12-17-1100-am-committee-on-parks-and-recreation",
+  "summary": [
+    "The Committee on Parks and Recreation holds a vote on a pre-considered local law co-naming 87 thoroughfares and public spaces across New York City.",
+    "Chair Ty Hankerson and Council Member Phil Wong speak in support, highlighting co-namings including Captain Jacqueline Payton Way, Reverend Dr. Archie Whitsel Way, Filippo Barone Way, and Gottscheer Way.",
+    "Clerk William Martin conducts roll call; the committee adopts the bill 10-0 initially, then records a final 11-0 vote after Council Member Sandy Nurse votes, and Chair Hankerson adjourns."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE",
+    "LAND_USE"
+  ],
+  "time": "11:00 AM",
+  "title": "Committee on Parks and Recreation",
+  "topic": "The naming of 87 thoroughfares and public places",
+  "viebit_hash": "DFiWWYIcrNnJu1HZ"
+}

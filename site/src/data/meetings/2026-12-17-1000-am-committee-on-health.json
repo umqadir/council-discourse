@@ -1,0 +1,643 @@
+{
+  "body": "New York City Council",
+  "chapters": [
+    {
+      "end_sec": 30.1,
+      "id": "001",
+      "slug": "committee-staff-opens-health-committee-vote-and-sets-room-rules",
+      "start_sec": 10.8,
+      "summary": "Committee staff welcome attendees to the New York City Council Health Committee vote. They ask everyone to silence cell phones, warn that no one may approach the dais, and invite Chair Schulman to begin.",
+      "title": "Committee staff opens Health Committee vote and sets room rules",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Council Staff",
+          "t_sec": 10.8,
+          "text": "Good morning and welcome to the New York City Council vote for the Committee on Health."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 16.1,
+          "text": "At this time, we're going to ask everyone in the room to silence all cell phones and electronic devices."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 20.6,
+          "text": "And at no point may anyone approach the dais."
+        },
+        {
+          "speaker": "Council Staff",
+          "t_sec": 23.3,
+          "text": "Chair, you may begin."
+        }
+      ]
+    },
+    {
+      "end_sec": 41.8,
+      "id": "002",
+      "slug": "chair-schulman-opens-vote-on-three-legionnaires-disease-prevention-bills",
+      "start_sec": 30.1,
+      "summary": "Council Member Lynn Schulman identifies herself as Chair of the Committee on Health and welcomes attendees. She says the committee will vote on three bills designed to prevent Legionnaires' disease outbreaks in New York City.",
+      "title": "Chair Schulman opens vote on three Legionnaires' disease prevention bills",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 30.1,
+          "text": "Good morning."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 30.8,
+          "text": "I am Councilmember Lynn Schulman, Chair of the Committee on Health."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 34.1,
+          "text": "Thank you for joining us for today's vote."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 36.4,
+          "text": "Today, the committee will vote on three bills designed to prevent Legionnaire's disease outbreaks in New York City."
+        }
+      ]
+    },
+    {
+      "end_sec": 78.7,
+      "id": "003",
+      "slug": "schulman-recounts-recent-legionnaires-outbreaks-and-cooling-tower-source",
+      "start_sec": 41.8,
+      "summary": "Schulman recounts that for the second summer in a row New Yorkers got sick and died from Legionnaires' disease. She describes the Upper East Side cluster that sickened 94 and killed 11, the South Bronx cluster that sickened more than 20 and killed at least two, and the earlier Central Harlem outbreak that killed seven, all traced to cooling towers.",
+      "title": "Schulman recounts recent Legionnaires' outbreaks and cooling tower source",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 41.8,
+          "text": "For the second summer in a row, New Yorkers got sick and died from Legionnaire's disease."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 46.4,
+          "text": "In July, a cluster on the Upper East Side sickened 94 people and killed 11."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 51.0,
+          "text": "Just weeks after it was declared over, a second cluster hit the South Bronx, sickening more than 20 of our neighbors and killing at least two people."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 59.0,
+          "text": "These outbreaks came only one year after the Central Harlem outbreak, which killed seven people and put 90 people in the hospital."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 67.1,
+          "text": "Each of these outbreaks was traced back to the same source, cooling towers."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 71.1,
+          "text": "When cooling towers are not properly maintained, they can spread Legionella bacteria through the mist they release into the air we all breathe."
+        }
+      ]
+    },
+    {
+      "end_sec": 107.98,
+      "id": "004",
+      "slug": "schulman-reviews-prior-cooling-tower-laws-and-says-testing-alone-is-insufficient",
+      "start_sec": 78.7,
+      "summary": "Schulman reviews the Council's prior cooling tower legislation from 2015, 2019, and Local Law 159 requiring monthly warm-weather testing. She argues that testing alone is not enough because identifying bacteria does not prevent an outbreak.",
+      "title": "Schulman reviews prior cooling tower laws and says testing alone is insufficient",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 78.7,
+          "text": "This council passed comprehensive legislation regulating cooling towers after a major outbreak in 2015."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 86.18,
+          "text": "The council strengthened those laws in 2019 and again last year when the council enacted Local Law 159, my legislation requiring monthly testing during warm weather."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 96.98,
+          "text": "But this summer made it clear that testing alone isn't enough."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 100.08,
+          "text": "Identifying bacteria tells us there's a problem, but it doesn't prevent an outbreak."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 104.88,
+          "text": "These three bills are designed to help close that gap."
+        }
+      ]
+    },
+    {
+      "end_sec": 130.28,
+      "id": "005",
+      "slug": "schulman-presents-intro-1006-a-on-twice-yearly-cooling-tower-cleaning",
+      "start_sec": 107.98,
+      "summary": "Schulman presents Intro 1006-A, sponsored by Council Member Maloney, which would require building owners to clean and disinfect cooling towers at least twice a year. At least one disinfection would have to occur between July 1 and August 31, when heat most encourages Legionella growth.",
+      "title": "Schulman presents Intro 1006-A on twice-yearly cooling tower cleaning",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 107.98,
+          "text": "Intro 1006-A, sponsored by Councilmember Maloney, would require building owners to clean and disinfect their cooling towers at least twice a year."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 117.18,
+          "text": "At least one of those two disinfections would have to happen between July 1st and August 31st, when hot weather is most conducive to Legionella growth."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 125.78,
+          "text": "This is basic preventive maintenance done at the time of year it matters most."
+        }
+      ]
+    },
+    {
+      "end_sec": 162.38,
+      "id": "006",
+      "slug": "schulman-presents-intro-1017-a-on-studying-cooling-towers-linked-to-clusters",
+      "start_sec": 130.28,
+      "summary": "Schulman presents Intro 1017-A, sponsored by Council Member Thomas Henry, which would require the Health Department and Department of Buildings to study cooling towers linked to each Legionnaires' cluster. The study would identify common characteristics including age, design, maintenance routine, and building location.",
+      "title": "Schulman presents Intro 1017-A on studying cooling towers linked to clusters",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 130.28,
+          "text": "In 1017-A, sponsored by Councilmember Thomas Henry, that would require the health department working with the Department of Buildings to study the cooling towers linked to each Legionnaire's cluster."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 142.08,
+          "text": "The study would identify the common characteristics in cooling towers associated with a cluster, including the age, design, maintenance routine, and building locations of each tower."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 151.18,
+          "text": "Right now, we respond to each outbreak one by one."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 154.18,
+          "text": "This bill would make the city step back, find the patterns, and issue recommendations so we can prevent the next cluster instead of just reacting to it."
+        }
+      ]
+    },
+    {
+      "end_sec": 203.676,
+      "id": "007",
+      "slug": "schulman-presents-intro-1094-a-pilot-for-lower-legionella-reporting-threshold",
+      "start_sec": 162.38,
+      "summary": "Schulman presents Intro 1094-A, her bill creating a two-year pilot in four ZIP codes that have had a community cluster over the past 10 years. In those areas, owners would have to report Legionella results of 100 CFU/mL or higher within 24 hours, instead of the current 1,000 CFU/mL threshold.",
+      "title": "Schulman presents Intro 1094-A pilot for lower Legionella reporting threshold",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 162.38,
+          "text": "Intro 1094-A, sponsored by me, would set up a two-year pilot and four zip codes that have had a community cluster over the past 10 years."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 171.076,
+          "text": "In those areas, building owners would have to report any Legionella result of 100 colony-forming units per milliliter or higher to the health department within 24 hours of receiving it from the lab."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 182.376,
+          "text": "Currently, owners must only report results of 1,000 colony-forming units per milliliter or higher."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 188.576,
+          "text": "This pilot would give the department an early warning while the problem is still small, and it would require a report on whether the lower threshold improves compliance and reduces contamination and disease."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 200.076,
+          "text": "If the pilot program works, we'll have the evidence to expand it citywide."
+        }
+      ]
+    },
+    {
+      "end_sec": 244.576,
+      "id": "008",
+      "slug": "schulman-thanks-partners-and-frames-bills-as-prevention-package",
+      "start_sec": 203.676,
+      "summary": "Schulman thanks Philip White from the City of Vancouver for his expertise and thought partnership. She also thanks families, advocates, experts, industry stakeholders, Speaker Julie-Menin, and colleagues, saying the bills move the city from reacting to outbreaks toward preventing them.",
+      "title": "Schulman thanks partners and frames bills as prevention package",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 203.676,
+          "text": "I want to thank Philip White from the City of Vancouver for his expertise and thought partnership on this legislation."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 210.476,
+          "text": "Taken together, these bills move us from reacting to outbreaks toward preventing them with better maintenance, better information, and better analysis."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 218.776,
+          "text": "Legionnaires'disease is preventable."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 220.876,
+          "text": "No one in this city should lose a loved one because a cooling tower wasn't cleaned or a warning sign was missed."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 226.076,
+          "text": "I want to thank the families and community members who spoke up after this summer's outbreaks, as well as the advocates, experts, and industry stakeholders who testified at our September and October hearings and worked with us on these bills."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 239.076,
+          "text": "Thank you also to Speaker Julie-Menin for her leadership on this issue and to my colleagues for their partnership."
+        }
+      ]
+    },
+    {
+      "end_sec": 259.14,
+      "id": "009",
+      "slug": "schulman-thanks-committee-staff-and-personal-team",
+      "start_sec": 244.576,
+      "summary": "Schulman thanks committee staff for preparing for the vote, naming Chris Pepe, Josh Newman, Elizabeth Aortz, and Valeria Lazaro. She also thanks her team, Jonathan Boucher, Kevin McAleer, and Sammy New.",
+      "title": "Schulman thanks committee staff and personal team",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 244.576,
+          "text": "I would like to thank committee staff for their hard work in preparing for this vote."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 248.176,
+          "text": "Chris Pepe, Josh Newman, Elizabeth Aortz, and..."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 251.94,
+          "text": "Valeria Lazaro."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 254.54,
+          "text": "Lastly, I want to thank my team, Jonathan Boucher, Kevin McAleer, and Sammy New."
+        }
+      ]
+    },
+    {
+      "end_sec": 306.84,
+      "id": "010",
+      "slug": "maloney-recounts-upper-east-side-outbreak-and-regulatory-gaps-after-schulman-turns-floor",
+      "start_sec": 259.14,
+      "summary": "Schulman turns the floor over to Council Member Maloney for her opening statement. Maloney thanks the chair and describes the Upper East Side outbreak that sickened 94 New Yorkers and claimed 11 lives, asking whether cooling tower maintenance rules adequately account for seasonal Legionella growth.",
+      "title": "Maloney recounts Upper East Side outbreak and regulatory gaps after Schulman turns floor",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 259.14,
+          "text": "Now I'll turn it over to Councilmember Maloney for her opening statement."
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 264.14,
+          "text": "Thank you, Chair Shulman, for your leadership on this legislative package and for the opportunity to speak about my legislation, Intro 1006."
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 273.34,
+          "text": "This summer, the Upper East Side experienced a devastating outbreak of Legionnaire's disease that sickened"
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 279.94,
+          "text": "94 New Yorkers and claimed 11 lives."
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 283.04,
+          "text": "As the council member representing this community, I spent much of the summer working with the Department of Health, communicating with concerned residents, and examining where our existing regulatory framework fell short."
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 296.14,
+          "text": "One of the fundamental questions that emerged from this outbreak was whether or not our cooling tower maintenance requirements adequately account for the seasonal nature of Legionella growth."
+        }
+      ]
+    },
+    {
+      "end_sec": 346.488,
+      "id": "011",
+      "slug": "maloney-details-intro-1006-cleaning-and-biocide-requirements",
+      "start_sec": 306.84,
+      "summary": "Maloney explains that her legislation requires two cooling tower cleanings and two biocide treatments annually, including one during the summer months. She argues that strengthening preventive obligations for building owners is especially important as New Yorkers experience hotter summers.",
+      "title": "Maloney details Intro 1006 cleaning and biocide requirements",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 306.84,
+          "text": "My legislation addresses this concern by requiring two cooling tower cleanings and two biocide treatments annually, including one during the summer months."
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 317.84,
+          "text": "While inspections and outbreak investigations are essential components of our public health infrastructure, strengthening the preventative obligations of building owners is equally as important."
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 329.14,
+          "text": "That responsibility becomes increasingly consequential as New Yorkers experience hotter and hotter summers."
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 336.04,
+          "text": "What happened on the Upper East Side should inform public health policy across all five boroughs,"
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 341.188,
+          "text": "We cannot wait for another outbreak to identify weaknesses in our existing safeguards."
+        }
+      ]
+    },
+    {
+      "end_sec": 364.188,
+      "id": "012",
+      "slug": "maloney-thanks-colleagues-and-calls-for-stronger-enforceable-public-health-standards",
+      "start_sec": 346.488,
+      "summary": "Maloney thanks Speaker Menon, Chair Shulman, and her colleagues for their collaboration on the legislative package. She says the lessons from the Upper East Side outbreak must translate into stronger, enforceable public health standards for all New Yorkers.",
+      "title": "Maloney thanks colleagues and calls for stronger enforceable public health standards",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 346.488,
+          "text": "I thank Speaker Menon, Chair Shulman, and my colleagues for their collaboration on this legislative package, and I look forward to continuing our work to ensure that the lessons learned this summer"
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 357.288,
+          "text": "translate into stronger, enforceable public health standards for all New Yorkers."
+        },
+        {
+          "speaker": "Virginia Maloney",
+          "t_sec": 362.588,
+          "text": "Thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 387.86,
+      "id": "013",
+      "slug": "schulman-recognizes-attending-members-and-departing-policy-staffer-elizabeth-arts",
+      "start_sec": 364.188,
+      "summary": "Schulman thanks Maloney and recognizes Council Members Areola, Narcisse, De La Rosa, Epstein, Maloney, Wilson, Marte, and Gennaro on Zoom. She also notes that policy staffer Elizabeth Arts is leaving the Council after this vote and thanks her for her work.",
+      "title": "Schulman recognizes attending members and departing policy staffer Elizabeth Arts",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 364.188,
+          "text": "Thank you."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 364.588,
+          "text": "I want to recognize that we've been joined by Council Members Areola, Narcisse, De La Rosa, Epstein, Maloney, Wilson, Marte, and Gennaro on Zoom."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 373.388,
+          "text": "I also want to mention that our policy person, Elizabeth Arts, this is her last vote."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 378.688,
+          "text": "She will be leaving the council."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 380.888,
+          "text": "So we really appreciate all the work you've done, and you've been tremendous."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 384.288,
+          "text": "So thank you."
+        }
+      ]
+    },
+    {
+      "end_sec": 423.6,
+      "id": "014",
+      "slug": "health-committee-roll-call-votes-on-coupled-legionnaires-bills",
+      "start_sec": 387.86,
+      "summary": "Schulman turns the proceeding over to committee clerk Matthew DiStefano. DiStefano begins the Health Committee roll call and states that all items are coupled, then calls members' names for their votes.",
+      "title": "Health Committee roll call votes on coupled Legionnaires' bills",
+      "type": "ROLL_CALL",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 387.86,
+          "text": "I will now turn it over to the committee clerk to call the roll."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 391.36,
+          "text": "Matthew DiStefano, committee clerk, committee on health, roll call vote."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 395.56,
+          "text": "All items are coupled."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 396.86,
+          "text": "Chair Shulman."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 398.56,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 399.86,
+          "text": "Gennaro."
+        },
+        {
+          "speaker": "James F. Gennaro",
+          "t_sec": 401.06,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 402.76,
+          "text": "De La Rosa."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 404.16,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 405.36,
+          "text": "Marte."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 406.26,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 407.56,
+          "text": "Narcisse."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 408.56,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 409.96,
+          "text": "Felder."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 413.56,
+          "text": "Epstein."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 414.76,
+          "text": "Yes."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 416.26,
+          "text": "Wilson."
+        },
+        {
+          "speaker": "Carl Wilson",
+          "t_sec": 419.1,
+          "text": "Aye."
+        },
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 420.5,
+          "text": "Areola."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 422.4,
+          "text": "I vote aye."
+        }
+      ]
+    },
+    {
+      "end_sec": 429.7,
+      "id": "015",
+      "slug": "coupled-bills-adopted-by-8-0-vote-with-no-abstentions",
+      "start_sec": 423.6,
+      "summary": "Clerk DiStefano announces the result of the roll call. By a vote of eight in the affirmative, zero in the negative, and no abstentions, the coupled items have been adopted.",
+      "title": "Coupled bills adopted by 8-0 vote with no abstentions",
+      "type": "VOTE_OUTCOME",
+      "utterances": [
+        {
+          "speaker": "Matthew DiStefano",
+          "t_sec": 423.6,
+          "text": "By a vote of eight in the affirmative, zero in the negative, and no abstentions, the items have been adopted."
+        }
+      ]
+    },
+    {
+      "end_sec": 449.8,
+      "id": "016",
+      "slug": "chair-schulman-adjourns-the-health-committee-hearing",
+      "start_sec": 429.7,
+      "summary": "Schulman thanks the members following the vote. She then declares the Health Committee hearing adjourned.",
+      "title": "Chair Schulman adjourns the Health Committee hearing",
+      "type": "PROCEDURE",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 429.7,
+          "text": "Thank you all."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 430.6,
+          "text": "This meeting, this hearing is now adjourned."
+        }
+      ]
+    },
+    {
+      "end_sec": 464.7,
+      "id": "017",
+      "slug": "schulman-makes-post-adjournment-remarks-about-curtis-lee-wood-video",
+      "start_sec": 449.8,
+      "summary": "After adjournment, Schulman says she appreciates something and remarks, \"No, they don't.\" She then asks whether others saw a video by Curtis Lee Wood attacking her.",
+      "title": "Schulman makes post-adjournment remarks about Curtis Lee Wood video",
+      "type": "REMARKS",
+      "utterances": [
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 449.8,
+          "text": "I appreciate that."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 456.7,
+          "text": "No, they don't."
+        },
+        {
+          "speaker": "Lynn C. Schulman",
+          "t_sec": 459.9,
+          "text": "Do you see Curtis Lee Wood did a video asshole attacking me?"
+        }
+      ]
+    }
+  ],
+  "date": "2026-12-17",
+  "duration_sec": 465.451,
+  "slug": "2026-12-17-1000-am-committee-on-health",
+  "summary": [
+    "The Committee on Health held a vote on three bills addressing Legionnaires' disease and cooling tower maintenance.",
+    "Chair Lynn Schulman and Council Member Virginia Maloney described recent outbreaks and the provisions of Ints 1006-A, 1017-A, and 1094-A.",
+    "The committee adopted all three coupled bills by an 8-0 roll-call vote and then adjourned."
+  ],
+  "tags": [
+    "HEARING",
+    "VOTE"
+  ],
+  "time": "10:00 AM",
+  "title": "Committee on Health",
+  "topic": "Cleaning and disinfection requirements for cooling towers",
+  "viebit_hash": "HIGvLSfItbdGj4M7"
+}
