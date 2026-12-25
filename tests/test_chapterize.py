@@ -56,6 +56,24 @@ def test_split_serial_voice_votes_keeps_single_vote_parent() -> None:
     assert _split_serial_voice_votes(chapters, utterances) == chapters
 
 
+def test_split_voice_vote_states_only_the_result_that_was_announced() -> None:
+    parent = {"start": "0:00:00", "start_sec": 0.0, "end_sec": 90.0, "type": "VOTE", "title": "Votes", "summary": "."}
+    utterances = [
+        {"t0": 1.0, "text": "Resolution 8 calls on the state to fund libraries."},
+        {"t0": 5.0, "text": "All in favor say aye. The ayes have it, the resolution is adopted."},
+        {"t0": 10.0, "text": "Resolution 9 calls for a study."},
+        {"t0": 15.0, "text": "All opposed. The nays have it, the resolution is not adopted."},
+        {"t0": 20.0, "text": "Resolution 10 calls for a report."},
+        {"t0": 25.0, "text": "That item is laid over."},
+    ]
+
+    summaries = [chapter["summary"] for chapter in _split_serial_voice_votes([parent], utterances)]
+
+    assert summaries[0].endswith("The ayes had it and the item was adopted.")
+    assert summaries[1].endswith("The nays had it and the item was not adopted.")
+    assert summaries[2] == "The Council took up Resolution 10, concerning a report."
+
+
 def test_coarse_retry_note_uses_duration_based_floor() -> None:
     assert _chapter_count_floor("HEARING", 4 * 3600) == 80
     assert _chapter_count_floor("STATED_MEETING", 5400) == 45
@@ -257,6 +275,20 @@ def test_degenerate_cached_chapters_are_not_reused(tmp_path, monkeypatch) -> Non
                         lambda *_a, **_k: (_chapters_response(17), {"elapsed_sec": 0.0, "usage": {}}))
     chapters_path, _ = chapterize_meeting(meeting, write_runlog=False)
     assert len(json.loads(open(chapters_path).read())["chapters"]) == 17
+
+
+def test_few_chapters_for_hours_of_speech_are_refused(tmp_path, monkeypatch) -> None:
+    from pipeline.chapterize import DegenerateChaptersError, _degenerate_chapters_reason
+
+    meeting = _hour_meeting(tmp_path, minutes=240)
+    monkeypatch.setattr("pipeline.chapterize.generate_json",
+                        lambda *_a, **_k: (_chapters_response(5), {"elapsed_sec": 0.0, "usage": {}}))
+    with pytest.raises(DegenerateChaptersError, match="5 chapter"):
+        chapterize_meeting(meeting, write_runlog=False)
+    assert not (tmp_path / "chapters.json").exists()
+
+    # A recording left running for 20 hours after a half-hour meeting is fine.
+    assert _degenerate_chapters_reason(5, 20 * 3600.0, 1800.0) is None
 
 
 def test_last_chapter_ends_at_last_utterance_not_recording_length() -> None:

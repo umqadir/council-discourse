@@ -55,6 +55,10 @@ FIRST_PASS_CHECKPOINT = "chapterize-first-pass-meta.json"
 # (Oct 21 Mental Health: 89 minutes, one chapter); never publish it.
 DEGENERATE_MIN_DURATION_SEC = 3600.0
 DEGENERATE_MAX_CHAPTERS = 2
+# Longer meetings need proportionally more. Counted over spoken time, because
+# recordings run on through recesses and after adjournment. The coarsest of the
+# hour-plus meetings published by Dec 2026 has 21 chapters per spoken hour.
+DEGENERATE_CHAPTERS_PER_SPOKEN_HOUR = 5
 CHAPTER_JSON_SCHEMA = {
     "type": "object",
     "properties": {
@@ -103,7 +107,8 @@ def chapterize_meeting(
     if cached_meta is not None:
         cached_chapters = cached_meta.get("chapters") or []
         cached_duration = meeting.duration_seconds or float(cached_chapters[-1].get("end_sec") or 0.0)
-        if _degenerate_chapters_reason(len(cached_chapters), cached_duration):
+        cached_speech = _spoken_sec(normalize_utterances(read_jsonl(meeting.meeting_dir / "utterances-named.jsonl")))
+        if _degenerate_chapters_reason(len(cached_chapters), cached_duration, cached_speech):
             print(f"::warning::{meeting.meeting_key}: ignoring degenerate cached chapters.json ({len(cached_chapters)} chapters)", flush=True)
             cached_meta = None
     if cached_meta is not None:
@@ -127,6 +132,7 @@ def chapterize_meeting(
     _raise_if_chapter_prompt_too_large(prompt)
     temperature = 0.2 if meeting_type == "STATED_MEETING" else 0.3
     duration = _meeting_duration_sec(meeting, utterances)
+    speech = _spoken_sec(utterances)
     prompt_sha256 = hashlib.sha256(f"{model}\n{prompt}".encode("utf-8")).hexdigest()
     first_pass = _load_first_pass(checkpoint_path, prompt_sha256)
     if first_pass is not None:
@@ -165,7 +171,7 @@ def chapterize_meeting(
         _save_first_pass(checkpoint_path, prompt_sha256, model, result, metas)
     chapters = _postprocess_chapters(chapters, utterances, meeting, meeting.duration_seconds)
     retry_note = _coarse_retry_note(meeting_type, len(chapters), meeting.duration_seconds)
-    if retry_note is None and _degenerate_chapters_reason(len(chapters), duration):
+    if retry_note is None and _degenerate_chapters_reason(len(chapters), duration, speech):
         retry_note = (
             f"The draft has only {len(chapters)} chapter(s) for a {duration / 60:.0f}-minute meeting. "
             "Divide the whole meeting into its distinct remarks, testimony, Q&A and vote segments."
@@ -195,7 +201,7 @@ def chapterize_meeting(
         ):
             result = retry_result
             chapters = retry_chapters
-    degenerate = _degenerate_chapters_reason(len(chapters), duration)
+    degenerate = _degenerate_chapters_reason(len(chapters), duration, speech)
     if degenerate:
         # The saved first pass stays, so the next attempt pays only for the
         # quality-gate call.
@@ -324,10 +330,15 @@ class DegenerateChaptersError(RuntimeError):
     """The chapters are too coarse to publish (e.g. one chapter for an hour)."""
 
 
-def _degenerate_chapters_reason(chapter_count: int, duration_seconds: float | None) -> str | None:
+def _degenerate_chapters_reason(
+    chapter_count: int, duration_seconds: float | None, spoken_seconds: float
+) -> str | None:
     if not duration_seconds or duration_seconds < DEGENERATE_MIN_DURATION_SEC:
         return None
-    if chapter_count > DEGENERATE_MAX_CHAPTERS:
+    if (
+        chapter_count > DEGENERATE_MAX_CHAPTERS
+        and chapter_count >= spoken_seconds / 3600 * DEGENERATE_CHAPTERS_PER_SPOKEN_HOUR
+    ):
         return None
     return f"degenerate chaptering: {chapter_count} chapter(s) for a {duration_seconds / 60:.0f}-minute meeting"
 
@@ -336,6 +347,10 @@ def _meeting_duration_sec(meeting: Meeting, utterances: list[dict[str, Any]]) ->
     if meeting.duration_seconds:
         return float(meeting.duration_seconds)
     return max((float(row.get("t1") or row.get("t0") or 0.0) for row in utterances), default=0.0)
+
+
+def _spoken_sec(utterances: list[dict[str, Any]]) -> float:
+    return sum(max(0.0, float(row["t1"]) - float(row["t0"])) for row in utterances)
 
 
 def _save_first_pass(path: Path, prompt_sha256: str, model: str, result: dict[str, Any], metas: list[dict[str, Any]]) -> None:
@@ -598,6 +613,9 @@ def _split_serial_voice_votes(
                 if item_index + 1 < len(item_starts)
                 else chapter["end_sec"]
             )
+            spoken = " ".join(
+                str(item.get("text") or "") for item in utterances if row_start <= utterance_start(item) < next_start
+            )
             output.append(
                 {
                     "start": sec_to_clock(row_start),
@@ -605,7 +623,7 @@ def _split_serial_voice_votes(
                     "end_sec": round(max(row_start + 1, float(next_start)), 3),
                     "type": "VOICE_VOTE",
                     "title": _serial_voice_vote_title(match, row.get("text") or ""),
-                    "summary": _serial_voice_vote_summary(match, row.get("text") or ""),
+                    "summary": _serial_voice_vote_summary(match, row.get("text") or "", spoken),
                 }
             )
     return output
@@ -633,12 +651,25 @@ def _serial_voice_vote_title(match: re.Match[str], text: str) -> str:
     return f"Voice Vote on {item}: {topic}" if topic else f"Voice Vote on {item}"
 
 
-def _serial_voice_vote_summary(match: re.Match[str], text: str) -> str:
+# "Eyes" is how the transcripts sometimes spell "ayes".
+_AYES_HAVE_IT_RE = re.compile(r"\b(?:ayes|eyes) (?:have|had) it\b|\b(?:is|are) (?:hereby )?adopted\b", re.IGNORECASE)
+_NAYS_HAVE_IT_RE = re.compile(
+    r"\b(?:nays|noes|no's) (?:have|had) it\b|\bnot adopted\b|"
+    r"\b(?:resolution|introduction|intro|item|motion|vote) (?:fails|failed|is defeated|is lost)\b",
+    re.IGNORECASE,
+)
+
+
+def _serial_voice_vote_summary(match: re.Match[str], text: str, spoken: str) -> str:
+    """Summarize one item, stating a result only if the transcript announces it."""
     item = _agenda_item_label(match)
     topic = _agenda_item_topic(match, text)
-    if topic:
-        return f"The Council took a voice vote on {item}, concerning {topic}. The ayes had it and the item was adopted."
-    return f"The Council took a voice vote on {item}. The ayes had it and the item was adopted."
+    subject = f"{item}, concerning {topic}." if topic else f"{item}."
+    if _NAYS_HAVE_IT_RE.search(spoken):
+        return f"The Council took a voice vote on {subject} The nays had it and the item was not adopted."
+    if _AYES_HAVE_IT_RE.search(spoken):
+        return f"The Council took a voice vote on {subject} The ayes had it and the item was adopted."
+    return f"The Council took up {subject}"
 
 
 def _agenda_item_label(match: re.Match[str]) -> str:
