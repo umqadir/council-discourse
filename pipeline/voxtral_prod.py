@@ -11,7 +11,7 @@ from typing import Any, Callable
 import httpx
 
 from . import transcribe as transcribe_mod
-from .artifacts import clean_text, read_json, round_sec, write_json, write_jsonl
+from .artifacts import clean_text, read_json, read_jsonl, round_sec, write_json, write_jsonl
 from .config import voxtral_mode, voxtral_usd_per_audio_hour
 from .models import Meeting
 from .utils import load_dotenv, utc_now_iso
@@ -31,10 +31,16 @@ VOXTRAL_BATCH_JOB_FILENAME = "voxtral-batch-job.json"
 # Bumped when the job fingerprint definition changes; v2 hashes only the
 # source audio identity, model and part layout.
 VOXTRAL_BATCH_FINGERPRINT_VERSION = 2
-# A job that ends FAILED/TIMEOUT_EXCEEDED/CANCELLED is resubmitted this many
-# times per fingerprint; after that the stage fails without paying again.
+# A job that ends FAILED/TIMEOUT_EXCEEDED/CANCELLED, or succeeds without a
+# usable transcript for every part, is resubmitted (only the missing parts)
+# this many times; after that the stage fails without paying again.
 VOXTRAL_BATCH_MAX_RESUBMITS = 1
 _TERMINAL_BATCH_FAILURES = frozenset({"FAILED", "TIMEOUT_EXCEEDED", "CANCELLED"})
+# Completeness limits for one part. Across the 926 parts stored by Dec 2026 no
+# speech was unlabelled, and no part held under 0.8 of its captions' words.
+MAX_UNLABELLED_SPEECH_SHARE = 0.1
+MIN_CAPTION_WORDS_TO_COMPARE = 100
+MIN_CAPTION_WORD_RATIO = 0.5
 
 RequestFunc = Callable[[Path, str, list[str]], tuple[dict[str, Any], dict[str, Any]]]
 
@@ -213,7 +219,7 @@ def _transcribe_voxtral_parts_resumable(
         raw_path = meeting_dir / f"voxtral-transcript-part-{part_index}.json"
         result: dict[str, Any] | None = None
         request_meta: dict[str, Any]
-        result = _read_valid_voxtral_part(raw_path)
+        result = _read_valid_voxtral_part(raw_path, part)
         if result is not None:
             request_meta = {"reused": True, "attempts": 0, "wall_clock_sec": 0.0}
         elif raw_path.exists():
@@ -224,11 +230,12 @@ def _transcribe_voxtral_parts_resumable(
                 time.sleep(inter_chunk_delay)
             result, request_meta = request_func(Path(part["path"]), model, context_bias)
             request_meta["reused"] = False
-            _validate_voxtral_diarization(result)
+            problem = _voxtral_part_problem(result, part, meeting_dir)
+            if problem:
+                raise RuntimeError(f"Voxtral transcript for part {part_index} is unusable: {problem}")
             write_json(raw_path, result)
             fresh_requests += 1
 
-        _validate_voxtral_diarization(result)
         offset = float(part.get("offset_sec") or 0)
         speaker_suffix = str(part.get("speaker_suffix") or "")
         part_utterances, part_labeled, part_segments = transcribe_mod._voxtral_result_to_rows(
@@ -316,25 +323,50 @@ def _missing_voxtral_parts(meeting_dir: Path, parts: list[dict[str, Any]]) -> li
     missing = []
     for part in parts:
         raw_path = meeting_dir / f"voxtral-transcript-part-{int(part['index'])}.json"
-        if _read_valid_voxtral_part(raw_path) is None:
+        if _read_valid_voxtral_part(raw_path, part) is None:
             missing.append(part)
     return missing
 
 
-def _read_valid_voxtral_part(path: Path) -> dict[str, Any] | None:
+def _read_valid_voxtral_part(path: Path, part: dict[str, Any]) -> dict[str, Any] | None:
     try:
         if not path.exists() or path.stat().st_size <= 0:
             return None
         result = read_json(path)
     except Exception:
         return None
-    return result if isinstance(result.get("segments"), list) else None
+    return None if _voxtral_part_problem(result, part, path.parent) else result
 
 
-def _validate_voxtral_diarization(result: dict[str, Any]) -> None:
-    spoken = [s for s in result.get("segments", []) if str(s.get("text") or "").strip()]
-    if spoken and not any(s.get("speaker_id") is not None for s in spoken):
-        raise RuntimeError("Voxtral returned speech without speaker labels; refusing to publish undiarized audio")
+def _voxtral_part_problem(result: dict[str, Any], part: dict[str, Any], meeting_dir: Path) -> str | None:
+    """Why a part's transcript can't be used, or None if it is complete.
+
+    A part with no speech is normal (recordings run on through recesses and
+    after adjournment), so an empty one is refused only when something shows
+    there was speech: text without segments, or the recording's own captions.
+    """
+    segments = result.get("segments")
+    if not isinstance(segments, list):
+        return "no segment list"
+    spoken = [s for s in segments if isinstance(s, dict) and clean_text(s.get("text"))]
+    if not spoken and clean_text(result.get("text")):
+        return "text without timed segments"
+    total = sum(len(clean_text(s["text"])) for s in spoken)
+    unlabelled = sum(len(clean_text(s["text"])) for s in spoken if not clean_text(s.get("speaker_id")))
+    if total and unlabelled / total > MAX_UNLABELLED_SPEECH_SHARE:
+        return f"{unlabelled / total:.0%} of its speech has no speaker label"
+    words = sum(len(clean_text(s["text"]).split()) for s in spoken)
+    caption_words = _caption_word_count(meeting_dir, part)
+    if caption_words >= MIN_CAPTION_WORDS_TO_COMPARE and words < caption_words * MIN_CAPTION_WORD_RATIO:
+        return f"{words} words where the captions have {caption_words}"
+    return None
+
+
+def _caption_word_count(meeting_dir: Path, part: dict[str, Any]) -> int:
+    start = float(part.get("offset_sec") or 0)
+    end = float(part.get("split_end_sec") or "inf")
+    captions = read_jsonl(meeting_dir / "captions-clean.jsonl")
+    return sum(len(str(row.get("text") or "").split()) for row in captions if start <= float(row.get("t") or 0) < end)
 
 
 def _run_voxtral_batch_job(
@@ -368,12 +400,20 @@ def _run_voxtral_batch_job(
     while True:
         try:
             completed_job = _poll_voxtral_batch_job(state, job, key)
-            break
+            unusable = _write_completed_batch_parts(meeting_dir, parts, completed_job, key)
+            if not unusable:
+                return
+            # Good parts are saved; only the others count as missing from here.
+            parts = [part for part in parts if str(int(part["index"])) in unusable]
+            params_hash = _batch_request_params_hash(parts, model)
+            reasons = "; ".join(f"part {custom_id}: {reason}" for custom_id, reason in unusable.items())
+            raise _BatchJobFailed(str(state["job_id"]), "SUCCESS without every transcript", reasons)
         except _BatchJobFailed as exc:
             failed_jobs = [item for item in state.get("failed_jobs") or [] if item.get("job_id") != exc.job_id]
             failed_jobs.append({"job_id": exc.job_id, "status": exc.status, "failed_at": utc_now_iso()})
             if len(failed_jobs) > VOXTRAL_BATCH_MAX_RESUBMITS:
                 state["failed_jobs"] = failed_jobs
+                state["request_params_hash"] = params_hash
                 write_json(state_path, state)
                 raise RuntimeError(
                     f"{exc}; already resubmitted {VOXTRAL_BATCH_MAX_RESUBMITS}x for this audio "
@@ -392,7 +432,6 @@ def _run_voxtral_batch_job(
                 state_path=state_path,
                 failed_jobs=failed_jobs,
             )
-    _write_completed_batch_parts(meeting_dir, parts, completed_job, key)
 
 
 def _reattach_voxtral_batch_job(
@@ -609,19 +648,26 @@ def _write_completed_batch_parts(
     parts: list[dict[str, Any]],
     job: dict[str, Any],
     key: str,
-) -> None:
+) -> dict[str, str]:
+    """Save every usable part; return the reason for each part that isn't."""
     rows = _batch_output_rows(job, key)
     parts_by_id = {str(int(part["index"])): part for part in parts}
+    unusable = {custom_id: "no output row" for custom_id in parts_by_id}
     for row in rows:
         custom_id = str(row.get("custom_id") or "").strip()
         if custom_id not in parts_by_id:
             continue
         result = _batch_row_transcription_result(row)
         if result is None:
+            unusable[custom_id] = f"request failed: {str(row.get('error') or row.get('response'))[:300]}"
             continue
-        _validate_voxtral_diarization(result)
-        raw_path = meeting_dir / f"voxtral-transcript-part-{int(parts_by_id[custom_id]['index'])}.json"
-        write_json(raw_path, result)
+        problem = _voxtral_part_problem(result, parts_by_id[custom_id], meeting_dir)
+        if problem:
+            unusable[custom_id] = problem
+            continue
+        write_json(meeting_dir / f"voxtral-transcript-part-{custom_id}.json", result)
+        unusable.pop(custom_id, None)
+    return unusable
 
 
 def _batch_output_rows(job: dict[str, Any], key: str) -> list[dict[str, Any]]:

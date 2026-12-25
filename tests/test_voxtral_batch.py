@@ -309,8 +309,7 @@ def test_undiarized_batch_output_is_rejected_before_checkpoint(tmp_path, monkeyp
     parts = [_part(tmp_path / 'audio.m4a')]
     monkeypatch.setattr(v, '_batch_output_rows', lambda *a: [
         {'custom_id':'1','response':{'status_code':200,'body':_transcript('Speech.', speaker=None)}}])
-    with pytest.raises(RuntimeError, match='without speaker labels'):
-        v._write_completed_batch_parts(tmp_path, parts, {}, 'test-key')
+    assert v._write_completed_batch_parts(tmp_path, parts, {}, 'test-key') == {'1': '100% of its speech has no speaker label'}
     assert not (tmp_path / 'voxtral-transcript-part-1.json').exists()
 
 
@@ -429,3 +428,86 @@ def test_failed_batch_resubmission_is_bounded_across_runs(tmp_path: Path, monkey
     assert created == ["job-1", "job-2"]
     state = read_json(tmp_path / VOXTRAL_BATCH_JOB_FILENAME)
     assert [item["job_id"] for item in state["failed_jobs"]] == ["job-1", "job-2"]
+
+
+def _batch_api_with_outputs(monkeypatch, outputs: dict[str, dict[str, dict[str, Any] | None]]) -> list[list[str]]:
+    """Each job succeeds with the given transcript per part (None: that part failed). Returns the parts sent per job."""
+    submitted: list[list[str]] = []
+
+    def fake_post(url: str, **kwargs: Any) -> httpx.Response:
+        if url.endswith("/files"):
+            name, content = kwargs["files"]["file"][:2]
+            if name.endswith(".jsonl"):
+                submitted.append([json.loads(line)["custom_id"] for line in content.decode().splitlines()])
+            return httpx.Response(200, json={"id": "file"})
+        return httpx.Response(200, json={"id": f"job-{len(submitted)}", "status": "QUEUED"})
+
+    def fake_get(url: str, **_k: Any) -> httpx.Response:
+        if "/batch/jobs/" in url:
+            job_id = url.rsplit("/", 1)[1]
+            return httpx.Response(200, json={"id": job_id, "status": "SUCCESS", "output_file": f"out-{job_id}"})
+        job_id = url.split("/files/out-")[1].split("/")[0]
+        rows = [
+            {"custom_id": part, "response": {"status_code": 200, "body": body}} if body else {"custom_id": part, "error": {"message": "boom"}}
+            for part, body in outputs[job_id].items()
+        ]
+        return httpx.Response(200, content="\n".join(json.dumps(row) for row in rows).encode())
+
+    monkeypatch.setenv("MISTRAL_API_KEY", "test-key")
+    monkeypatch.setattr("pipeline.voxtral_prod.time.sleep", lambda _delay: None)
+    monkeypatch.setattr("pipeline.voxtral_prod.httpx.post", fake_post)
+    monkeypatch.setattr("pipeline.voxtral_prod.httpx.get", fake_get)
+    return submitted
+
+
+def _transcribe_parts(meeting_dir: Path, parts: list[dict[str, Any]]) -> list[str]:
+    utterances, *_rest = _transcribe_voxtral_parts_batch(meeting_dir, parts, "voxtral-mini-2602", [], meeting_key="m1")
+    return [row["text"] for row in utterances]
+
+
+def test_unusable_part_keeps_the_good_ones_and_is_the_only_one_resubmitted(tmp_path: Path, monkeypatch) -> None:
+    submitted = _batch_api_with_outputs(monkeypatch, {
+        "job-1": {"1": _transcript("One.", speaker=None), "2": _transcript("Two."), "3": _transcript("Three.")},
+        "job-2": {"1": _transcript("One.")},
+    })
+    parts = [_part(tmp_path / f"part-{index}.m4a", index) for index in (1, 2, 3)]
+    assert _transcribe_parts(tmp_path, parts) == ["One.", "Two.", "Three."]
+    assert submitted == [["1", "2", "3"], ["1"]]
+
+
+def test_succeeded_job_with_only_failed_parts_is_resubmitted_once(tmp_path: Path, monkeypatch) -> None:
+    submitted = _batch_api_with_outputs(monkeypatch, {"job-1": {"1": None}, "job-2": {"1": _transcript("Ok.")}})
+    assert _transcribe_parts(tmp_path, [_part(tmp_path / "part-1.m4a")]) == ["Ok."]
+    assert submitted == [["1"], ["1"]]
+
+
+def test_resubmission_after_success_without_transcripts_is_bounded_across_runs(tmp_path: Path, monkeypatch) -> None:
+    submitted = _batch_api_with_outputs(monkeypatch, {
+        "job-1": {"1": _transcript("One."), "2": None}, "job-2": {"2": None}})
+    parts = [_part(tmp_path / f"part-{index}.m4a", index) for index in (1, 2)]
+    for _run in range(3):
+        with pytest.raises(RuntimeError, match="already resubmitted 1x"):
+            _transcribe_parts(tmp_path, parts)
+    assert submitted == [["1", "2"], ["2"]]
+    assert read_json(tmp_path / "voxtral-transcript-part-1.json")["text"] == "One."
+
+
+def test_part_completeness_check(tmp_path: Path) -> None:
+    from pipeline.voxtral_prod import _voxtral_part_problem
+
+    part = {"index": 2, "offset_sec": 1800.0, "split_end_sec": 3600.0}
+    silent = {"text": "", "segments": []}
+    labelled = [{"text": "word " * 9, "start": 0.0, "end": 1.0, "speaker_id": "s0"}]
+    unlabelled = [{"text": "word " * 9, "start": 1.0, "end": 2.0, "speaker_id": None}]
+    assert _voxtral_part_problem({}, part, tmp_path) == "no segment list"
+    assert _voxtral_part_problem({"text": "Hello.", "segments": []}, part, tmp_path) == "text without timed segments"
+    assert "no speaker label" in _voxtral_part_problem({"segments": labelled + unlabelled * 99}, part, tmp_path)
+    assert _voxtral_part_problem({"segments": labelled * 99 + unlabelled}, part, tmp_path) is None
+    assert _voxtral_part_problem(silent, part, tmp_path) is None  # a recess, as far as anything shows
+
+    captions = tmp_path / "captions-clean.jsonl"
+    captions.write_text(json.dumps({"t": 100.0, "text": "word " * 200}) + "\n")
+    assert _voxtral_part_problem(silent, part, tmp_path) is None  # the captioned speech is in another part
+    captions.write_text(json.dumps({"t": 2000.0, "text": "word " * 200}) + "\n")
+    assert _voxtral_part_problem(silent, part, tmp_path) == "0 words where the captions have 200"
+    assert _voxtral_part_problem({"segments": labelled * 20}, part, tmp_path) is None
