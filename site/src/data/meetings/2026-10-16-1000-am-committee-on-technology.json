@@ -3620,7 +3620,7 @@
           "text": "When using private chat, yes."
         },
         {
-          "speaker": "Member of the Public - Gabriela Castillo Madrid",
+          "speaker": "Jennifer Guti\u00e9rrez",
           "t_sec": 3464.54,
           "text": "Okay, thank you."
         }
@@ -4205,7 +4205,7 @@
           "text": "about his firing and the lack of answers and transparency about that are incredibly concerning."
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Member of the Public - Gabriela Castillo Madrid",
           "t_sec": 4172.616,
           "text": "Thank you, Madam Speaker."
         },
@@ -4219,10 +4219,10 @@
     {
       "end_sec": 4217.28,
       "id": "066",
-      "slug": "chair-de-la-rosa-introduces-devin-kim-and-ella-jung-on-zoom",
+      "slug": "chair-de-la-rosa-introduces-devin-kim-and-qiaojing-ella-zheng-on-zoom",
       "start_sec": 4176.916,
-      "summary": "Chair De La Rosa says the next panel is Devin Kim and Ella Jung on Zoom and asks them to correct their names for the record; Speaker Menin says the Council is pleased Kim agreed to testify that morning.",
-      "title": "Chair De La Rosa introduces Devin Kim and Ella Jung on Zoom",
+      "summary": "Chair De La Rosa says the next panel is Devin Kim and Qiaojing Ella Zheng on Zoom and asks them to correct their names for the record; Speaker Menin says the Council is pleased Kim agreed to testify that morning.",
+      "title": "Chair De La Rosa introduces Devin Kim and Qiaojing Ella Zheng on Zoom",
       "type": "PROCEDURE",
       "utterances": [
         {
@@ -4463,10 +4463,10 @@
     {
       "end_sec": 4353.38,
       "id": "070",
-      "slug": "menin-invites-ella-jung-to-make-a-statement",
+      "slug": "menin-invites-qiaojing-ella-zheng-to-make-a-statement",
       "start_sec": 4346.18,
-      "summary": "Speaker Menin thanks Kim and asks whether his attorney has a statement before questioning begins; Ella Jung begins her statement.",
-      "title": "Menin invites Ella Jung to make a statement",
+      "summary": "Speaker Menin thanks Kim and asks whether his attorney has a statement before questioning begins; Qiaojing Ella Zheng begins her statement.",
+      "title": "Menin invites Qiaojing Ella Zheng to make a statement",
       "type": "PROCEDURE",
       "utterances": [
         {
@@ -4489,89 +4489,89 @@
     {
       "end_sec": 4457.78,
       "id": "071",
-      "slug": "ella-jung-introduces-whistleblower-practice-and-warns-of-ai-risks",
+      "slug": "qiaojing-ella-zheng-introduces-whistleblower-practice-and-warns-of-ai-risks",
       "start_sec": 4353.38,
-      "summary": "Ella Jung, partner at Sanford Heisler Sharp McKnight, says the firm represents whistleblowers against powerful corporations, argues local, state, and federal governments have abdicated responsibility, and says whistleblowers raising existential AI threats need protection.",
-      "title": "Ella Jung introduces whistleblower practice and warns of AI risks",
+      "summary": "Qiaojing Ella Zheng, partner at Sanford Heisler Sharp McKnight, says the firm represents whistleblowers against powerful corporations, argues local, state, and federal governments have abdicated responsibility, and says whistleblowers raising existential AI threats need protection.",
+      "title": "Qiaojing Ella Zheng introduces whistleblower practice and warns of AI risks",
       "type": "TESTIMONY",
       "utterances": [
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4353.38,
           "text": "Yes, Madam Speaker."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4354.68,
           "text": "Good morning, and good morning to the members of the City Council."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4358.98,
           "text": "My name is Ella Jung."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4360.48,
           "text": "I'm a partner at Semper Heisler Sharp McKnight, a national civil rights and public interest litigation firm."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4366.88,
           "text": "We represent employees who have the courage to speak up against powerful corporations."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4372.78,
           "text": "Including whistleblowers who expose serious threats to public safety."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4377.98,
           "text": "Thank you for the opportunity to testify, along with my client, Mr."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4382.18,
           "text": "Devin Kim, about one of the defining challenges of our time, ensuring that the race to develop artificial intelligence does not come at the expense of human safety."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4394.08,
           "text": "Local, state,"
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4395.28,
           "text": "and federal governmental bodies have abdicated their responsibility to protect society."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4402.78,
           "text": "Whistleblowers who raise existential threats to humanity often pay the ultimate price for doing so."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4410.88,
           "text": "Those whistleblowers need protection, and you are in the body who can provide that protection."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4417.58,
           "text": "This body, the New York City Council, has an urgent obligation to protect the employees of New York City who raise issues designed to protect the public and who act in the public good."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4431.28,
           "text": "There's no more urgent matter facing the city council and indeed every city council, state government and federal body."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4442.28,
           "text": "We are already at a point of extreme vulnerability."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4445.98,
           "text": "Mass destruction, societal chaos, and extreme danger are all potentially minutes, days, or weeks away, as you have heard during the October 5th hearing."
         }
@@ -4580,179 +4580,179 @@
     {
       "end_sec": 4664.18,
       "id": "072",
-      "slug": "jung-describes-kim-s-retaliation-suit-and-whistleblower-client-categories",
+      "slug": "zheng-describes-kim-s-retaliation-suit-and-whistleblower-client-categories",
       "start_sec": 4457.78,
-      "summary": "Jung says the firm represents Kim in his whistleblower retaliation lawsuit against XAI and SpaceX, that Kim raised safety and compliance concerns about Grok and was retaliated against, and lists clients including AI fraud, cyber sexual abuse victims, privacy breach victims, and algorithmic bias targets.",
-      "title": "Jung describes Kim's retaliation suit and whistleblower client categories",
+      "summary": "Zheng says the firm represents Kim in his whistleblower retaliation lawsuit against XAI and SpaceX, that Kim raised safety and compliance concerns about Grok and was retaliated against, and lists clients including AI fraud, cyber sexual abuse victims, privacy breach victims, and algorithmic bias targets.",
+      "title": "Zheng describes Kim's retaliation suit and whistleblower client categories",
       "type": "TESTIMONY",
       "utterances": [
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4457.78,
           "text": "AI has extraordinary potential to benefit humanity."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4461.78,
           "text": "But its rapid development also presents extraordinary risks."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4465.98,
           "text": "And the people who often know the most about those risks are the engineers, researchers, and safety professionals working inside AI companies."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4475.28,
           "text": "Unfortunately, like my client, speaking up can come at an enormous personal cost."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4482.28,
           "text": "Our firm currently represents Mr."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4484.28,
           "text": "Kin."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4485.38,
           "text": "his whistleblower retaliation lawsuit against XAI and SpaceX."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4490.68,
           "text": "As alleged in our complaint, Mr."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4493.18,
           "text": "Kim raised serious concerns about AI safety and compliance related to Grok."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4499.48,
           "text": "Rather than having those concerns properly addressed, Mr."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4503.48,
           "text": "Kim suffered retaliation and ultimately lost his job."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4507.98,
           "text": "Mr."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4508.28,
           "text": "Kim's case illustrates that we cannot rely on AI companies to self-regulate, and we should not allow them to harm individual employees who are willing to sacrifice their careers and livelihoods to protect the public."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4524.08,
           "text": "In my law firm,"
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4525.38,
           "text": "We routinely represent whistleblowers like Mr."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4528.28,
           "text": "Kim, who stand opposed to illegal and or unethical behavior and individuals harmed by AI, including executives and employees at companies who are retaliated against for speaking out about corporate wrongdoing."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4543.08,
           "text": "That corporate wrongdoing often involves AI fraud."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4546.48,
           "text": "Digital ad fraud, and misrepresenting cybersecurity risks and control."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4553.08,
           "text": "Engineers, researchers, data scientists, and trust and safety staff at Frontier AI Labs who raise concerns about model safety, testing, deployment, and data practices."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4566.28,
           "text": "And who are often the first to be punished for it."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4569.48,
           "text": "They are often fired, demoted, sidelined, or pressured out after raising concerns for"
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4575.28,
           "text": "with their employers."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4577.48,
           "text": "Victims of cyber sexual abuse."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4579.98,
           "text": "These victims have their intimate images posted on social media and manipulated by chatbots or are stalked, surveilled, spoofed, or deepfaked."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4591.88,
           "text": "Employees, customers, and users of technology"
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4595.68,
           "text": "who are victims of privacy and data breaches, which include unauthorized collection of biometric and employee data and unconsented use of personal information."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4607.48,
           "text": "In addition to those areas, whistleblower protections should also extend to holding tech companies accountable"
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4614.38,
           "text": "for the harm created by their products, including AI tools, how it was designed, what safeguards were built into it, and whether those safeguards were implemented and activated."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4627.08,
           "text": "Whistleblower protections should also extend to incidences of algorithmic"
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4634.08,
           "text": "bias."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4635.88,
           "text": "Employers use software to screen resumes, rank candidates, score video interviews, set pay, assign shifts, and decide who is promoted or let go."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4647.28,
           "text": "When those tools produce outcomes that disadvantage people because of their age, race, sex,"
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4654.48,
           "text": "disability or another protected characteristic, the employer should be held liable."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4660.88,
           "text": "Meaningful whistleblower protections are essential."
         }
@@ -4761,49 +4761,49 @@
     {
       "end_sec": 4753.98,
       "id": "073",
-      "slug": "jung-urges-nyc-to-adopt-sec-style-and-california-style-whistleblower-protections",
+      "slug": "zheng-urges-nyc-to-adopt-sec-style-and-california-style-whistleblower-protections",
       "start_sec": 4664.18,
-      "summary": "Jung says New York City can model responsible AI governance, points to SEC whistleblower incentives and California SB 53, and recommends three safeguards: anti-retaliation protections with remedies, secure reporting mechanisms, and financial rewards for whistleblowers.",
-      "title": "Jung urges NYC to adopt SEC-style and California-style whistleblower protections",
+      "summary": "Zheng says New York City can model responsible AI governance, points to SEC whistleblower incentives and California SB 53, and recommends three safeguards: anti-retaliation protections with remedies, secure reporting mechanisms, and financial rewards for whistleblowers.",
+      "title": "Zheng urges NYC to adopt SEC-style and California-style whistleblower protections",
       "type": "TESTIMONY",
       "utterances": [
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4664.18,
           "text": "New York City has an"
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4665.98,
           "text": "to help establish a model for responsible AI governance."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4669.98,
           "text": "We must ensure that the people who come forward are protected from retaliation, that their identities remain confidential,"
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4678.18,
           "text": "and that the law reach serious AI safety risks that may not fit neatly within existing regulatory violations."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4687.38,
           "text": "We can learn from successful whistleblower programs at the federal level, including the SECs, which demonstrate how meaningful financial incentives can encourage individuals to expose wrongdoing that might otherwise remain hidden."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4702.28,
           "text": "We can also learn from California, which has taken an important step through SB 53,"
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4707.78,
           "text": "signed into law last year."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4709.58,
           "text": "That bill established transparency requirements for frontier AI developers and protections for employees who report serious AI safety risks."
         },
@@ -4813,7 +4813,7 @@
           "text": "Can you conclude, please?"
         },
         {
-          "speaker": "Carmen N. De La Rosa",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4721.68,
           "text": "Yes."
         },
@@ -4828,42 +4828,42 @@
           "text": "Thank you."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4723.88,
           "text": "Yes, of course."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4725.08,
           "text": "Therefore, I encourage the Council to establish three essential safeguards for AI whistleblowers."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4730.48,
           "text": "One, strong anti-retaliation protections with meaningful remedies."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4735.98,
           "text": "Two, secure and effective reporting mechanism."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4739.18,
           "text": "And three, financial rewards that recognize the extraordinary risks that whistleblowers undertake."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4745.58,
           "text": "No whistleblower should ever have to sacrifice their future to protect ours."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4750.28,
           "text": "Thank you for hearing me out, and I'm happy to answer any questions."
         },
         {
-          "speaker": "Member of the Public - Ella Jung",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 4753.28,
           "text": "Thank you."
         }
@@ -4879,7 +4879,7 @@
       "type": "QA",
       "utterances": [
         {
-          "speaker": "Carmen N. De La Rosa",
+          "speaker": "Julie Menin",
           "t_sec": 4753.98,
           "text": "Thank you both for your testimony."
         },
@@ -5335,7 +5335,7 @@
           "text": "Is the company currently, to your knowledge, validating the models with outside third-party validators who are free from conflict of interest?"
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Member of the Public - Devin Kim",
           "t_sec": 5331.468,
           "text": "Not to my knowledge."
         },
@@ -5791,7 +5791,7 @@
           "text": "Thank you."
         },
         {
-          "speaker": "Carmen N. De La Rosa",
+          "speaker": "Member of the Public - Qiaojing Ella Zheng",
           "t_sec": 5824.328,
           "text": "Thank you."
         },
@@ -5857,7 +5857,7 @@
       "id": "087",
       "slug": "de-la-rosa-calls-first-public-panel",
       "start_sec": 5891.828,
-      "summary": "Chair De La Rosa calls up Megan Lagerquist, Bryce Rogers, Gary O. Stephen, Kalima Amdakar, and Stephen Kramer, asking them to correct their names for the record.",
+      "summary": "Chair De La Rosa calls up Megan Lagerquist, Bryce Rogers, Gary Oey Steven, Kalima Ambedkar, and Steve Kramer, asking them to correct their names for the record.",
       "title": "De La Rosa calls first public panel",
       "type": "PROCEDURE",
       "utterances": [
@@ -5872,7 +5872,7 @@
           "text": "Stephen, Kalima Amdakar, and I apologize, please correct your names for the record, and Stephen Kramer."
         },
         {
-          "speaker": "Member of the Public - Devin Kim",
+          "speaker": "Carmen N. De La Rosa",
           "t_sec": 5933.692,
           "text": "Yes, you can begin."
         }
@@ -6114,7 +6114,7 @@
           "text": "Thank you."
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Carmen N. De La Rosa",
           "t_sec": 6249.828,
           "text": "Thank you so much."
         }
@@ -6123,139 +6123,139 @@
     {
       "end_sec": 6378.152,
       "id": "090",
-      "slug": "kalima-criticizes-brooklyn-navy-yard-tech-tenants-and-military-ai",
+      "slug": "kalima-ambedkar-criticizes-brooklyn-navy-yard-tech-tenants-and-military-ai",
       "start_sec": 6254.852,
-      "summary": "Kalima with Demilitarized Brooklyn Navy Yard says public land is leased to tech companies like Radical AI that develop AI for hypersonic missiles and military surveillance, argues the tech industry cannot self-regulate, and asks the committee to examine whether Navy Yard tenants align with its public mission.",
-      "title": "Kalima criticizes Brooklyn Navy Yard tech tenants and military AI",
+      "summary": "Kalima Ambedkar with Demilitarized Brooklyn Navy Yard says public land is leased to tech companies like Radical AI that develop AI for hypersonic missiles and military surveillance, argues the tech industry cannot self-regulate, and asks the committee to examine whether Navy Yard tenants align with its public mission.",
+      "title": "Kalima Ambedkar criticizes Brooklyn Navy Yard tech tenants and military AI",
       "type": "TESTIMONY",
       "utterances": [
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6254.852,
           "text": "Thank you to the City Council for this opportunity to speak."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6258.352,
           "text": "My name is Kalima and I'm here with Demilitarized Brooklyn Navy Yard, which is a grassroots campaign to get weapons manufacturers off of public land."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6266.652,
           "text": "The DBNY campaign is here to hold the Brooklyn Navy Yard accountable for its role in using AI to further the U.S."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6273.052,
           "text": "Military industrial complex."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6275.352,
           "text": "Companies like Amazon, Google, and Apple make millions of dollars through contracts with the Department of War that are used to spy on communities abroad and at home."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6284.652,
           "text": "AI is not the future."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6285.952,
           "text": "It is another tool of the rich to exploit and surveil everyday people."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6290.052,
           "text": "The Brooklyn Navy Yard uses public resources to lease to tech companies that use AI to develop weapons."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6297.352,
           "text": "One of the most recent tenants is Radical AI."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6300.152,
           "text": "This company uses artificial intelligence to find high entropy alloys that can make metals for hypersonic missiles."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6306.452,
           "text": "These missiles will further exacerbate the climate crisis, not to mention the human cost."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6311.052,
           "text": "We have watched schools and homes be destroyed by American bombs."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6315.652,
           "text": "We cannot turn away as our tax dollars and public land are used to destroy communities across the globe."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6321.552,
           "text": "The tech industry is incapable of regulating itself."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6324.752,
           "text": "We see the cozy relationship between the tech industry and the U.S."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6327.652,
           "text": "Military, as well as the increased use of AI and surveillance of racialized communities by entities like the NYPD and ICE."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6335.552,
           "text": "DBNY wants these fascist tech companies off of our public land."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6339.452,
           "text": "This is not what New Yorkers want or tax."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6341.252,
           "text": "dollars to be paying for."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6343.052,
           "text": "The Brooklyn Navy Yard's role in housing tech companies that work with the U.S."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6346.552,
           "text": "Military makes them complicit in the war crimes that the U.S."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6350.052,
           "text": "Is committing."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6351.252,
           "text": "DBNY is asking this committee to do its job and to examine the tech companies leasing public land at the Brooklyn Navy Yard to ensure that they are actually in line"
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6360.952,
           "text": "with the Navy Yard's mission to support the greater good, instead of contributing to ecocide, genocide, and deportations."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6368.352,
           "text": "Our public land should be used to provide community resources, services, and education, not to create new technologies that will infringe on our human rights."
         },
         {
-          "speaker": "Member of the Public - Kalima",
+          "speaker": "Member of the Public - Kalima Ambedkar",
           "t_sec": 6376.952,
           "text": "Thank you."
         }
@@ -6271,7 +6271,7 @@
       "type": "TESTIMONY",
       "utterances": [
         {
-          "speaker": "Julie Menin",
+          "speaker": "Carmen N. De La Rosa",
           "t_sec": 6378.152,
           "text": "Thank you so much."
         },
@@ -6387,7 +6387,7 @@
       "id": "092",
       "slug": "de-la-rosa-excuses-panel-and-moves-to-zoom-panel",
       "start_sec": 6506.436,
-      "summary": "Chair De La Rosa thanks the panel, excuses them, and moves to the Zoom panel with Sophie Cope, Ajit Singh, and Chaudhry Hassan Mahmood.",
+      "summary": "Chair De La Rosa thanks the panel, excuses them, and moves to the Zoom panel with Sophie Cote, Ajeet Singh, and Chowdhury Hasan Mahmud.",
       "title": "De La Rosa excuses panel and moves to Zoom panel",
       "type": "PROCEDURE",
       "utterances": [
@@ -6421,74 +6421,74 @@
     {
       "end_sec": 6604.88,
       "id": "093",
-      "slug": "sophie-cope-says-spacex-is-poster-child-for-ai-harms-to-women",
+      "slug": "sophie-cote-says-spacex-is-poster-child-for-ai-harms-to-women",
       "start_sec": 6540.28,
-      "summary": "Sophie Cope says she spoke at the prior hearing about AI harms to women, calls SpaceX the poster child of such harms, warns that SpaceX can become a scapegoat for other AI labs, and urges the City Council to make New York City a beacon by restraining tech power.",
-      "title": "Sophie Cope says SpaceX is poster child for AI harms to women",
+      "summary": "Sophie Cote says she spoke at the prior hearing about AI harms to women, calls SpaceX the poster child of such harms, warns that SpaceX can become a scapegoat for other AI labs, and urges the City Council to make New York City a beacon by restraining tech power.",
+      "title": "Sophie Cote says SpaceX is poster child for AI harms to women",
       "type": "TESTIMONY",
       "utterances": [
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6540.28,
           "text": "I spoke last week at the previous hearing, although, Julie, I think you walked out right as I started speaking."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6546.78,
           "text": "So I'd appreciate if you watched my message about the harms of AI to women in the context."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6552.48,
           "text": "I talked in the context of open AI and anthropic."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6555.28,
           "text": "Evidently, based on what we've heard today, SpaceX is the poster child of such harms."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6559.58,
           "text": "I think the council and I are in full agreement that the answers provided during today's hearing were insufficient, given that other AI companies make these harms much more difficult to enact."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6568.58,
           "text": "But I don't want SpaceX to be a distraction to the wider issue."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6572.38,
           "text": "SpaceX is wonderful for the larger AI industry because it provides a scapegoat for labs like Anthropic and OpenAI, which can use the comparison to SpaceX to appear more reasonable."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6582.58,
           "text": "Grock, ChatGPT, and Claude all reflect the men whose companies built them."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6587.48,
           "text": "A pervert, a liar, and a crybaby."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6590.18,
           "text": "The differences between them show that the AI industry is already self-regulating."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6594.78,
           "text": "I ask again to the City Council, please take this opportunity to let New York City be a beacon to the world and resting power from it."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6601.28,
           "text": "these men."
         },
         {
-          "speaker": "Member of the Public - Sophie Cope",
+          "speaker": "Member of the Public - Sophie Cote",
           "t_sec": 6602.08,
           "text": "Thank you for your time."
         }
@@ -6497,10 +6497,10 @@
     {
       "end_sec": 6695.88,
       "id": "094",
-      "slug": "ajit-singh-raises-privacy-deepfake-and-accountability-concerns",
+      "slug": "ajeet-singh-raises-privacy-deepfake-and-accountability-concerns",
       "start_sec": 6604.88,
-      "summary": "Physician and public health practitioner Ajit Singh says AI enables corporations and agencies to exploit personal data, cites nonconsensual deepfakes, CSAM, sycophantic manipulation, and disinformation, calls SpaceX AI a bad actor, and says New Yorkers need enforceable safeguards and accountability.",
-      "title": "Ajit Singh raises privacy, deepfake, and accountability concerns",
+      "summary": "Physician and public health practitioner Ajeet Singh says AI enables corporations and agencies to exploit personal data, cites nonconsensual deepfakes, CSAM, sycophantic manipulation, and disinformation, calls SpaceX AI a bad actor, and says New Yorkers need enforceable safeguards and accountability.",
+      "title": "Ajeet Singh raises privacy, deepfake, and accountability concerns",
       "type": "TESTIMONY",
       "utterances": [
         {
@@ -6514,77 +6514,77 @@
           "text": "Ajit Singh, you may begin."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6616.58,
           "text": "Thank you."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6617.08,
           "text": "I was just waiting to unmute."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6619.18,
           "text": "Thank you, Speaker."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6619.78,
           "text": "My name is Ajit Singh."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6620.78,
           "text": "I'm a physician, informaticist, and public health practitioner in the H&H safety net system."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6627.08,
           "text": "I'm profoundly concerned with the expansion of artificial intelligence tools, which enable corporations and government agencies to collect, analyze, and exploit"
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6635.38,
           "text": "information about ordinary people on an unprecedented scale, often to facilitate discriminatory pricing, enable intrusive workplace monitoring, and expose vulnerable communities to predatory targeting and violence."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6646.78,
           "text": "I'm urgently furious with how generative AI systems, including Grok, have enabled the proliferation of non-consensual deepfake imagery, child sexual abuse material, sycophantic manipulation of users, and mis- and disinformation,"
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6661.38,
           "text": "undermining New Yorkers'ability to distinguish truth from false."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6665.18,
           "text": "New Yorkers are resilient, but New Yorkers should not have to endure what our elected leaders have the power to prevent."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6671.48,
           "text": "We must identify who bears responsibility, establish enforceable safeguards, and hold accountable those who violate them."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6677.98,
           "text": "Companies such as SpaceX AI, whose empty testimony was presented before the Council today, must be compelled to transparency and accountability, disclosure, and accept responsibility when their technologies cause harm."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6690.38,
           "text": "They're not trying to..."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6691.28,
           "text": "catch the bad actors."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6692.68,
           "text": "SpaceX AI is a bad actor."
         }
@@ -6593,44 +6593,44 @@
     {
       "end_sec": 6762.38,
       "id": "095",
-      "slug": "ajit-singh-analyzes-council-ai-bills-and-missing-algorithmic-accountability-office",
+      "slug": "ajeet-singh-analyzes-council-ai-bills-and-missing-algorithmic-accountability-office",
       "start_sec": 6695.88,
       "summary": "Singh welcomes Introduction 1116's private right of action and Introduction 1101's reporting mechanism but says enforcement depends on definitions, evaluator independence, and court access; he notes the City Council tasked the administration to build the Office of Algorithmic Accountability by June and says New Yorkers should not endure preventable harms.",
-      "title": "Ajit Singh analyzes Council AI bills and missing algorithmic accountability office",
+      "title": "Ajeet Singh analyzes Council AI bills and missing algorithmic accountability office",
       "type": "TESTIMONY",
       "utterances": [
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6695.88,
           "text": "I welcomed a few of the Council's recent legislative proposals."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6699.28,
           "text": "Introduction 1116 would establish a private right of action against AI developers when foreseeable third-party misuse caused this harm."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6706.68,
           "text": "However, the effectiveness of such measure depends on how the law defines these safeguards, who evaluates those"
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6712.38,
           "text": "safeguards and whether New Yorkers can realistically access the courts."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6716.68,
           "text": "Although this can provide a formal mechanism for redress, the fact that individuals would bear the financial and evidentiary burdens means that in practice it'd be out of reach for the most vulnerable to technological exploitation."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6730.48,
           "text": "For intro 1101, it would enable New Yorkers to report when individuals and groups violate AI-related laws directly to the Department of Consumer and Worker Protections, driving investigations."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Council Staff",
           "t_sec": 6740.28,
           "text": "Your time has expired."
         },
@@ -6640,27 +6640,27 @@
           "text": "If you could please just conclude."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6745.68,
           "text": "Sure."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6746.38,
           "text": "I would just note that the City Council tasked this administration to build the Office of Algorithmic Accountability by June of this last year."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6753.58,
           "text": "And so once again,"
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6755.18,
           "text": "New Yorkers should not have to endure what our elected officials have the power to prevent."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 6759.28,
           "text": "Thank you so much."
         },
@@ -6679,10 +6679,10 @@
     {
       "end_sec": 6868.364,
       "id": "096",
-      "slug": "chaudhry-hassan-mahmood-describes-ai-deployed-inside-city-emergency-dispatch",
+      "slug": "chowdhury-hasan-mahmud-describes-ai-deployed-inside-city-emergency-dispatch",
       "start_sec": 6762.38,
-      "summary": "Department of Enterprise Technology employee Chaudhry Hassan Mahmood says AI tools are deployed by private contractors on FireCAD and EMSCAD emergency dispatch with PII and PHI, without AI governance policy, civil service review, or public disclosure, and asks for a public AI tool registry, FOIL-able records, controller audits, civil service sign-off, and whistleblower protections.",
-      "title": "Chaudhry Hassan Mahmood describes AI deployed inside city emergency dispatch",
+      "summary": "Department of Enterprise Technology employee Chowdhury Hasan Mahmud says AI tools are deployed by private contractors on FireCAD and EMSCAD emergency dispatch with PII and PHI, without AI governance policy, civil service review, or public disclosure, and asks for a public AI tool registry, FOIL-able records, controller audits, civil service sign-off, and whistleblower protections.",
+      "title": "Chowdhury Hasan Mahmud describes AI deployed inside city emergency dispatch",
       "type": "TESTIMONY",
       "utterances": [
         {
@@ -6691,102 +6691,102 @@
           "text": "Chaudhry Hassan Mahmood, you may begin."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6769.064,
           "text": "Thank you."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6769.364,
           "text": "Good morning, Chair and member of the committee."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6772.364,
           "text": "My name is Chaudhry Mahmood."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6773.964,
           "text": "I am a permanent employee of the Department Bureau of Enterprise Technology at 12 weeks of service."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6779.964,
           "text": "On October 8, the Council held a landmark hearing on AI risk."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6783.664,
           "text": "I am here to tell you the risk that like inside the city agency right now, not in the theory, but not in the practice."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6790.964,
           "text": "In FTNY BET, artificial intelligence tools are being deployed by the private contractors on emergency dispatch system call centers with PAI and PHI involved."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6800.464,
           "text": "Both the candidate aided dispatch system, which is FireCAD, EMSCAD, with no AI governance policy, no civil servant review or public disclosure."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6809.364,
           "text": "These are the systems that route fire engines, ambulances, they contain 911 call data, EMS patient medical records and fire marshal investigative information."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6819.064,
           "text": "So I know there is because there is by the 5th of October, third party validation, workspace impact reporting, whistleblower protection, all of them apply directly to what's happening to the FDN right now."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6831.464,
           "text": "I am asking the committee to require city agency to publish a public AI tool registry, FOIL, ABLE, and"
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6840.864,
           "text": "controller audited mandated civil service sign-off before any AI tool being used with PII, PHI, or public safety data."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6848.864,
           "text": "They extend the whistleblower protection, as Kim also said."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6853.164,
           "text": "Explicitly AI governance disclosure."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6855.764,
           "text": "So I"
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6856.464,
           "text": "I have written full testimony, which I'm going to submit after this."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6860.264,
           "text": "I am available to brief staff confidentially if it's required."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6863.964,
           "text": "The risk is not coming for sure."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6865.664,
           "text": "It is already inside the building."
         },
         {
-          "speaker": "Member of the Public - Chaudhry Hassan Mahmood",
+          "speaker": "Member of the Public - Chowdhury Hasan Mahmud",
           "t_sec": 6866.964,
           "text": "Thank you."
         }
@@ -6977,7 +6977,7 @@
   "summary": [
     "Committee on Technology held an oversight hearing continuing discussion of artificial intelligence risks, featuring testimony from SpaceX/XAI's Gabriela Castillo-Madrid and whistleblower Devin Kim.",
     "Council members questioned SpaceX/XAI about safety staffing, third-party validation, sexualized deepfakes, medical data, liability, and whistleblower retaliation.",
-    "Public witnesses and attorney Ella Jung urged independent audits, whistleblower protections, and stronger AI oversight; the hearing ended with calls for continued legislation."
+    "Public witnesses and attorney Qiaojing Ella Zheng urged independent audits, whistleblower protections, and stronger AI oversight; the hearing ended with calls for continued legislation."
   ],
   "tags": [
     "HEARING"

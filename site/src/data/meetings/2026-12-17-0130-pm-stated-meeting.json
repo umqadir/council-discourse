@@ -102,7 +102,7 @@
       "type": "PROCEDURE",
       "utterances": [
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Council Staff",
           "t_sec": 118.008,
           "text": "Please join us for the Pledge of Allegiance."
         }
@@ -148,7 +148,7 @@
           "text": "Thanks."
         },
         {
-          "speaker": "Harvey D. Epstein",
+          "speaker": "Chris Banks",
           "t_sec": 156.268,
           "text": "Yeah."
         },
@@ -168,7 +168,7 @@
           "text": "Kaban."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Tiffany L. Cab\u00e1n",
           "t_sec": 167.168,
           "text": "Present."
         },
@@ -178,7 +178,7 @@
           "text": "Della Rosa."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Carmen N. De La Rosa",
           "t_sec": 170.868,
           "text": "Here."
         },
@@ -193,7 +193,7 @@
           "text": "Encarnaci\u00f3n."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Elsie Encarnaci\u00f3n",
           "t_sec": 177.268,
           "text": "Presentes."
         },
@@ -213,7 +213,7 @@
           "text": "Farias."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Amanda C. Far\u00edas",
           "t_sec": 183.468,
           "text": "Present."
         },
@@ -223,7 +223,7 @@
           "text": "Felder."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Simcha Felder",
           "t_sec": 186.168,
           "text": "Here."
         },
@@ -238,7 +238,7 @@
           "text": "Felice."
         },
         {
-          "speaker": "Harvey D. Epstein",
+          "speaker": "Oswald J. Feliz",
           "t_sec": 189.968,
           "text": "Here."
         },
@@ -253,7 +253,7 @@
           "text": "Gutierrez."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Jennifer Guti\u00e9rrez",
           "t_sec": 198.564,
           "text": "Presente."
         },
@@ -263,7 +263,7 @@
           "text": "Hanif."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Shahana K. Hanif",
           "t_sec": 200.664,
           "text": "Here."
         },
@@ -273,7 +273,7 @@
           "text": "Hankerson."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Ty Hankerson",
           "t_sec": 202.864,
           "text": "Here."
         },
@@ -288,7 +288,7 @@
           "text": "Hudson."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Crystal Hudson",
           "t_sec": 208.364,
           "text": "Present."
         },
@@ -298,7 +298,7 @@
           "text": "Joseph."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Rita C. Joseph",
           "t_sec": 211.264,
           "text": "Present."
         },
@@ -308,7 +308,7 @@
           "text": "Krishna."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Shekar Krishnan",
           "t_sec": 215.464,
           "text": "Here."
         },
@@ -318,7 +318,7 @@
           "text": "Lee."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Linda Lee",
           "t_sec": 218.164,
           "text": "Here."
         },
@@ -328,7 +328,7 @@
           "text": "Lewis."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Farah N. Louis",
           "t_sec": 220.964,
           "text": "Present."
         },
@@ -338,7 +338,7 @@
           "text": "Maloney."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Virginia Maloney",
           "t_sec": 224.164,
           "text": "Present."
         },
@@ -348,7 +348,7 @@
           "text": "Marte."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Christopher Marte",
           "t_sec": 226.864,
           "text": "Present."
         },
@@ -388,7 +388,7 @@
           "text": "O'Shea."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Chi A. Oss\u00e9",
           "t_sec": 247.776,
           "text": "I'm here."
         },
@@ -448,7 +448,7 @@
           "text": "Justin Sanchez."
         },
         {
-          "speaker": "Yusef Salaam",
+          "speaker": "Justin E. Sanchez",
           "t_sec": 284.572,
           "text": "Spreading Utah joy."
         },
@@ -610,7 +610,7 @@
           "text": "Santo Suoso."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Kayla Santosuosso",
           "t_sec": 444.648,
           "text": "Here."
         },
@@ -620,7 +620,7 @@
           "text": "Ariola."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Joann Ariola",
           "t_sec": 448.748,
           "text": "Present."
         },
@@ -630,7 +630,7 @@
           "text": "Dinnowitz."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Eric Dinowitz",
           "t_sec": 455.248,
           "text": "Here."
         },
@@ -640,7 +640,7 @@
           "text": "Moreno."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Frank Morano",
           "t_sec": 465.248,
           "text": "Here."
         },
@@ -655,7 +655,7 @@
           "text": "Shulman."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Lynn C. Schulman",
           "t_sec": 473.688,
           "text": "Here."
         },
@@ -665,7 +665,7 @@
           "text": "Stevens."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Althea V. Stevens",
           "t_sec": 477.388,
           "text": "Still here."
         },
@@ -675,7 +675,7 @@
           "text": "Thomas Henry."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Shanel Thomas-Henry",
           "t_sec": 481.788,
           "text": "Present."
         },
@@ -685,7 +685,7 @@
           "text": "Ung."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Sandra Ung",
           "t_sec": 485.088,
           "text": "Present."
         },
@@ -695,7 +695,7 @@
           "text": "Vernikoff."
         },
         {
-          "speaker": "Nantasha M. Williams",
+          "speaker": "Inna Vernikov",
           "t_sec": 487.988,
           "text": "Here."
         },
@@ -715,7 +715,7 @@
           "text": "Wilson."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Carl Wilson",
           "t_sec": 499.088,
           "text": "Present."
         },
@@ -725,7 +725,7 @@
           "text": "One."
         },
         {
-          "speaker": "Nantasha M. Williams",
+          "speaker": "Julie Won",
           "t_sec": 502.488,
           "text": "Here."
         },
@@ -735,7 +735,7 @@
           "text": "Wong."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Phil Wong",
           "t_sec": 504.888,
           "text": "Here."
         },
@@ -745,7 +745,7 @@
           "text": "Shuang."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Susan Zhuang",
           "t_sec": 508.688,
           "text": "Here."
         },
@@ -1163,7 +1163,7 @@
           "text": "Okay, I'm making a motion to approve the minutes of in full."
         },
         {
-          "speaker": "Linda Lee",
+          "speaker": "Shaun Abreu",
           "t_sec": 970.232,
           "text": "On December 3rd, 2026."
         },
@@ -1183,7 +1183,7 @@
           "text": "I didn't realize."
         },
         {
-          "speaker": "Linda Lee",
+          "speaker": "Shaun Abreu",
           "t_sec": 974.332,
           "text": "And November 19th, 2026."
         },
@@ -1193,7 +1193,7 @@
           "text": "Yes, all of that."
         },
         {
-          "speaker": "Linda Lee",
+          "speaker": "Shaun Abreu",
           "t_sec": 978.132,
           "text": "To be adopted as printed."
         },
@@ -1219,7 +1219,7 @@
           "text": "Messages and papers from the mayor."
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Linda Lee",
           "t_sec": 981.732,
           "text": "Messages and papers from the mayor, yes."
         },
@@ -1229,7 +1229,7 @@
           "text": "No, no, no, no."
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Linda Lee",
           "t_sec": 984.532,
           "text": "Oh, no, sorry."
         },
@@ -1342,7 +1342,7 @@
           "text": "Alibol."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Shirley Aldebol",
           "t_sec": 1018.644,
           "text": "Bye."
         }
@@ -1378,7 +1378,7 @@
           "text": "Majority Leader, I ask unanimous consent to vote on all items on the general order calendar."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 1036.344,
           "text": "Granted."
         },
@@ -1414,7 +1414,7 @@
           "text": "Ariola."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Joann Ariola",
           "t_sec": 1053.544,
           "text": "I vote aye."
         },
@@ -1424,7 +1424,7 @@
           "text": "Aviles."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Alexa Avil\u00e9s",
           "t_sec": 1056.844,
           "text": "Aye."
         },
@@ -1434,7 +1434,7 @@
           "text": "Banks."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Chris Banks",
           "t_sec": 1059.444,
           "text": "Aye."
         },
@@ -1444,7 +1444,7 @@
           "text": "Brewer."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Gale A. Brewer",
           "t_sec": 1061.144,
           "text": "Yes."
         },
@@ -1454,7 +1454,7 @@
           "text": "Brooks Powers."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Selvena N. Brooks-Powers",
           "t_sec": 1063.944,
           "text": "I vote aye."
         },
@@ -1464,7 +1464,7 @@
           "text": "Caban."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Tiffany L. Cab\u00e1n",
           "t_sec": 1066.644,
           "text": "Aye."
         },
@@ -1474,7 +1474,7 @@
           "text": "De La Rosa."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Carmen N. De La Rosa",
           "t_sec": 1068.744,
           "text": "Aye."
         },
@@ -1484,7 +1484,7 @@
           "text": "Dinowitz."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Eric Dinowitz",
           "t_sec": 1071.844,
           "text": "Aye."
         },
@@ -1494,7 +1494,7 @@
           "text": "Encarnaci\u00f3n."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Elsie Encarnaci\u00f3n",
           "t_sec": 1074.444,
           "text": "Aye."
         },
@@ -1504,7 +1504,7 @@
           "text": "Epstein."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Harvey D. Epstein",
           "t_sec": 1078.244,
           "text": "Aye."
         },
@@ -1514,7 +1514,7 @@
           "text": "Farias."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Amanda C. Far\u00edas",
           "t_sec": 1080.344,
           "text": "Aye, vote aye."
         },
@@ -1524,7 +1524,7 @@
           "text": "Felder."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Simcha Felder",
           "t_sec": 1083.544,
           "text": "Aye."
         },
@@ -1534,7 +1534,7 @@
           "text": "Feliz."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Oswald J. Feliz",
           "t_sec": 1085.944,
           "text": "Aye on all."
         },
@@ -1544,7 +1544,7 @@
           "text": "Gutierrez."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Jennifer Guti\u00e9rrez",
           "t_sec": 1089.344,
           "text": "Aye."
         },
@@ -1554,7 +1554,7 @@
           "text": "Hanif."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Shahana K. Hanif",
           "t_sec": 1091.544,
           "text": "Aye."
         },
@@ -1564,7 +1564,7 @@
           "text": "Hankerson."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Ty Hankerson",
           "t_sec": 1094.244,
           "text": "Aye."
         },
@@ -1579,7 +1579,7 @@
           "text": "Hudson."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Crystal Hudson",
           "t_sec": 1099.5,
           "text": "Aye."
         },
@@ -1599,7 +1599,7 @@
           "text": "Krishnan."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Shekar Krishnan",
           "t_sec": 1106.2,
           "text": "Aye."
         },
@@ -1609,7 +1609,7 @@
           "text": "Lee."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Linda Lee",
           "t_sec": 1108.1,
           "text": "Aye."
         },
@@ -1619,7 +1619,7 @@
           "text": "Lewis."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Farah N. Louis",
           "t_sec": 1110.7,
           "text": "Aye."
         },
@@ -1629,7 +1629,7 @@
           "text": "Maloney."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Virginia Maloney",
           "t_sec": 1113.4,
           "text": "Aye."
         },
@@ -1639,7 +1639,7 @@
           "text": "Marte."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Christopher Marte",
           "t_sec": 1116.2,
           "text": "Aye."
         },
@@ -1654,7 +1654,7 @@
           "text": "Morano."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Frank Morano",
           "t_sec": 1123.0,
           "text": "Aye."
         },
@@ -1664,7 +1664,7 @@
           "text": "Narcisse."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Mercedes Narcisse",
           "t_sec": 1126.0,
           "text": "Aye."
         },
@@ -1674,7 +1674,7 @@
           "text": "Nurse."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Sandy Nurse",
           "t_sec": 1129.1,
           "text": "I vote aye."
         },
@@ -1684,7 +1684,7 @@
           "text": "Osei."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Chi A. Oss\u00e9",
           "t_sec": 1131.8,
           "text": "I vote aye."
         },
@@ -1694,7 +1694,7 @@
           "text": "Palladino."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Vickie Paladino",
           "t_sec": 1135.6,
           "text": "Aye."
         }
@@ -1720,7 +1720,7 @@
           "text": "I am permission to vote on all general orders items."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 1144.536,
           "text": "Granted."
         },
@@ -1766,7 +1766,7 @@
           "text": "Salaam."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Yusef Salaam",
           "t_sec": 1160.336,
           "text": "I vote aye."
         },
@@ -1776,7 +1776,7 @@
           "text": "Justin Sanchez."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Justin E. Sanchez",
           "t_sec": 1165.136,
           "text": "Aye."
         },
@@ -1791,7 +1791,7 @@
           "text": "Santos-Wosso."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Kayla Santosuosso",
           "t_sec": 1171.036,
           "text": "Aye."
         },
@@ -1801,7 +1801,7 @@
           "text": "Shulman."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Lynn C. Schulman",
           "t_sec": 1173.736,
           "text": "Aye."
         },
@@ -1811,7 +1811,7 @@
           "text": "Stevens."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Althea V. Stevens",
           "t_sec": 1176.836,
           "text": "Aye."
         },
@@ -1821,7 +1821,7 @@
           "text": "Thomas Henry."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Shanel Thomas-Henry",
           "t_sec": 1179.936,
           "text": "Aye."
         },
@@ -1831,7 +1831,7 @@
           "text": "Ung."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Sandra Ung",
           "t_sec": 1183.036,
           "text": "Aye."
         },
@@ -1851,7 +1851,7 @@
           "text": "Williams."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Nantasha M. Williams",
           "t_sec": 1199.176,
           "text": "How about I?"
         },
@@ -1861,7 +1861,7 @@
           "text": "Wilson."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Carl Wilson",
           "t_sec": 1202.876,
           "text": "I."
         },
@@ -1871,7 +1871,7 @@
           "text": "One."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Julie Won",
           "t_sec": 1206.376,
           "text": "I."
         },
@@ -1881,7 +1881,7 @@
           "text": "Wong."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Phil Wong",
           "t_sec": 1208.976,
           "text": "I vote aye."
         },
@@ -1891,7 +1891,7 @@
           "text": "Zhuang."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Susan Zhuang",
           "t_sec": 1212.776,
           "text": "Aye."
         }
@@ -1900,34 +1900,34 @@
     {
       "end_sec": 1242.556,
       "id": "017",
-      "slug": "council-member-requests-unanimous-consent-and-votes-no-on-m-102-m-103-intro-518a-and-reso-665a",
+      "slug": "council-member-david-carr-requests-unanimous-consent-and-votes-no-on-m-102-m-103-intro-518a-and",
       "start_sec": 1216.576,
-      "summary": "A Council Member requests unanimous consent to vote on all general order calendar items, resolutions, and call-ups. They state they will vote no on M-102 and M-103 with accompanying resolutions 790 and 791, Intro 518A, and Reso 665A, and aye on the rest.",
-      "title": "Council Member requests unanimous consent and votes no on M-102, M-103, Intro 518A, and Reso 665A",
+      "summary": "Council Member David Carr requests unanimous consent to vote on all general order calendar items, resolutions, and call-ups. Carr will vote no on M-102 and M-103 with accompanying resolutions 790 and 791, Intro 518A, and Reso 665A, and aye on the rest.",
+      "title": "Council Member David Carr requests unanimous consent and votes no on M-102, M-103, Intro 518A, and Reso 665A",
       "type": "REMARKS",
       "utterances": [
         {
-          "speaker": "UNKNOWN",
+          "speaker": "David M. Carr",
           "t_sec": 1216.576,
           "text": "Majority Leader, I request unanimous consent to vote on all general order calendar items, resolutions, and call-ups."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 1223.576,
           "text": "Granted."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "David M. Carr",
           "t_sec": 1224.176,
           "text": "Thank you."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "David M. Carr",
           "t_sec": 1225.176,
           "text": "I'll be voting no on M-102 and 103 with the accompanying resolution 790 and 91, and introduction 518A and reso 665A."
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "David M. Carr",
           "t_sec": 1237.176,
           "text": "Aye on the rest."
         }
@@ -1948,7 +1948,7 @@
           "text": "I vote aye."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "UNKNOWN",
           "t_sec": 1243.056,
           "text": "I vote aye."
         },
@@ -5101,7 +5101,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 4511.144,
           "text": "Permission granted."
         },
@@ -5157,7 +5157,7 @@
           "text": "Ariola."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 4579.14,
           "text": "Please keep it down in the chambers."
         },
@@ -5213,7 +5213,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 4615.396,
           "text": "Permission granted."
         },
@@ -5334,7 +5334,7 @@
           "text": "He is very nice and very knowledgeable."
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Shaun Abreu",
           "t_sec": 4714.884,
           "text": "Can you please start the clock?"
         },
@@ -5375,7 +5375,7 @@
           "text": "Permission to explain my vote."
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Shaun Abreu",
           "t_sec": 4724.884,
           "text": "Permission granted."
         },
@@ -5501,7 +5501,7 @@
           "text": "Come on."
         },
         {
-          "speaker": "Carmen N. De La Rosa",
+          "speaker": "Tiffany L. Cab\u00e1n",
           "t_sec": 4842.636,
           "text": "I don't know."
         },
@@ -5527,7 +5527,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 4847.836,
           "text": "Permission granted."
         },
@@ -5664,7 +5664,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Shaun Abreu",
           "t_sec": 4944.076,
           "text": "Permission granted."
         },
@@ -5801,7 +5801,7 @@
           "text": "And I'd like to request permission to explain my vote."
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Shaun Abreu",
           "t_sec": 5048.86,
           "text": "Permission granted."
         },
@@ -5923,7 +5923,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 5148.78,
           "text": "Permission granted."
         },
@@ -6060,7 +6060,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Shaun Abreu",
           "t_sec": 5220.848,
           "text": "Permission granted."
         },
@@ -6146,7 +6146,7 @@
           "text": "Thank you."
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Council Staff",
           "t_sec": 5286.948,
           "text": "Hanif."
         }
@@ -6167,7 +6167,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Shaun Abreu",
           "t_sec": 5289.048,
           "text": "Permission granted."
         },
@@ -6243,12 +6243,12 @@
           "text": "I vote aye on all and I abstain on M102."
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Council Staff",
           "t_sec": 5372.528,
           "text": "Thanks."
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Council Staff",
           "t_sec": 5376.128,
           "text": "Hudson."
         }
@@ -6269,7 +6269,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Julie Menin",
+          "speaker": "Shaun Abreu",
           "t_sec": 5378.328,
           "text": "Permission granted."
         },
@@ -6406,7 +6406,7 @@
           "text": "On that note, permission to explain my vote."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 5502.352,
           "text": "Permission granted."
         },
@@ -6563,7 +6563,7 @@
           "text": "And can I have permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 5607.864,
           "text": "Permission granted."
         },
@@ -6662,10 +6662,10 @@
     {
       "end_sec": 5703.48,
       "id": "084",
-      "slug": "roll-call-continues-lewis-called",
+      "slug": "roll-call-continues-louis-called-2",
       "start_sec": 5691.136,
       "summary": "The clerk continues the roll call and calls on Council Member Farah Louis.",
-      "title": "Roll call continues; Lewis called",
+      "title": "Roll call continues; Louis called",
       "type": "ROLL_CALL",
       "utterances": [
         {
@@ -6679,12 +6679,12 @@
           "text": "Councilmember."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Linda Lee",
           "t_sec": 5697.48,
           "text": "Oh, did I know?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Linda Lee",
           "t_sec": 5698.48,
           "text": "I don't know."
         },
@@ -6715,7 +6715,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 5704.78,
           "text": "Permission granted."
         },
@@ -6797,7 +6797,7 @@
           "text": "Permission to explain my vote."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 5761.204,
           "text": "Permission granted."
         },
@@ -6894,7 +6894,7 @@
           "text": "Yes, may I explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 5822.604,
           "text": "Permission granted."
         },
@@ -7036,7 +7036,7 @@
           "text": "Permission to extend my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 5919.392,
           "text": "Permission granted."
         },
@@ -7056,12 +7056,12 @@
           "text": "Sorry."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 5929.692,
           "text": "You could start her time over again."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 5931.892,
           "text": "Thank you."
         },
@@ -7193,7 +7193,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6059.136,
           "text": "Absolutely."
         },
@@ -7310,7 +7310,7 @@
           "text": "Permission to explain my vote."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6138.1,
           "text": "Permission granted."
         },
@@ -7387,7 +7387,7 @@
           "text": "I'd like permission to explain my vote."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6222.776,
           "text": "Please, please keep it down in the chambers."
         },
@@ -7492,7 +7492,7 @@
           "text": "I have nothing in common with him."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6341.5,
           "text": "Keep it quiet in the gallery, please."
         },
@@ -7527,32 +7527,32 @@
           "text": "M103, Reso 791, Intro 518A, and Reso 665."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6388.96,
           "text": "Sorry, who made that sound?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6391.36,
           "text": "Was that a sneeze?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6393.36,
           "text": "All right, that's okay."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6394.56,
           "text": "My apologies."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6396.36,
           "text": "God bless you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6397.26,
           "text": "Sorry about that."
         },
@@ -7562,7 +7562,7 @@
           "text": "If you sneeze, God bless you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6403.66,
           "text": "Please let the councilor finish."
         },
@@ -7654,7 +7654,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Justin E. Sanchez",
+          "speaker": "Shaun Abreu",
           "t_sec": 6431.72,
           "text": "Permission granted."
         },
@@ -7746,7 +7746,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6508.148,
           "text": "Permission granted."
         },
@@ -7888,7 +7888,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6630.232,
           "text": "Permission granted."
         },
@@ -8010,7 +8010,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6714.52,
           "text": "Permission granted."
         },
@@ -8087,7 +8087,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Shaun Abreu",
           "t_sec": 6752.532,
           "text": "Permission granted."
         },
@@ -8264,7 +8264,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "UNKNOWN",
+          "speaker": "Shaun Abreu",
           "t_sec": 6919.684,
           "text": "Permission granted."
         },
@@ -8329,22 +8329,22 @@
           "text": "Thank you so much for your service."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6985.984,
           "text": "I just want to send a friendly reminder to all our colleagues that during your vote, speak on matters related to what we're voting on today."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6992.584,
           "text": "If you want to speak about..."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6993.476,
           "text": "Other matters, please do that during general discussion."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 6995.476,
           "text": "Thank you."
         },
@@ -8396,7 +8396,7 @@
           "text": "Permission to explain my vote?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7007.876,
           "text": "Permission granted."
         },
@@ -8644,77 +8644,77 @@
       "id": "114",
       "slug": "general-orders-calendar-adopted-with-vote-tallies",
       "start_sec": 7267.476,
-      "summary": "The clerk announces that all items on the general orders calendar are adopted, with specific tallies for Intro 518A (41-8), M102 and Reso 790 (34-8-7), M103 and Reso 791 (42-6-1), and Intro 1227 (48-0-1).",
+      "summary": "Majority Leader Shaun Abreu announces that all items on the general orders calendar are adopted, with specific tallies for Intro 518A (41-8), M102 and Reso 790 (34-8-7), M103 and Reso 791 (42-6-1), and Intro 1227 (48-0-1).",
       "title": "General orders calendar adopted with vote tallies",
       "type": "VOTE_OUTCOME",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7267.476,
           "text": "All items on today's general order calendar are adopted by a vote of 49 in the affirmative, 0 in the negative, and 0 abstentions,"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7275.676,
           "text": "with the exception of Intro 518A, which was adopted by a vote of 41 in the affirmative, 8 in the negative, and 0 abstentions, and M102."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7286.676,
           "text": "Congratulations."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7288.276,
           "text": "An M102 and Reso 790, which was adopted by a vote of 34 in the affirmative, 8 in the negative, and 7 abstentions."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7297.076,
           "text": "An M103 and Reso 791, which was adopted by a vote of 42 in the affirmative, 6 in the negative, and 1 abstention."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7306.676,
           "text": "An Intro 1227, which was adopted by a vote of 48 in the affirmative, 0 in the negative, and 1 abstention."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7315.976,
           "text": "Congratulations to all."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7325.088,
           "text": "Please keep it down."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7326.088,
           "text": "Please keep it down."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7327.688,
           "text": "Thank you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7328.288,
           "text": "Thank you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7329.388,
           "text": "I understand the excitement."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7330.788,
           "text": "Thank you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7331.188,
           "text": "We have to proceed."
         }
@@ -8725,17 +8725,17 @@
       "id": "115",
       "slug": "introduction-and-reading-of-bills",
       "start_sec": 7332.688,
-      "summary": "The clerk moves to introduction and reading of bills. Speaker Menin states all bills have been referred to committee as indicated on the agenda.",
+      "summary": "Majority Leader Abreu moves to introduction and reading of bills. Speaker Menin states all bills have been referred to committee as indicated on the agenda.",
       "title": "Introduction and reading of bills",
       "type": "PROCEDURE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7332.688,
           "text": "Introduction and reading of bills."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7336.588,
           "text": "Madam Speaker."
         },
@@ -8745,7 +8745,7 @@
           "text": "All bills have been referred to committee as indicated on today's agenda."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7345.788,
           "text": "Thank you."
         }
@@ -8756,12 +8756,12 @@
       "id": "116",
       "slug": "discussion-of-resolutions",
       "start_sec": 7346.188,
-      "summary": "The clerk moves into discussion of resolutions. Council Member Zhuang clarifies she is signed up for general discussion, not resolutions.",
+      "summary": "Majority Leader Abreu moves into discussion of resolutions. Council Member Zhuang clarifies she is signed up for general discussion, not resolutions.",
       "title": "Discussion of resolutions",
       "type": "PROCEDURE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7346.188,
           "text": "We will now move into discussion of resolutions, beginning with Councilmember Zhuang, who I believe is the only person we have signed up to discuss resolutions."
         },
@@ -8776,42 +8776,42 @@
           "text": "It's general discussion."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7358.788,
           "text": "That's okay."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7360.088,
           "text": "So I have you on general discussion too."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7361.588,
           "text": "Sounds good."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7362.088,
           "text": "So I'll go right into anyone else would like to speak during for resolutions."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7366.888,
           "text": "All right."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7369.188,
           "text": "We will now have a voice vote on today's resolutions."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7372.388,
           "text": "If you wish to vote against or abstain from any of today's resolutions, please notify the Legislative Documents Unit by email or by approaching the dais."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7381.088,
           "text": "I'll now read today's resolutions into the record."
         }
@@ -8827,17 +8827,17 @@
       "type": "VOICE_VOTE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7384.388,
           "text": "Resolution 55B calls on the New York State Legislature to pass and the governor to sign Senate Bill 2220 and Assembly Bill 5232, which would allow municipalities and localities that have a senior citizen rent increase"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7399.5,
           "text": "Exemption program to establish an automatic enrollment program for eligible seniors to be automatically enrolled or automatically re-enrolled in the program."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7408.0,
           "text": "All those in favor say aye."
         },
@@ -8847,17 +8847,17 @@
           "text": "Aye."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7410.6,
           "text": "All opposed say nay."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7412.4,
           "text": "Any abstentions?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7413.8,
           "text": "The ayes have it."
         }
@@ -8873,12 +8873,12 @@
       "type": "VOICE_VOTE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7414.9,
           "text": "Resolution 164A celebrates the holiday of Kwanzaa in the city of New York and honors the significant role of African Americans in the multicultural fabric of New York City communities."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7425.5,
           "text": "All those in favor say aye."
         },
@@ -8888,17 +8888,17 @@
           "text": "Aye."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7428.0,
           "text": "All opposed say nay."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7430.0,
           "text": "Any abstentions?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7431.2,
           "text": "The ayes have it."
         }
@@ -8914,17 +8914,17 @@
       "type": "VOICE_VOTE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7432.7,
           "text": "Resolution 470A calls on the New York State Legislature to pass and the governor to sign Senate Bill 3563"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7440.0,
           "text": "and Assembly Bill 10927 to permit other qualifying members of a household to qualify for the disability rent increase exemption."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7449.8,
           "text": "All those in favor say aye."
         },
@@ -8934,17 +8934,17 @@
           "text": "Aye."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7452.4,
           "text": "All opposed say nay."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7454.3,
           "text": "Any abstentions?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7455.8,
           "text": "The ayes have it."
         }
@@ -8960,32 +8960,32 @@
       "type": "VOICE_VOTE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7456.8,
           "text": "Resolution 512A calls upon the New York State Legislature to pass and the governor to sign Senate Bill 4252 and Assembly Bill 10721 to provide for a continuation of senior citizen rent increase exemption or..."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7472.5,
           "text": "Disability rent increase exemption benefits after a period of ineligibility due to a head of household's temporary increase in income."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7480.4,
           "text": "All those in favor say aye."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7482.7,
           "text": "All opposed say nay."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7484.3,
           "text": "Any abstentions?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7485.568,
           "text": "The ayes have it."
         }
@@ -9001,32 +9001,32 @@
       "type": "VOICE_VOTE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7486.668,
           "text": "Resolution 610A calls on the New York State Legislature to pass and the governor to sign legislation authorizing the city of New York to provide a full exemption from"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7496.968,
           "text": "real property taxation to homeowners eligible for the senior citizen homeowners exemption and whose household's only source of income is Social Security."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7506.068,
           "text": "All those in favor say aye."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7508.468,
           "text": "All opposed say nay."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7510.368,
           "text": "Any abstentions?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7511.668,
           "text": "The ayes have it."
         }
@@ -9042,27 +9042,27 @@
       "type": "VOICE_VOTE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7512.768,
           "text": "Resolution 665A calls on the United States federal government to ratify the Convention on the Rights of Persons with Disabilities and to sign and ratify its optional protocol in recognition of the Convention's 20th anniversary."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7527.268,
           "text": "All those in favor say aye."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7529.668,
           "text": "All opposed say nay."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7531.568,
           "text": "Any abstentions?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7533.068,
           "text": "The ayes have it."
         }
@@ -9078,27 +9078,27 @@
       "type": "VOICE_VOTE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7533.968,
           "text": "Resolution 721 honors the life, legacy, and enduring contributions of Becky Ogle to the disability rights movement and the advancement of accessibility, inclusion, and equal opportunity in the city of New York."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7547.068,
           "text": "All those in favor say aye."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7549.468,
           "text": "All opposed say nay."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7551.468,
           "text": "Any abstentions?"
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7552.868,
           "text": "The ayes have it."
         }
@@ -9109,27 +9109,27 @@
       "id": "124",
       "slug": "general-discussion-begins-with-13-speakers",
       "start_sec": 7554.468,
-      "summary": "The clerk announces the Council will move into general discussion with 13 speakers, beginning with Council Member Pierina Ana Sanchez.",
+      "summary": "Majority Leader Abreu announces the Council will move into general discussion with 13 speakers, beginning with Council Member Pierina Ana Sanchez.",
       "title": "General discussion begins with 13 speakers",
       "type": "PROCEDURE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7554.468,
           "text": "We will now move into general discussion, and we have 13 speakers."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7559.268,
           "text": "We'll first begin with Councilmember Pierina-Ana-Sanchez, followed by Zhuang."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7565.832,
           "text": "And please try to keep it down in the gallery as you exit."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7568.332,
           "text": "Thank you so much."
         }
@@ -9407,7 +9407,7 @@
           "text": "Madam Speaker, I respectfully ask that this body join me in a moment of silence for Jackie Liang."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7813.464,
           "text": "Thank you."
         },
@@ -9417,7 +9417,7 @@
           "text": "Thank you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7816.364,
           "text": "Councilmember Brewer, followed by Hudson."
         }
@@ -9533,7 +9533,7 @@
           "text": "Thank you very much."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7955.832,
           "text": "Thank you, Councilmember."
         }
@@ -9544,27 +9544,27 @@
       "id": "129",
       "slug": "council-member-zhuang-re-recognized-for-moment-of-silence",
       "start_sec": 7956.732,
-      "summary": "The clerk re-recognizes Council Member Zhuang, who calls for a moment of silence for Jackie Liang.",
+      "summary": "Majority Leader Abreu re-recognizes Council Member Zhuang, who calls for a moment of silence for Jackie Liang.",
       "title": "Council Member Zhuang re-recognized for moment of silence",
       "type": "PROCEDURE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7956.732,
           "text": "I'd like to..."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7958.332,
           "text": "re-recognize Councilmember Zhuang."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7960.832,
           "text": "My apologies, I didn't hear what you were saying earlier towards the end."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7964.032,
           "text": "I believe you want to call for a moment of silence for Jackie Liang."
         },
@@ -9574,7 +9574,7 @@
           "text": "Thank you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 7978.932,
           "text": "Councilmember Hudson, followed by Gutierrez."
         }
@@ -9675,12 +9675,12 @@
           "text": "Thank you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8073.38,
           "text": "Thank you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8074.18,
           "text": "Councilmember Gutierrez, followed by Stevens."
         }
@@ -9826,7 +9826,7 @@
           "text": "Thank you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8202.56,
           "text": "Councilmember Wilson, followed by Maloney."
         }
@@ -9927,7 +9927,7 @@
           "text": "Thank you so much."
         },
         {
-          "speaker": "Elsie Encarnaci\u00f3n",
+          "speaker": "Shaun Abreu",
           "t_sec": 8326.544,
           "text": "Thank you, Councilmember Maloney, followed by Lewis."
         }
@@ -9983,7 +9983,7 @@
           "text": "Thank you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8391.896,
           "text": "Councilmember Lewis, followed by De La Rosa."
         }
@@ -10074,12 +10074,12 @@
           "text": "Thank you."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8502.46,
           "text": "Sounds."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8503.66,
           "text": "Councilor De La Rosa."
         }
@@ -10175,7 +10175,7 @@
           "text": "Thank you for your service to District 10, and I wish you the best of luck in your next endeavor."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8587.528,
           "text": "Councilmember Shulman, followed by Mealy."
         }
@@ -10271,12 +10271,12 @@
           "text": "And with that, I want to thank everyone and wish everybody a happy holiday."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8662.928,
           "text": "Councilmember Mealy, followed by Banks."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8667.828,
           "text": "Councilmember Banks."
         }
@@ -10387,7 +10387,7 @@
           "text": "Thank you so much."
         },
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8794.572,
           "text": "Thank you."
         }
@@ -10403,7 +10403,7 @@
       "type": "PROCEDURE",
       "utterances": [
         {
-          "speaker": "Council Staff",
+          "speaker": "Shaun Abreu",
           "t_sec": 8795.472,
           "text": "Seeing no one else signed up to speak for general discussion, I'll now call on Speaker Julie-Menin to close today's stated meeting."
         },
