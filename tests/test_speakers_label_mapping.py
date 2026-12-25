@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import json
 
+import pytest
+
 from pipeline.artifacts import read_json, read_jsonl
 from pipeline.models import Meeting
 from pipeline.speakers import (
@@ -402,3 +404,118 @@ def test_non_grounded_verification_applies_only_close_respellings(monkeypatch, t
         named, Meeting(meeting_key='m1', meeting_dir=tmp_path), base_url='https://openrouter.ai/api/v1', api_key='k')
     assert [row['speaker'] for row in named] == ['Member of the Public - John Lee', 'Member of the Public - Jane Doe']
     assert result['rejected_corrections'][0]['after'] == 'Member of the Public - Julie Menin'
+
+
+def test_naming_keeps_the_labels_two_incomplete_answers_cover(monkeypatch):
+    from pipeline import speakers as s
+    answers = {}
+    monkeypatch.setattr(s, 'generate_json', lambda _prompt, model, **_k: (
+        {'labels': [{'label': label, 'name': name} for label, name in answers[model].items()]}, {}))
+
+    def name_labels():
+        result, _meta = s._generate_label_mapping('p', ['A', 'B', 'C'], model='gemini-3.8-flash', base_url=None)
+        return {record['label']: record['speaker'] for record in s._extract_label_mapping_records(result)}
+
+    answers.update({'gemini-3.8-flash': {'A': 'Julie Menin'}, 'deepseek/deepseek-v4-pro': {'A': 'Julie Menin', 'B': 'Gale A. Brewer'}})
+    assert name_labels() == {'A': 'Julie Menin', 'B': 'Gale A. Brewer'}
+    answers['gemini-3.8-flash'] = {'C': 'Chi Osse'}
+    assert set(name_labels()) == {'A', 'B', 'C'}
+    # Next to nothing named is still a failure.
+    answers.update({'gemini-3.8-flash': {}, 'deepseek/deepseek-v4-pro': {'A': 'Julie Menin'}})
+    with pytest.raises(RuntimeError, match='incomplete'):
+        name_labels()
+
+
+def test_verification_ignores_corrections_citing_a_page_the_search_did_not_return(monkeypatch, tmp_path):
+    from pipeline import speakers as s
+    monkeypatch.setenv('COUNCIL_GROUNDED_VERIFICATION', '1')
+    monkeypatch.setattr(s, '_spelling_anchor_sets', lambda m: ([], [], {}))
+    monkeypatch.setattr(s, '_verification_candidates', lambda *a: [
+        {'id': 'v001', 'speaker': 'Member of the Public - Jann Doe', 'name': 'Jann Doe', 'role_org_hint': '', 'quote_snippet': ''}])
+    monkeypatch.setattr(s, 'generate_grounded_research', lambda *a, **k: (
+        {'text': 'x', 'sources': [{'title': 'transit.example', 'uri': 'https://vertexaisearch.cloud.google.com/redirect/abc'}]}, {}))
+    correction = {'id': 'v001', 'corrected_speaker': 'Member of the Public - Jane Doe', 'confidence': 'high'}
+    monkeypatch.setattr(s, 'generate_json', lambda *a, **k: ({'results': [dict(correction)]}, {}))
+    named = [{'speaker': 'Member of the Public - Jann Doe'}]
+    for urls in ([], ['https://made-up.example/jane'], ['https://vertexaisearch.cloud.google.com/redirect/zzz']):
+        correction['source_urls'] = urls
+        result, _usage = s._verify_non_roster_speakers(named, Meeting(meeting_key='m1', meeting_dir=tmp_path))
+        assert named[0]['speaker'] == 'Member of the Public - Jann Doe'
+        assert result['rejected_corrections'][0]['reason'] == 'source_not_retrieved'
+    correction['source_urls'] = ['https://www.transit.example/staff/jane']
+    s._verify_non_roster_speakers(named, Meeting(meeting_key='m1', meeting_dir=tmp_path))
+    assert named[0]['speaker'] == 'Member of the Public - Jane Doe'
+
+
+def test_range_overrides_rename_only_lines_inside_the_transcript_and_one_voice() -> None:
+    def renamed(labels: str, start, end) -> list[int]:
+        rows = [{'t0': float(i), 't1': i + 1.0, 'text': 'x', 'label': label} for i, label in enumerate(labels)]
+        overrides = _extract_label_range_overrides(
+            {'range_overrides': [{'start_index': start, 'end_index': end, 'name': 'Other Person'}]})
+        named = join_label_mappings(rows, [{'label': label, 'speaker': 'Someone'} for label in set(labels)], overrides)
+        return [i for i, row in enumerate(named) if row['speaker'] == 'Other Person']
+
+    assert renamed('A' * 10, 2, 3) == [2, 3]
+    assert renamed('ABABA', 1, 3) == [1, 2, 3]  # short mixed passage, as shown to the model
+    for start, end in ((-5, 1), (8, 99_999), (0, 10), (7, 3), ('0:12:03', '0:12:09')):
+        assert renamed('A' * 10, start, end) == [], (start, end)
+    # Over a whole exchange, only the voice that dominates it is renamed.
+    assert renamed('AAABAAACAAA', 0, 10) == [0, 1, 2, 4, 5, 6, 8, 9, 10]
+    assert renamed('ABCABCABCABC', 0, 11) == []
+
+
+def test_official_with_a_name_like_a_members_keeps_it(tmp_path, monkeypatch) -> None:
+    from pipeline import speakers as s
+    monkeypatch.setattr(s, 'current_roster', lambda _date: [{'name': 'Kevin C. Riley'}, {'name': 'Gale A. Brewer'}])
+    monkeypatch.setattr(s, 'roster_csv_for_prompt', lambda _date: '')
+    people = [
+        ('A', 'Kevin Reilly', 'Assistant Commissioner', 'NYC Department of Transportation'),
+        ('B', 'Gail Brewer', 'Council Member', ''),
+    ]
+    (tmp_path / 'utterances-labeled.jsonl').write_text(''.join(
+        json.dumps({'t0': i, 't1': i + 1, 'text': 'Thank you.', 'label': person[0]}) + '\n' for i, person in enumerate(people)))
+    monkeypatch.setattr(s, 'generate_json', lambda *a, **k: (
+        {'labels': [dict(zip(('label', 'name', 'role', 'org'), person)) for person in people]}, {}))
+
+    name_speakers_meeting(Meeting(meeting_key='m1', meeting_dir=tmp_path), write_runlog=False)
+
+    assert [row['speaker'] for row in read_jsonl(tmp_path / 'utterances-named.jsonl')] == ['Kevin Reilly', 'Gale A. Brewer']
+
+
+def test_unlabelled_speech_in_a_later_part_is_not_a_speaker() -> None:
+    from pipeline.speakers import _labels_in_order
+    rows = [{'t0': float(i), 't1': i + 1.0, 'text': 'x', 'label': label}
+            for i, label in enumerate(['UNKNOWN', 'UNKNOWN_part2', 'speaker_1_part2'])]
+    assert _labels_in_order(rows) == ['speaker_1_part2']
+    named = join_label_mappings(rows, [{'label': 'UNKNOWN_part2', 'speaker': 'Julie Menin'}])
+    assert [row['speaker'] for row in named] == ['UNKNOWN'] * 3
+
+
+def test_failed_verification_runs_again_without_repeating_the_naming_call(tmp_path, monkeypatch) -> None:
+    from pipeline import speakers as s
+    monkeypatch.setenv('COUNCIL_GROUNDED_VERIFICATION', '1')
+    monkeypatch.setattr(s, 'current_roster', lambda _date: [])
+    monkeypatch.setattr(s, 'roster_csv_for_prompt', lambda _date: '')
+    (tmp_path / 'utterances-labeled.jsonl').write_text('{"t0": 0, "t1": 1, "text": "My name is Jann Doe.", "label": "A"}\n')
+    url = 'https://transit.example/staff'
+    calls = []
+
+    def generate(prompt, **_kwargs):
+        if 'verifying noisy' in prompt:
+            return {'results': [{'id': 'v001', 'corrected_speaker': 'Member of the Public - Jane Doe',
+                                 'confidence': 'high', 'source_urls': [url]}]}, {}
+        calls.append('name')
+        return {'labels': [{'label': 'A', 'name': 'Jann Doe', 'role': 'public witness'}]}, {}
+
+    def research(*_args, **_kwargs):
+        calls.append('search')
+        if calls.count('search') == 1:
+            raise RuntimeError('search unavailable')
+        return {'text': 'x', 'sources': [{'title': 'transit.example', 'uri': url}]}, {}
+
+    monkeypatch.setattr(s, 'generate_json', generate)
+    monkeypatch.setattr(s, 'generate_grounded_research', research)
+    for _run in range(3):
+        name_speakers_meeting(Meeting(meeting_key='m1', meeting_dir=tmp_path), write_runlog=False)
+    assert calls == ['name', 'search', 'search']  # the third run finds nothing left to do
+    assert read_jsonl(tmp_path / 'utterances-named.jsonl')[0]['speaker'] == 'Member of the Public - Jane Doe'

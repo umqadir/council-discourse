@@ -7,6 +7,7 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 from typing import Any
+from urllib.parse import urlsplit
 
 from .config import grounded_verification_enabled
 from .artifacts import (
@@ -34,6 +35,9 @@ LABELS_PER_PROMPT = 40
 LABEL_SAMPLE_WINDOWS = 8
 LABEL_WINDOW_RADIUS = 3
 MAX_SAMPLE_LINE_CHARS = 220
+# The naming prompt shows dialogue in windows of this many utterances, so a
+# longer range override is the model's guess about lines it has not read.
+MAX_MIXED_VOICE_OVERRIDE = 2 * LABEL_WINDOW_RADIUS + 1
 INTRO_HINT_TERMS = ("MY NAME IS", "I'M ", "I AM ", "CALL THE", "PANEL", "FROM THE", "GO TO ZOOM")
 GENERIC_SPEAKERS = {"UNKNOWN", "Council Staff", "Member of the Public", "Speaker"}
 NAME_STOPWORDS = {
@@ -188,12 +192,13 @@ def _generate_label_mapping(prompt, labels, *, model, base_url, api_key=None, ap
     recover = model == "gemini-3.8-flash" and base_url is None
     kwargs = dict(temperature=0.1, thinking_level="low", base_url=base_url,
                   api_key=api_key, api_key_env=api_key_env, json_schema=LABEL_MAPPING_JSON_SCHEMA)
-    meta = {}
+    meta: dict[str, Any] = {}
+    first: Any = {}
     try:
-        result, meta = generate_json(prompt, model=model, **kwargs, **({"max_attempts": 1} if recover else {}))
-        if recover and not set(labels).issubset({r["label"] for r in _extract_label_mapping_records(result)}):
+        first, meta = generate_json(prompt, model=model, **kwargs, **({"max_attempts": 1} if recover else {}))
+        if recover and not set(labels) <= _covered_labels(first):
             raise RuntimeError("Naming response does not cover the requested labels")
-        return result, meta
+        return first, meta
     except (RuntimeError, OSError, httpx.HTTPError) as exc:
         if not recover:
             raise
@@ -201,12 +206,33 @@ def _generate_label_mapping(prompt, labels, *, model, base_url, api_key=None, ap
         recovery_kwargs = {**kwargs, "base_url": "https://openrouter.ai/api/v1",
                            "api_key": None, "api_key_env": "OPENROUTER_API_KEY"}
         result, recovery_meta = generate_json(prompt, model="deepseek/deepseek-v4-pro", **recovery_kwargs)
-        if not set(labels).issubset({r["label"] for r in _extract_label_mapping_records(result)}):
-            raise RuntimeError("Recovery naming response is incomplete")
+        if not set(labels) <= _covered_labels(result):
+            # Both answers are paid for: together they usually cover the
+            # labels, and the caller marks any still missing as UNKNOWN.
+            result = _merge_label_answers(first, result, labels)
+            if len(_covered_labels(result)) * 2 < len(labels):
+                raise RuntimeError("Recovery naming response is incomplete")
         combined = _combine_generation_attempts([failed_meta, recovery_meta])
         combined["fallback_from"] = model
         combined["fallback_reason"] = str(exc)[:300]
         return result, combined
+
+
+def _covered_labels(result: Any) -> set[str]:
+    return {record["label"] for record in _extract_label_mapping_records(result)}
+
+
+def _merge_label_answers(first: Any, recovery: Any, labels: list[str]) -> dict[str, Any]:
+    """The answer covering more of the labels (recovery on a tie), plus the other's labels it lacks."""
+    wanted = set(labels)
+    base, other = recovery, first
+    if len(_covered_labels(first) & wanted) > len(_covered_labels(recovery) & wanted):
+        base, other = first, recovery
+    records: dict[str, dict[str, Any]] = {}
+    for record in [*_extract_label_mapping_records(base), *_extract_label_mapping_records(other)]:
+        if record["label"] in wanted:
+            records.setdefault(record["label"], {**record, "confidence": record["confidence_label"]})
+    return {"labels": list(records.values()), "range_overrides": _extract_label_range_overrides(base)}
 
 
 def name_speakers_meeting(
@@ -229,6 +255,15 @@ def name_speakers_meeting(
     output = output_path or meeting.meeting_dir / "utterances-named.jsonl"
     meta_output = meta_path or meeting.meeting_dir / "name-speakers-meta.json"
     cached_meta = _cached_name_speakers_meta(output, meta_output)
+    if (
+        cached_meta is not None
+        and cached_meta.get("verification_error")
+        and verification_model is not None
+        and (verification_base_url is not None or grounded_verification_enabled())
+    ):
+        # Verification failed last time. Run it again; the paid naming answers
+        # come back from their chunk checkpoints.
+        cached_meta = None
     if cached_meta is not None:
         if write_runlog:
             append_gemini_runlog(
@@ -329,6 +364,7 @@ def name_speakers_meeting(
             base_url=verification_base_url,
             api_key=verification_api_key,
             api_key_env=verification_api_key_env,
+            outsiders=_outside_speakers([*mappings, *range_overrides]),
         )
         elapsed_total += float(verification_meta.get("elapsed_sec", 0))
         cost_total += float(verification_meta.get("estimated_cost_usd") or 0)
@@ -750,7 +786,10 @@ def _extract_label_range_overrides(result: dict[str, Any] | list[Any]) -> list[d
             continue
         start = item.get("start_index", item.get("start", item.get("from")))
         end = item.get("end_index", item.get("end", item.get("to", start)))
-        if start is None:
+        try:
+            start = int(start)
+            end = int(end) if end is not None else start
+        except (TypeError, ValueError):
             continue
         name = _clean_speaker(str(item.get("name") or item.get("speaker") or item.get("display_name") or "UNKNOWN"))
         role = " ".join(str(item.get("role") or "").split())
@@ -758,8 +797,8 @@ def _extract_label_range_overrides(result: dict[str, Any] | list[Any]) -> list[d
         confidence_raw = item.get("confidence", "medium")
         overrides.append(
             {
-                "start_index": int(start),
-                "end_index": int(end) if end is not None else int(start),
+                "start_index": start,
+                "end_index": end,
                 "name": name,
                 "speaker": _speaker_from_mapping(name, role),
                 "role": role,
@@ -779,8 +818,10 @@ def join_label_mappings(
 ) -> list[dict[str, Any]]:
     mapping_by_label = {str(item.get("label")): item for item in mappings if item.get("label")}
     named = []
+    source_labels = []
     for row in normalize_utterances(utterances):
         label = _source_speaker_label(row)
+        source_labels.append(label)
         mapping = mapping_by_label.get(label or "")
         speaker = _clean_speaker(str(mapping.get("speaker") if mapping else "UNKNOWN"))
         confidence = _confidence_value(mapping.get("confidence") if mapping else "low")
@@ -795,16 +836,31 @@ def join_label_mappings(
         )
 
     for override in range_overrides or []:
-        start = max(0, int(override.get("start_index", 0)))
-        end = min(len(named) - 1, int(override.get("end_index", start)))
-        if end < start:
-            continue
         speaker = _clean_speaker(str(override.get("speaker") or override.get("name") or "UNKNOWN"))
         confidence = _confidence_value(override.get("confidence", "medium"))
-        for index in range(start, end + 1):
+        for index in _override_indices(source_labels, override):
             named[index]["speaker"] = speaker
             named[index]["confidence"] = confidence
     return named
+
+
+def _override_indices(source_labels: list[str | None], override: dict[str, Any]) -> list[int]:
+    """The utterances an override may rename.
+
+    A range that leaves the transcript is dropped. A long range is held to the
+    one voice that makes up most of it, and dropped if no voice does: overrides
+    exist to split a mixed label, and one laid over a whole exchange would give
+    everybody in it the same name (Aug 12 2026 zoning meeting).
+    """
+    start = int(override.get("start_index", 0))
+    end = int(override.get("end_index", start))
+    if not 0 <= start <= end < len(source_labels):
+        return []
+    indices = list(range(start, end + 1))
+    if len(indices) <= MAX_MIXED_VOICE_OVERRIDE:
+        return indices
+    label, count = Counter(source_labels[start : end + 1]).most_common(1)[0]
+    return [index for index in indices if source_labels[index] == label] if count * 2 > len(indices) else []
 
 
 def _speaker_from_mapping(name: str, role: str) -> str:
@@ -1153,9 +1209,11 @@ def _verify_non_roster_speakers(
     base_url: str | None = None,
     api_key: str | None = None,
     api_key_env: str | None = None,
+    outsiders: set[str] | None = None,
 ) -> tuple[dict[str, Any], dict[str, Any]]:
     name_anchors, org_anchors, anchor_sources = _spelling_anchor_sets(meeting)
-    name_anchor_corrections = _apply_name_spelling_anchors(named, name_anchors)
+    member_keys = {_anchor_key(row.get("name", "")) for row in current_roster(meeting.event_date)} if outsiders else set()
+    name_anchor_corrections = _apply_name_spelling_anchors(named, name_anchors, outsiders, member_keys)
     candidates = _verification_candidates(named, meeting)
     org_anchor_corrections = _apply_candidate_org_anchors(candidates, org_anchors)
     verification: dict[str, Any] = {
@@ -1190,6 +1248,7 @@ def _verify_non_roster_speakers(
 
     tools = grounded
     corrections, usages, grounded_batches, errors = [], [], [], []
+    retrieved: dict[str, list[dict[str, Any]]] = {}  # sources by candidate id; never persisted
     # Small batches keep search tied to each group of identities. A successful
     # text response alone is not evidence that the model actually searched.
     for offset in range(0, len(candidates), 8):
@@ -1214,6 +1273,7 @@ def _verify_non_roster_speakers(
                         "grounding_chunk_count": len(sources),
                     }
                 )
+                retrieved.update({c["id"]: sources for c in group})
                 if not sources:
                     errors.append(f"Verification batch {offset // 8 + 1} returned no search sources; corrections withheld")
                     continue
@@ -1254,13 +1314,16 @@ def _verify_non_roster_speakers(
             candidate = candidates_by_speaker.get(_clean_speaker(str(correction.get("input_speaker") or "")))
         if candidate is None:
             continue
-        if tools and not correction.get("source_urls"):
-            continue
         corrected = _corrected_speaker(candidate, correction)
         if not corrected or corrected == candidate["speaker"]:
             continue
         confidence = str(correction.get("confidence") or "").strip().lower()
         if confidence not in {"high"}:
+            continue
+        if tools and not _cites_retrieved_source(correction.get("source_urls"), retrieved.get(candidate["id"], [])):
+            verification.setdefault("rejected_corrections", []).append(
+                {"id": candidate["id"], "before": candidate["speaker"], "after": corrected, "reason": "source_not_retrieved"}
+            )
             continue
         if not _is_close_name_correction(candidate["speaker"], corrected):
             verification.setdefault("rejected_corrections", []).append(
@@ -1320,7 +1383,37 @@ def _unique_anchor_values(records: list[tuple[str, str]], sources: dict[str, int
     return output
 
 
-def _apply_name_spelling_anchors(named: list[dict[str, Any]], anchors: list[str]) -> list[dict[str, Any]]:
+def _is_member_record(record: dict[str, Any]) -> bool:
+    """Whether a naming record describes a council member; true when it gives neither role nor org."""
+    role = str(record.get("role") or "").lower()
+    org = str(record.get("org") or "").lower()
+    if "former" in role:
+        return False
+    if re.search(r"\bcouncil ?member\b", role):
+        return True
+    if org and not re.search(r"\b(?:city|nyc) council\b|\b(?:sub)?committee\b|^council$", org):
+        return False
+    return not role or bool(re.search(r"\b(?:chair|speaker|leader|whip)", role))
+
+
+def _outside_speakers(records: list[dict[str, Any]]) -> set[str]:
+    """Speakers the naming model never described as a council member."""
+    members = {record["speaker"] for record in records if record.get("speaker") and _is_member_record(record)}
+    return {record["speaker"] for record in records if record.get("speaker")} - members
+
+
+def _apply_name_spelling_anchors(
+    named: list[dict[str, Any]],
+    anchors: list[str],
+    outsiders: set[str] | None = None,
+    member_keys: set[str] | None = None,
+) -> list[dict[str, Any]]:
+    """Snap misspelled names to the roster or agenda.
+
+    An outsider with a name like a member's is a different person, so outsiders
+    are only respelled to a close, non-member name from the agenda.
+    """
+    outside_anchors = [anchor for anchor in anchors if _anchor_key(anchor) not in (member_keys or set())]
     speaker_map: dict[str, str] = {}
     corrections: list[dict[str, Any]] = []
     seen: set[str] = set()
@@ -1331,8 +1424,9 @@ def _apply_name_spelling_anchors(named: list[dict[str, Any]], anchors: list[str]
         seen.add(speaker)
         if not _allows_deterministic_name_anchor(speaker):
             continue
-        corrected = _snap_to_name_anchor(_speaker_base_name(speaker), anchors)
-        if not corrected:
+        outsider = speaker in (outsiders or set())
+        corrected = _snap_to_name_anchor(_speaker_base_name(speaker), outside_anchors if outsider else anchors)
+        if not corrected or (outsider and not _is_close_name_correction(speaker, corrected)):
             continue
         replacement = _speaker_with_anchor_style(speaker, corrected)
         if _anchor_key(replacement) == _anchor_key(speaker):
@@ -1838,6 +1932,25 @@ def _persistable_verification_result(result: dict[str, Any], *, grounded: bool) 
     return kept
 
 
+def _cites_retrieved_source(urls: Any, sources: list[dict[str, Any]]) -> bool:
+    """Whether any cited URL is one the search returned, or is on a site it returned.
+
+    Google gives each source as a redirect link with the site's domain as its
+    title, so the site is often all there is to compare.
+    """
+    uris = {str(source.get("uri") or "") for source in sources} - {""}
+    sites = {_url_site(uri) for uri in uris} | {_url_site(f"//{source.get('title') or ''}") for source in sources}
+    sites -= {"", "vertexaisearch.cloud.google.com"}
+    return any(str(url) in uris or _url_site(str(url)) in sites for url in (urls if isinstance(urls, list) else []))
+
+
+def _url_site(url: str) -> str:
+    try:
+        return (urlsplit(url).hostname or "").removeprefix("www.")
+    except ValueError:
+        return ""
+
+
 def _is_close_name_correction(original: str, corrected: str) -> bool:
     """A verification change must be a respelling of the same name, not a new person.
 
@@ -1865,7 +1978,9 @@ def _source_speaker_label(row: dict[str, Any]) -> str | None:
         if value is None:
             continue
         label = " ".join(str(value).split())
-        if label and label.upper() not in {"UNKNOWN", "UNK"}:
+        # Speech without a speaker arrives as UNKNOWN, or UNKNOWN_part2 in a
+        # later part. It is no one voice, so it never gets one name.
+        if label and not re.fullmatch(r"UNK(?:NOWN)?(?:_PART\d+)?", label.upper()):
             return label
     return None
 
