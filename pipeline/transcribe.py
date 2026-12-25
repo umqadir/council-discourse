@@ -884,6 +884,8 @@ def _fixed_duration_audio_parts(
         parts.append(part)
         start += part_duration
         index += 1
+    if parts:
+        parts[-1]["ends_with_audio"] = True
     return parts, f"fixed_duration_chunks_{round_sec(max_part_sec)}s"
 
 

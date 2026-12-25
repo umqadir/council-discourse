@@ -211,6 +211,46 @@ def test_failed_quality_gate_call_resumes_from_saved_first_pass(tmp_path, monkey
     assert not checkpoint.exists()
 
 
+def _failing_gate(first_pass_chapters: int, calls: list[bool]):
+    def generate(prompt, **_kwargs):
+        calls.append("QUALITY GATE" in prompt)
+        if calls[-1]:
+            raise RuntimeError("OpenAI-compatible model failed: 503")
+        return _chapters_response(first_pass_chapters), {"elapsed_sec": 1.0, "usage": {}, "estimated_cost_usd": 0.05}
+
+    return generate
+
+
+def test_usable_first_pass_is_published_when_the_quality_gate_call_keeps_failing(tmp_path, monkeypatch) -> None:
+    from pipeline.chapterize import FIRST_PASS_CHECKPOINT
+
+    meeting = _hour_meeting(tmp_path)
+    calls: list[bool] = []
+    monkeypatch.setattr("pipeline.chapterize.generate_json", _failing_gate(8, calls))
+    with pytest.raises(RuntimeError, match="503"):
+        chapterize_meeting(meeting, write_runlog=False)
+    assert not (tmp_path / "chapters.json").exists()  # the first failure is still retried
+
+    chapters_path, _ = chapterize_meeting(meeting, write_runlog=False)
+    assert calls == [False, True, True]  # the first pass was paid once
+    payload = json.loads(open(chapters_path).read())
+    assert len(payload["chapters"]) == 8
+    assert "503" in payload["quality_gate_error"]
+    assert payload["estimated_cost_usd"] == 0.05
+    assert not (tmp_path / FIRST_PASS_CHECKPOINT).exists()
+
+
+def test_degenerate_first_pass_is_never_published_when_the_quality_gate_call_fails(tmp_path, monkeypatch) -> None:
+    meeting = _hour_meeting(tmp_path)
+    calls: list[bool] = []
+    monkeypatch.setattr("pipeline.chapterize.generate_json", _failing_gate(2, calls))
+    for _run in range(6):
+        with pytest.raises(RuntimeError, match="503"):
+            chapterize_meeting(meeting, write_runlog=False)
+    assert calls == [False] + [True] * 6
+    assert not (tmp_path / "chapters.json").exists()
+
+
 def test_first_pass_checkpoint_is_ignored_when_the_prompt_changes(tmp_path, monkeypatch) -> None:
     from pipeline.chapterize import FIRST_PASS_CHECKPOINT
 

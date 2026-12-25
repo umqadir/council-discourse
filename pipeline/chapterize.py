@@ -51,6 +51,10 @@ DEFAULT_MAX_CHAPTER_PROMPT_TOKENS = 700_000
 # quality-gate call resumes from it. The name matches the workflow's
 # "*-meta.json" R2 persist pattern.
 FIRST_PASS_CHECKPOINT = "chapterize-first-pass-meta.json"
+# Runs in which the quality-gate call may fail before a usable first pass is
+# published as it is. A failed run gets one automatic rerun; after that the
+# auto-fix workflow parks the meeting and it would have no page at all.
+QUALITY_GATE_MAX_RUNS = 2
 # An hour-plus meeting with this few chapters is a degenerate response
 # (Oct 21 Mental Health: 89 minutes, one chapter); never publish it.
 DEGENERATE_MIN_DURATION_SEC = 3600.0
@@ -176,22 +180,37 @@ def chapterize_meeting(
             f"The draft has only {len(chapters)} chapter(s) for a {duration / 60:.0f}-minute meeting. "
             "Divide the whole meeting into its distinct remarks, testimony, Q&A and vote segments."
         )
+    quality_gate_error = None
     if retry_note:
         retry_prompt = f"{prompt}\n\nQUALITY GATE:\n{retry_note}\nReturn a complete replacement JSON object, not a patch."
-        retry_result, retry_meta = generate_json(
-            retry_prompt,
-            model=model,
-            temperature=min(0.4, temperature + 0.1),
-            base_url=llm_base_url,
-            api_key=llm_api_key,
-            api_key_env=llm_api_key_env,
-            json_schema=CHAPTER_JSON_SCHEMA,
-        )
-        metas.append(retry_meta)
+        gate_runs = int((first_pass or {}).get("quality_gate_runs") or 0) + 1
+        _save_first_pass(checkpoint_path, prompt_sha256, model, result, metas, quality_gate_runs=gate_runs)
         try:
-            retry_chapters = _resolve_chapters(retry_result, utterances, meeting.duration_seconds)
-        except EmptyChaptersError:
-            retry_chapters = []  # keep the coarse first pass
+            retry_result, retry_meta = generate_json(
+                retry_prompt,
+                model=model,
+                temperature=min(0.4, temperature + 0.1),
+                base_url=llm_base_url,
+                api_key=llm_api_key,
+                api_key_env=llm_api_key_env,
+                json_schema=CHAPTER_JSON_SCHEMA,
+            )
+        except Exception as exc:
+            if gate_runs < QUALITY_GATE_MAX_RUNS or _degenerate_chapters_reason(len(chapters), duration, speech):
+                raise
+            quality_gate_error = f"{type(exc).__name__}: {exc}"[:500]
+            print(
+                f"::warning::{meeting.meeting_key}: the quality-gate call failed in {gate_runs} runs; "
+                f"publishing the first pass ({len(chapters)} chapters): {exc}",
+                flush=True,
+            )
+            retry_chapters = []
+        else:
+            metas.append(retry_meta)
+            try:
+                retry_chapters = _resolve_chapters(retry_result, utterances, meeting.duration_seconds)
+            except EmptyChaptersError:
+                retry_chapters = []  # keep the coarse first pass
         if retry_chapters:
             retry_chapters = _postprocess_chapters(retry_chapters, utterances, meeting, meeting.duration_seconds)
         if retry_chapters and _chapter_count_distance(meeting_type, len(retry_chapters), meeting.duration_seconds) <= _chapter_count_distance(
@@ -233,6 +252,8 @@ def chapterize_meeting(
     }
     if first_pass is not None:
         stage_meta["resumed_first_pass"] = True
+    if quality_gate_error is not None:
+        stage_meta["quality_gate_error"] = quality_gate_error
     write_json(chapters_path, stage_meta)
     write_json(derived_output_path, derived)
     checkpoint_path.unlink(missing_ok=True)
@@ -353,7 +374,15 @@ def _spoken_sec(utterances: list[dict[str, Any]]) -> float:
     return sum(max(0.0, float(row["t1"]) - float(row["t0"])) for row in utterances)
 
 
-def _save_first_pass(path: Path, prompt_sha256: str, model: str, result: dict[str, Any], metas: list[dict[str, Any]]) -> None:
+def _save_first_pass(
+    path: Path,
+    prompt_sha256: str,
+    model: str,
+    result: dict[str, Any],
+    metas: list[dict[str, Any]],
+    *,
+    quality_gate_runs: int = 0,
+) -> None:
     combined = _combined_generation_meta(metas)
     write_json(
         path,
@@ -362,6 +391,7 @@ def _save_first_pass(path: Path, prompt_sha256: str, model: str, result: dict[st
             "model": model,
             "result": result,
             "metas": metas,
+            "quality_gate_runs": quality_gate_runs,
             "estimated_cost_usd": combined.get("estimated_cost_usd"),
             "exact_cost_usd": combined.get("exact_cost_usd"),
         },

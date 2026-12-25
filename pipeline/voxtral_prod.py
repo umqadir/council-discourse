@@ -3,6 +3,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import subprocess
 import shutil
 import time
 from pathlib import Path
@@ -28,9 +29,9 @@ MISTRAL_FILES_URL = f"{MISTRAL_API_BASE_URL}/files"
 MISTRAL_BATCH_JOBS_URL = f"{MISTRAL_API_BASE_URL}/batch/jobs"
 VOXTRAL_BATCH_ENDPOINT = "/v1/audio/transcriptions"
 VOXTRAL_BATCH_JOB_FILENAME = "voxtral-batch-job.json"
-# Bumped when the job fingerprint definition changes; v2 hashes only the
-# source audio identity, model and part layout.
-VOXTRAL_BATCH_FINGERPRINT_VERSION = 2
+# Bumped when the job fingerprint definition changes; v3 hashes the source
+# audio's packets instead of its file bytes, plus the model and part layout.
+VOXTRAL_BATCH_FINGERPRINT_VERSION = 3
 # A job that ends FAILED/TIMEOUT_EXCEEDED/CANCELLED, or succeeds without a
 # usable transcript for every part, is resubmitted (only the missing parts)
 # this many times; after that the stage fails without paying again.
@@ -462,14 +463,19 @@ def _reattach_voxtral_batch_job(
 
 
 def _adopt_legacy_batch_state(state: dict[str, Any], params_hash: str, parts: list[dict[str, Any]]) -> bool:
-    """Keep a job submitted under the old fingerprint (which also hashed the
-    speech hints and re-encoded part sizes) when it covers the same parts, so
-    the fingerprint change itself never triggers a second paid job."""
-    if state.get("fingerprint_version"):
+    """Keep a job submitted under an older fingerprint when it covers the same
+    parts, so the fingerprint change itself never triggers a second paid job.
+    (v1 also hashed the speech hints and re-encoded part sizes, v2 the bytes
+    of the audio file.)"""
+    if state.get("fingerprint_version") == VOXTRAL_BATCH_FINGERPRINT_VERSION:
         return False
     chunk_map = state.get("chunk_custom_id_map")
     if not isinstance(chunk_map, dict) or sorted(chunk_map) != sorted(str(int(part["index"])) for part in parts):
         return False
+    for part in parts:
+        submitted = chunk_map[str(int(part["index"]))].get("offset_sec")
+        if submitted is not None and round_sec(submitted) != round_sec(float(part.get("offset_sec") or 0)):
+            return False
     state["legacy_request_params_hash"] = state.get("request_params_hash")
     state["request_params_hash"] = params_hash
     state["fingerprint_version"] = VOXTRAL_BATCH_FINGERPRINT_VERSION
@@ -580,9 +586,10 @@ def _batch_request_params_hash(
     model: str,
 ) -> str:
     """Fingerprint of a batch job's stable inputs: the source audio content,
-    model and part layout. Speech hints (roster/agenda driven) and the bytes
-    of re-encoded part files can change between runs without changing what
-    is being transcribed, so they are excluded."""
+    model and part layout. Speech hints (roster/agenda driven), the bytes of
+    re-encoded part files, and the container bytes and measured length of the
+    source file (both vary with the runner's ffmpeg) can change between runs
+    without changing what is being transcribed, so they are excluded."""
     digests: dict[str, str] = {}
     payload = {
         "version": VOXTRAL_BATCH_FINGERPRINT_VERSION,
@@ -597,7 +604,7 @@ def _batch_request_params_hash(
 def _batch_part_hash_record(part: dict[str, Any], digests: dict[str, str]) -> dict[str, Any]:
     source = str(part.get("source_audio_file") or part["path"])
     if source not in digests:
-        digests[source] = _file_sha256(Path(source))
+        digests[source] = _audio_packets_sha256(Path(source))
     record: dict[str, Any] = {
         "index": int(part["index"]),
         "source_audio_sha256": digests[source],
@@ -607,16 +614,28 @@ def _batch_part_hash_record(part: dict[str, Any], digests: dict[str, str]) -> di
     if "split_start_sec" in part:
         record["split_start_sec"] = round_sec(float(part["split_start_sec"]))
     if "split_end_sec" in part:
-        record["split_end_sec"] = round_sec(float(part["split_end_sec"]))
+        record["split_end_sec"] = "end" if part.get("ends_with_audio") else round_sec(float(part["split_end_sec"]))
     return record
 
 
-def _file_sha256(path: Path) -> str:
-    digest = hashlib.sha256()
-    with path.open("rb") as handle:
-        for block in iter(lambda: handle.read(1 << 20), b""):
-            digest.update(block)
-    return digest.hexdigest()
+def _audio_packets_sha256(path: Path) -> str:
+    """Hash of the encoded audio itself, without the container around it.
+
+    ffmpeg writes its own version into the files it makes, so a runner image
+    update between two runs changes the file's bytes but not these packets.
+    """
+    proc = subprocess.run(
+        ["ffmpeg", "-nostdin", "-v", "error", "-i", str(path), "-map", "0:a:0", "-c", "copy",
+         "-f", "hash", "-hash", "sha256", "-"],
+        text=True,
+        capture_output=True,
+    )
+    digest = proc.stdout.strip().removeprefix("SHA256=")
+    if proc.returncode != 0 or not digest:
+        # Never fall back to another identity: it would not match the job on
+        # record and would pay for a second one.
+        raise RuntimeError(f"could not fingerprint {path}: {proc.stderr.strip()[-500:]}")
+    return digest
 
 
 def _poll_voxtral_batch_job(

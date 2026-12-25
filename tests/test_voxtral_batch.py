@@ -1,6 +1,9 @@
 from __future__ import annotations
 
+import hashlib
 import json
+import shutil
+import subprocess
 from pathlib import Path
 from typing import Any
 
@@ -12,15 +15,26 @@ from pipeline.artifacts import read_json, read_jsonl
 from pipeline.config import VOXTRAL_USD_PER_AUDIO_HOUR, voxtral_mode
 from pipeline.models import Meeting
 from pipeline.production import _voxtral_cost_usd, process_one
+from pipeline.transcribe import _fixed_duration_audio_parts
 from pipeline.voxtral_prod import (
     VOXTRAL_BATCH_ENDPOINT,
     VOXTRAL_BATCH_JOB_FILENAME,
     VoxtralBatchPending,
+    _adopt_legacy_batch_state,
+    _audio_packets_sha256,
     _batch_request_params_hash,
     _run_voxtral_batch_job,
     _transcribe_voxtral_parts_batch,
     transcribe_voxtral_production,
 )
+
+
+@pytest.fixture(autouse=True)
+def _dummy_audio_fingerprint(request: pytest.FixtureRequest, monkeypatch: pytest.MonkeyPatch) -> None:
+    """Most tests here use a few bytes as the audio, which ffmpeg can't read."""
+    if "real_audio" not in request.fixturenames:
+        monkeypatch.setattr("pipeline.voxtral_prod._audio_packets_sha256",
+                            lambda path: hashlib.sha256(path.read_bytes()).hexdigest())
 
 
 def _part(path: Path, index: int = 1) -> dict[str, Any]:
@@ -340,7 +354,7 @@ def test_batch_reattaches_after_speech_hint_change_without_resubmitting(tmp_path
     monkeypatch.setenv("MISTRAL_API_KEY", "test-key")
     parts = _source_parts(tmp_path, b"A" * 50_000, b"x" * 100)
     (tmp_path / VOXTRAL_BATCH_JOB_FILENAME).write_text(json.dumps({
-        "job_id": "job-1", "fingerprint_version": 2,
+        "job_id": "job-1", "fingerprint_version": 3,
         "request_params_hash": _batch_request_params_hash(parts, "voxtral-mini-2602")}) + "\n")
     (tmp_path / "voxtral-part-2.m4a").write_bytes(b"z" * 333)  # re-encoded on a new runner
 
@@ -379,6 +393,68 @@ def test_batch_adopts_legacy_fingerprint_state_covering_same_parts(tmp_path: Pat
     monkeypatch.setattr("pipeline.voxtral_prod.httpx.get", fake_get)
     with pytest.raises(VoxtralBatchPending):
         _run_voxtral_batch_job(tmp_path, parts, "voxtral-mini-2602", [], meeting_key="m1")
+
+
+@pytest.fixture
+def real_audio(tmp_path: Path) -> Path:
+    """Three seconds of tone, as the recording an audio track is taken from."""
+    if not shutil.which("ffmpeg"):
+        pytest.skip("ffmpeg is not installed")
+    source = tmp_path / "recording.mp4"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=frequency=440:duration=3",
+                    "-c:a", "aac", str(source)], check=True)
+    return source
+
+
+def _extract_like_another_ffmpeg(source: Path, audio: Path, version: str) -> None:
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(source), "-vn", "-c:a", "copy", "-fflags", "+bitexact",
+                    "-metadata", f"comment={version}", str(audio)], check=True)
+
+
+def test_ffmpeg_change_mid_job_keeps_the_submitted_job(tmp_path: Path, monkeypatch, real_audio: Path) -> None:
+    """A new runner image re-extracts the same audio with other container bytes
+    and a slightly different measured length."""
+    monkeypatch.setenv("VOXTRAL_BATCH_POLL_BUDGET_SEC", "0")
+    monkeypatch.setenv("MISTRAL_API_KEY", "test-key")
+    submitted: list[str] = []
+
+    def fake_post(url: str, **_k: Any) -> httpx.Response:
+        if url.endswith("/files"):
+            return httpx.Response(200, json={"id": "file-1"})
+        submitted.append(f"job-{len(submitted) + 1}")
+        return httpx.Response(200, json={"id": submitted[-1], "status": "RUNNING"})
+
+    monkeypatch.setattr("pipeline.voxtral_prod.httpx.post", fake_post)
+    monkeypatch.setattr("pipeline.voxtral_prod.httpx.get",
+                        lambda url, **_k: httpx.Response(200, json={"id": url.rsplit("/", 1)[-1], "status": "RUNNING"}))
+    audio = tmp_path / "audio.m4a"
+    file_hashes = set()
+    for version, duration in (("8.0", 3.0), ("9.1", 3.02)):
+        _extract_like_another_ffmpeg(real_audio, audio, version)
+        file_hashes.add(hashlib.sha256(audio.read_bytes()).hexdigest())
+        parts, _reason = _fixed_duration_audio_parts(audio, duration, 2.0, tmp_path, prefix="voxtral")
+        with pytest.raises(VoxtralBatchPending):
+            _run_voxtral_batch_job(tmp_path, parts, "voxtral-mini-2602", [], meeting_key="m1")
+    assert len(file_hashes) == 2
+    assert submitted == ["job-1"]
+
+
+def test_audio_fingerprint_tells_recordings_apart_and_never_guesses(tmp_path: Path, real_audio: Path) -> None:
+    other = tmp_path / "other.m4a"
+    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i", "sine=frequency=880:duration=3",
+                    "-c:a", "aac", str(other)], check=True)
+    assert _audio_packets_sha256(real_audio) != _audio_packets_sha256(other)
+    (tmp_path / "broken.m4a").write_bytes(b"0" * 100)
+    with pytest.raises(RuntimeError, match="could not fingerprint"):
+        _audio_packets_sha256(tmp_path / "broken.m4a")
+
+
+@pytest.mark.parametrize("offsets, adopted", [((0.0, 1800.0), True), ((0.0, 900.0), False)])
+def test_batch_adopts_file_byte_fingerprint_only_for_the_same_parts(tmp_path: Path, offsets, adopted) -> None:
+    parts = _source_parts(tmp_path, b"A" * 50_000, b"x" * 100)
+    state = {"job_id": "job-1", "fingerprint_version": 2, "request_params_hash": "file-bytes-hash",
+             "chunk_custom_id_map": {str(i + 1): {"offset_sec": offset} for i, offset in enumerate(offsets)}}
+    assert _adopt_legacy_batch_state(state, "new-hash", parts) is adopted
 
 
 def _failing_batch_api(monkeypatch, statuses: dict[str, str]) -> list[str]:
