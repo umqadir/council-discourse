@@ -1,5 +1,6 @@
 import { defineMiddleware } from "astro:middleware";
 import { buildId } from "virtual:chapter-manifest";
+import chapterRedirects from "./data/chapter-redirects.json";
 import {
   getChapterRouteRecordForPath,
   getRuntime,
@@ -17,6 +18,12 @@ export const onRequest = defineMiddleware(async (context, next) => {
   const url = new URL(context.request.url);
   const record = getChapterRouteRecordForPath(url.pathname);
   if (!record) {
+    // Chapter URLs come from chapter titles, so correcting a name in a title
+    // moves the page; keep links to the old URL working.
+    const moved = movedChapterPath(url.pathname);
+    if (moved) {
+      return new Response(null, { status: 301, headers: { Location: `${moved}${url.search}` } });
+    }
     return next();
   }
 
@@ -76,6 +83,16 @@ export const onRequest = defineMiddleware(async (context, next) => {
   waitUntil(runtime, cache.put(cacheKey, cacheResponse));
   return withCacheHeaders(response, "MISS");
 });
+
+function movedChapterPath(pathname: string): string | undefined {
+  const match = /^\/meetings\/([^/]+)\/([^/]+)\/chapter\/([^/]+)\/?$/.exec(pathname);
+  if (!match) {
+    return undefined;
+  }
+  const [, bodySlug, meetingSlug, chapterSlug] = match;
+  const target = (chapterRedirects as Record<string, string>)[`${meetingSlug}/${chapterSlug}`];
+  return target && `/meetings/${bodySlug}/${meetingSlug}/chapter/${target}/`;
+}
 
 function withCacheHeaders(response: Response, status: "HIT" | "MISS"): Response {
   const nextResponse = withClientCache(response);
