@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-26T07:00:51.379222+00:00",
-  "verified_at": "2026-12-26T07:00:51.379222+00:00",
+  "fetched_at": "2026-12-26T17:57:09.085840+00:00",
+  "verified_at": "2026-12-26T17:57:09.085840+00:00",
   "source": "https://webapi.legistar.com/v1/nyc/OfficeRecords",
   "filter": "OfficeRecordBodyName eq 'City Council'",
   "rows": [
