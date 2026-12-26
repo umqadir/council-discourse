@@ -7500,7 +7500,7 @@
       "id": "105",
       "slug": "narcisse-calls-second-public-panel",
       "start_sec": 6961.096,
-      "summary": "Narcisse calls the next panel of public witnesses: Anna Myers, Ajit Singh, Victoria Bedell, and Donna Keel. She reminds them they each have two minutes to speak.",
+      "summary": "Narcisse calls the next panel of public witnesses: Anna Myers, Ajeet Singh, Victoria Bedell, and Donna Keel. She reminds them they each have two minutes to speak.",
       "title": "Narcisse calls second public panel",
       "type": "PROCEDURE",
       "utterances": [
@@ -8027,89 +8027,89 @@
     {
       "end_sec": 7552.9,
       "id": "109",
-      "slug": "ajit-singh-testifies-for-ai-now-institute-on-ai-harms-and-vendor-accountability",
+      "slug": "ajeet-singh-testifies-for-ai-now-institute-on-ai-harms-and-vendor-accountability",
       "start_sec": 7422.1,
-      "summary": "Ajit Singh, a safety net physician and AI Now Institute witness, warns that technology vendors can magnify inequities. He calls for investing in the care workforce, meaningful transparency, and vendor liability for harms.",
-      "title": "Ajit Singh testifies for AI Now Institute on AI harms and vendor accountability",
+      "summary": "Ajeet Singh, a safety net physician and AI Now Institute witness, warns that technology vendors can magnify inequities. He calls for investing in the care workforce, meaningful transparency, and vendor liability for harms.",
+      "title": "Ajeet Singh testifies for AI Now Institute on AI harms and vendor accountability",
       "type": "TESTIMONY",
       "utterances": [
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7422.1,
           "text": "Yes, thank you, Committee Chairs Shulman, Narcisse, and De La Rosa, and the committee members present."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7427.3,
           "text": "My name is Ajit Singh, and just as I am a practicing safety net physician here in Health and Hospitals, public health practitioner as a City Hall Fellow, and clinical informaticist,"
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7436.2,
           "text": "I'm also a patient and a caregiver, and I'm grateful for the opportunity to testify today on behalf of the AI Now Institute on the proliferation of AI across public health and healthcare."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7445.3,
           "text": "To have an informed conversation on any technology, we must recognize that the companies designing our digital spaces reproduce and reinforce the same patterns of inequities that we experience in the real world."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7456.8,
           "text": "After decades of legislative and regulatory reform to improve the health of our society, technology vendors have uncertain themselves as the solution, only to magnify those very disparities and harms for their own financial gain."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7468.5,
           "text": "Predictive and automated."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7470.0,
           "text": "Decision-making algorithms surveil and punish vulnerable communities eligible for welfare and social safety net programs."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7476.2,
           "text": "Our private digital town squares reap billions in profit off their addicted platforms, magnifying the rates of isolation and depression amongst children."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7485.1,
           "text": "Meanwhile, generative AI tools enable credible disinformation at an unprecedented scale,"
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7490.7,
           "text": "spreading non-consensual deepfakes from political messaging to child sexual abuse material, and mimicking sycophantic language that has guided chatbot users to practice self-harm."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7501.3,
           "text": "For my patients, insurers use algorithmic tools to delay and deny their life-saving care, while automated scheduling tools short-staff nurses in ICUs and replace them with virtual doctors or nurses that miss critical alerts."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7513.5,
           "text": "As technology vendors deploy products that reach further across our lives to shape our experiences, constrain our agency, and limit our health for their own profit, we must build meaningful rules to protect New Yorkers from harm."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7525.0,
           "text": "First, we must reject the politics of austerity and invest in our workforce and structures for care delivery, without which we risk entrenching these very same disparities that brought us here."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7534.8,
           "text": "Second, we must secure meaningful transparency, leveraging our procurement system and protecting civil society's ability to audit tools."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7541.6,
           "text": "And lastly, we must hold vendors liable for material harms attributable to their products."
         },
         {
-          "speaker": "Member of the Public - Ajit Singh",
+          "speaker": "Member of the Public - Ajeet Singh",
           "t_sec": 7547.2,
           "text": "Our health is inescapable, and I thank our council members for this opportunity to protect New Yorkers."
         }
@@ -9687,7 +9687,7 @@
       "id": "122",
       "slug": "schulman-thanks-panel-and-calls-fourth-public-panel",
       "start_sec": 8978.036,
-      "summary": "Schulman thanks the panel and calls the next public witnesses: Eric Diaz, Damian Archbold, Lynn Amor-Brave, and Leon Crane. She reminds them they have two minutes each.",
+      "summary": "Schulman thanks the panel and calls the next public witnesses: Eric Diaz, Damian Archbold, Lyon Amor Brave, and Leon Crane. She reminds them they have two minutes each.",
       "title": "Schulman thanks panel and calls fourth public panel",
       "type": "PROCEDURE",
       "utterances": [
@@ -10073,10 +10073,10 @@
     {
       "end_sec": 9480.416,
       "id": "125",
-      "slug": "lynn-amor-brave-testifies-on-ai-risks-medical-racism-and-biometric-bans",
+      "slug": "lyon-amor-brave-testifies-on-ai-risks-medical-racism-and-biometric-bans",
       "start_sec": 9344.616,
-      "summary": "Lynn Amor-Brave compares AI to nuclear energy and warns about medical racism and false positives in AI imaging. She calls for mandated human oversight, a ban on biometric harvesting, and limits on medical ID demands.",
-      "title": "Lynn Amor-Brave testifies on AI risks, medical racism, and biometric bans",
+      "summary": "Lyon Amor Brave compares AI to nuclear energy and warns about medical racism and false positives in AI imaging. She calls for mandated human oversight, a ban on biometric harvesting, and limits on medical ID demands.",
+      "title": "Lyon Amor Brave testifies on AI risks, medical racism, and biometric bans",
       "type": "TESTIMONY",
       "utterances": [
         {
@@ -10085,167 +10085,167 @@
           "text": "Next."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9347.316,
           "text": "This is a very important meeting."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9349.316,
           "text": "I've had nightmares about AI because it's a serious power, much like nuclear energy."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9356.516,
           "text": "We use nuclear energy to light up our cities or we use them to destroy cities."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9362.516,
           "text": "And that needs to be considered."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9365.116,
           "text": "So I'm..."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9367.916,
           "text": "AI is..."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9369.216,
           "text": "more than functional operation."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9371.016,
           "text": "Rather than recognizing its essential threat, it also accelerates human erasure."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9377.316,
           "text": "Built on a history of intelligence that was excluded much of human knowledge, these systems carry danger on a scale of nuclear energy and must be regulated with the urgency of an atom bomb."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9387.116,
           "text": "Over half of published clinical AI modules rely on data from just the U.S."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9390.916,
           "text": "And China, leaving global communities on scene while radiology research proves AI imaging produces higher false positive rates for black."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9398.816,
           "text": "Like when that woman was saying 20% more diagnosed, that's a problem to me."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9403.416,
           "text": "That's more medical racism."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9405.016,
           "text": "I went through that myself with an x-ray, which I reported in my notes."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9408.916,
           "text": "I'm an outlier in intelligence."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9411.516,
           "text": "So I knew that doctor was wrong."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9414.116,
           "text": "Most of these women are not going to question it."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9416.716,
           "text": "We don't question doctors."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9418.016,
           "text": "We assume they're the experts and we're going to see that be a problem."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9421.016,
           "text": "We're going to see more medical racism, more medical injury."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9425.516,
           "text": "I know that danger firsthand."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9427.516,
           "text": "Financial barriers kept me from medical school and not ability, which is why I don't treat a medical title as infallible and why I recognize how unequal access decides who builds these tools and who pays for their mistakes."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9439.916,
           "text": "That critical reasoning protected me this past summer in Thailand when a doctor nearly convinced me I had both breast and lung cancer from imaging alone that it said on the screen AI don't use."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9450.816,
           "text": "But they continued."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9452.816,
           "text": "Most New Yorkers without equal access to advocacy would have been terrified into unnecessary radiation, biopsies, and fine-"
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9459.216,
           "text": "Financial ruin."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9460.216,
           "text": "New York City must draw three hard lines."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9461.916,
           "text": "First, mandate human oversight."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9463.616,
           "text": "Every AI flag requires skilled technologists, human clinical judgment, and inclusive data."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9468.216,
           "text": "Second, no biometrics."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9469.716,
           "text": "Ban biometric harvesting across our public and health systems."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9472.716,
           "text": "Third, stop medical ID demands."
         },
         {
-          "speaker": "Member of the Public - Lynn Amor-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 9474.316,
           "text": "Platforms must stop demanding government IDs, especially social media."
         },

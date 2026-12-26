@@ -13826,10 +13826,10 @@
     {
       "end_sec": 13263.772,
       "id": "118",
-      "slug": "restler-thanks-final-panel-and-calls-leona-moore-brave",
+      "slug": "restler-thanks-final-panel-and-calls-lyon-amor-brave",
       "start_sec": 13215.172,
-      "summary": "Restler thanks the final in-person panel for personal testimony on how the bills would affect their lives. He then recognizes a Council member on Zoom and calls Leona Moore-Brave to testify remotely.",
-      "title": "Restler thanks final panel and calls Leona Moore-Brave",
+      "summary": "Restler thanks the final in-person panel for personal testimony on how the bills would affect their lives. He then recognizes a Council member on Zoom and calls Lyon Amor Brave to testify remotely.",
+      "title": "Restler thanks final panel and calls Lyon Amor Brave",
       "type": "PROCEDURE",
       "utterances": [
         {
@@ -13892,124 +13892,124 @@
     {
       "end_sec": 13389.232,
       "id": "119",
-      "slug": "moore-brave-opposes-intro-1200-over-id-privacy-risks",
+      "slug": "brave-opposes-intro-1200-over-id-privacy-risks",
       "start_sec": 13263.772,
-      "summary": "Leona Moore-Brave strongly opposes Intro 1200, arguing that requiring Lyft to collect government or school IDs invites identity theft and corporate data risk. She cites her security work and China's abandoned bike graveyards and proposes a College Bikes small-business alternative instead.",
-      "title": "Moore-Brave opposes Intro 1200 over ID privacy risks",
+      "summary": "Lyon Amor Brave strongly opposes Intro 1200, arguing that requiring Lyft to collect government or school IDs invites identity theft and corporate data risk. She cites her security work and China's abandoned bike graveyards and proposes a College Bikes small-business alternative instead.",
+      "title": "Brave opposes Intro 1200 over ID privacy risks",
       "type": "TESTIMONY",
       "utterances": [
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13263.772,
           "text": "Good afternoon, chairs and members of both committees."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13267.172,
           "text": "My name is Leona Moore-Brave."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13269.672,
           "text": "Before I begin, I want to give a big shout out to the CUNY students in the room today."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13274.172,
           "text": "I'm looking forward to speaking at CUNY in 2027 and your voices matter here."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13278.772,
           "text": "I'm testifying today in strong opposition to introduction"
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13283.772,
           "text": "1,200 regarding bike share operator verification of rider age."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13288.672,
           "text": "This bill is reckless, lacks foresight, and pretends to protect New Yorkers today while destroying their long-term financial security."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13296.172,
           "text": "Forcing bike share operators under Section B to collect government or school-issued photo IDs creates a massive security risk."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13303.772,
           "text": "In an era of rapid AI expansion where cybercriminals automate attacks and clone identities, handing private corporations millions of driver's license and student IDs invites mass identity theft."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13316.872,
           "text": "We do not need this."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13318.072,
           "text": "Payment cards already establish financial accountability through regulated banks."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13322.572,
           "text": "Everyday commuters and students shouldn't have to surrender their IDs into a corporate database just to unlock a bicycle."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13329.372,
           "text": "When I worked on the TurboTax security team through an umbrella company called Concentrix, flawed verification policies led to millions of Americans having their tax data compromised."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13341.472,
           "text": "When your identity is breached, it follows you for life."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13343.972,
           "text": "When I lived in..."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13344.672,
           "text": "China, unchecked corporate bike share expansion ended in massive graveyards of abandoned bikes left piling up and collecting rust."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13352.172,
           "text": "Instead of trapping New Yorkers and corporate subscriptions that invite the same waste, let's fund a small business initiative called"
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13359.672,
           "text": "College Bikes for students at CUNY and other NYC colleges and partner with small business services to help local shops sell affordable bikes directly to residents."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13368.772,
           "text": "Real ownership prevents waste, builds local wealth, and protects our privacy."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13373.972,
           "text": "As scripture warns, be wise as serpents and harmless as doves."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13378.472,
           "text": "Vote no on introduction 1200."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13381.872,
           "text": "Protect New Yorkers'identities, not just their handlebars."
         },
         {
-          "speaker": "Member of the Public - Leona Moore-Brave",
+          "speaker": "Member of the Public - Lyon Amor Brave",
           "t_sec": 13385.872,
           "text": "Thank you."
         }
