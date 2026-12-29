@@ -16,6 +16,30 @@ def test_dated_memberships_replace_stale_feed_without_changing_history(tmp_path,
     assert roster.current_roster('2030-01-01') == []
 
 
+def test_current_roster_excludes_at_large_na_district_from_feed(tmp_path, monkeypatch):
+    # The NYC Open Data feed carries the Public Advocate with district 'NA'
+    # (an active citywide term). It holds no district seat and must not reach
+    # the int()-keyed district roster.
+    cache = tmp_path / 'roster.csv'
+    cache.write_text('name,district,party,term_start,term_end\n'
+                     'District Three Member,3,Democrat,2026-01-01,2029-12-31\n'
+                     'Public Advocate Jumaane Williams,NA,,2026-01-01,2029-12-31\n')
+    monkeypatch.setattr(roster, 'fetch_roster', lambda **kwargs: cache)
+    monkeypatch.setattr(roster, 'fetch_memberships', lambda **kwargs: [])
+    rows = roster.current_roster('2026-09-01')
+    assert [row['name'] for row in rows] == ['District Three Member']
+
+
+def test_district_number_rejects_non_district_values():
+    assert roster._district_number('25') == 25
+    assert roster._district_number(' 7 ') == 7
+    assert roster._district_number('NA') is None
+    assert roster._district_number('') is None
+    assert roster._district_number(None) is None
+    assert roster._district_number('0') is None
+    assert roster._district_number('52') is None
+
+
 def test_parser_excludes_non_district_officers_and_trims_source_names():
     record = {'OfficeRecordBodyName':'City Council','OfficeRecordExtraText':'District 03',
         'OfficeRecordFullName':'New Member ', 'OfficeRecordStartDate':'2026-05-13T00:00:00',

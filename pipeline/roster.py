@@ -239,6 +239,20 @@ def roster_csv_for_prompt(meeting_date: str | None, force_refresh: bool = False)
     return "\n".join(lines)
 
 
+def _district_number(value: str | None) -> int | None:
+    """The council district as an int, or None for at-large officials.
+
+    The historical feed marks the Public Advocate and other citywide offices
+    with district 'NA'. They hold no district seat, so they never belong in the
+    district-keyed roster - the Legistar side already drops them in
+    _parse_memberships; this is the same exclusion for the Socrata feed."""
+    try:
+        number = int((value or "").strip())
+    except ValueError:
+        return None
+    return number if 1 <= number <= 51 else None
+
+
 def current_roster(meeting_date: str | None, force_refresh: bool = False) -> list[dict[str, str]]:
     cache = fetch_roster(force_refresh=force_refresh)
     rows = list(csv.DictReader(cache.read_text().splitlines()))
@@ -246,7 +260,8 @@ def current_roster(meeting_date: str | None, force_refresh: bool = False) -> lis
     current = [
         row
         for row in rows
-        if _date_from_socrata(row.get("term_start")) <= target <= _date_from_socrata(row.get("term_end"))
+        if _district_number(row.get("district")) is not None
+        and _date_from_socrata(row.get("term_start")) <= target <= _date_from_socrata(row.get("term_end"))
     ]
     # Legistar supplies exact dated terms, including special-election successors.
     # It overrides the historical feed only during those terms, never by today's directory.
